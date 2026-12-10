@@ -1,2 +1,15 @@
-# 模型权重目录（体积大，本地下载）
+# 模型权重（体积大，本地下载）
 open_models/
+
+# 数据集与生成产物（大文件，不入库）
+dataset/generated_pdfs/
+dataset/seals/
+
+# 评测产物
+test/llm_agent_results/
+test/open-models/results/
+test/py_algorithms/results/
+
+# Python 缓存
+__pycache__/
+*.pyc
