@@ -1,10 +1,15 @@
 # 模型权重（体积大，本地下载）
 open_models/
 
-# 数据集与生成产物（大文件，不入库）
-dataset/generated_pdfs/
-dataset/seals/
+# 数据集（体积大，不入库；仅保留脚本与依赖清单）
+dataset/**
+!dataset/**/
+!dataset/**/*.py
+!dataset/**/requirements*.txt
 
 # Python 缓存
 __pycache__/
 *.pyc
+
+# 系统文件
+.DS_Store
