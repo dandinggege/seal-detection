@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-为 dataset/seal-for-pdf 目录中的每一枚印章生成一份带大段正文的 PDF。
+为 seal-for-pdf 目录中的每一枚印章生成两份带大段正文的 PDF。
 
-- 每张印章图片生成一个同名 PDF，印章随机加盖在某一页上（不做挑选）
-- 正文随机取自：借款合同、房屋租赁合同、技术服务合同、保密协议、
-  货物采购合同、学术论文、技术研究报告、签名确认书等
-- 依赖：reportlab、pillow、numpy
+- 每张印章图片随机生成两份 PDF（<印章名>_1.pdf、<印章名>_2.pdf），印章随机加盖在某一页
+- 正文随机取自：银行借款合同、劳动合同、房屋租赁合同、技术服务合同、保密协议、
+  货物采购合同、声明、学术论文、技术研究报告、签收确认书等
+- 每份 PDF 同时生成同名 JSON（印章所在页及 x/y/width/height）与印章所在页的同名 PNG
+- 依赖：reportlab、pillow、numpy、pymupdf
 
 用法：
     python3 generate_seal_pdfs.py
@@ -20,6 +21,7 @@ import json
 import random
 from pathlib import Path
 
+import fitz  # PyMuPDF，用于把印章所在页渲染成 PNG
 import numpy as np
 from PIL import Image
 from reportlab.lib import colors
@@ -289,6 +291,21 @@ PURCHASE_CLAUSES = [
     "乙方不得以任何形式向甲方工作人员提供不正当利益，否则甲方有权解除合同并要求赔偿损失。",
 ]
 
+LABOR_CLAUSES = [
+    "乙方应按照甲方依法制定的规章制度和岗位职责要求，认真履行工作职责，按时完成工作任务。",
+    "甲方根据生产经营需要及乙方的工作能力、表现，可以依法调整乙方的工作岗位和工作地点，乙方应予配合。",
+    "甲方应按照国家规定为乙方缴纳基本养老保险、基本医疗保险、失业保险、工伤保险和生育保险。",
+    "乙方享有国家规定的法定节假日、年休假、婚假、产假等假期，假期期间的工资待遇按国家规定执行。",
+    "甲方应建立健全劳动安全卫生制度，为乙方提供符合国家规定的劳动安全卫生条件和必要的劳动防护用品。",
+    "乙方应遵守甲方的保密制度，对在工作中知悉的甲方商业秘密、技术秘密及其他未公开信息负有保密义务。",
+    "乙方在合同期内不得同时与其他用人单位建立劳动关系，不得从事与甲方有竞争关系的业务。",
+    "甲乙双方解除或者终止劳动合同，应当按照《中华人民共和国劳动合同法》的规定办理工作交接手续。",
+    "甲方违法解除劳动合同的，应当按照经济补偿标准的二倍向乙方支付赔偿金。",
+    "乙方严重违反甲方规章制度或者严重失职、营私舞弊，给甲方造成重大损害的，甲方可以解除本合同。",
+    "本合同期满前{n}日，双方应就是否续订劳动合同进行协商；一方不同意续订的，应书面通知对方。",
+    "因履行本合同发生争议的，双方可协商解决；协商不成的，可依法向{place}劳动人事争议仲裁委员会申请仲裁。",
+]
+
 CANONICAL_SECTIONS = [
     "定义与解释", "合同标的与范围", "合同金额与支付", "双方权利与义务", "履行期限与交付",
     "验收与质量保证", "知识产权", "保密条款", "违约责任", "不可抗力",
@@ -366,6 +383,25 @@ CONTRACT_KINDS = {
             ("合同总价", f"人民币 {amount:,} 元（大写：{rmb_upper(amount)}）"),
             ("交付时间", f"{date} 前交付至甲方指定地点"),
             ("质量保证", f"验收合格之日起 {rng.choice([1, 2, 3])} 年"),
+        ],
+    },
+    "labor": {
+        "title": "劳动合同书",
+        "code": "LD",
+        "subject": "劳动用工",
+        "need": "与乙方建立劳动关系并明确双方权利义务",
+        "clauses": LABOR_CLAUSES,
+        "terms": lambda rng, amount, date: [
+            ("合同期限", f"固定期限 {rng.choice([2, 3, 5])} 年，自 {date} 起至 "
+                     f"{rand_date(rng)[0] + 3} 年同期止"),
+            ("工作岗位", rng.choice(["软件工程师", "数据分析师", "产品经理", "财务会计",
+                                 "行政专员", "质量工程师", "市场经理"])),
+            ("工作地点", rand_address(rng)),
+            ("工作时间", rng.choice(["标准工时制，每日工作 8 小时，每周工作 5 天",
+                                 "综合计算工时制，按季度综合计算工作时间"])),
+            ("劳动报酬", f"每月人民币 {amount:,} 元（税前），于次月 15 日前发放"),
+            ("试用期", f"{rng.choice([1, 2, 3, 6])} 个月，试用期工资为约定的 80%"),
+            ("社会保险", "甲方依法为乙方缴纳五险一金，个人部分由甲方代扣代缴"),
         ],
     },
 }
@@ -713,6 +749,12 @@ def gen_confirmation(rng):
     blocks.append(("p", "本单位（本人）已仔细阅读并充分理解上述内容，确认所提交文件真实、完整、有效，"
                         "同意按照相关规定办理后续手续。"))
 
+    blocks.append(("h2", "三、其他事项"))
+    for _ in range(8):
+        blocks.append(("p", pool.next(fmt) + (pool.next(fmt) if rng.random() < 0.6 else "")))
+    blocks.append(("p", "本确认书自双方签字（盖章）之日起生效，一式贰份，双方各执壹份，"
+                        "具有同等法律效力。"))
+
     blocks.append(("spacer", 30))
     sig_a = (f"单位（盖章）：<br/><br/>{unit}<br/><br/>"
              f"经办人（签字）：<br/><br/>日期：{date}")
@@ -724,10 +766,82 @@ def gen_confirmation(rng):
     return meta, blocks
 
 
+STATEMENT_SENTENCES = [
+    "本单位就{subject}有关事项作出如下郑重声明，并对其真实性、准确性和完整性承担法律责任。",
+    "本单位系依法设立并有效存续的企业法人，具有独立承担民事责任的能力，未被列入严重违法失信名单。",
+    "本单位在{place}依法开展经营活动，相关资质证书、许可证件均在有效期内，不存在超范围经营的情形。",
+    "本单位已按照有关法律法规及主管部门的要求，建立健全内部管理制度和风险控制机制。",
+    "本单位承诺所提交的全部文件、资料及数据均真实、合法、有效，不存在伪造、变造或者隐瞒重要事实的情形。",
+    "本单位承诺不向任何第三方泄露在业务合作过程中知悉的对方商业秘密及未公开信息。",
+    "本单位确认与相关方之间不存在尚未披露的关联关系、利益冲突或者其他可能影响公正性的情形。",
+    "本单位承诺自愿接受主管部门及合作方的监督检查，并按要求及时提供补充说明和证明材料。",
+    "如本单位上述声明存在虚假、误导性陈述或者重大遗漏，愿承担由此产生的全部法律责任。",
+    "本单位同意因本声明引发的争议，由{place}有管辖权的人民法院管辖。",
+    "本声明自本单位加盖公章之日起生效，有效期至{subject}相关事项办理完毕之日止。",
+    "本单位保证在声明事项发生重大变化时，于{n}个工作日内书面告知相关方，并重新提交声明材料。",
+]
+
+
+def gen_statement(rng):
+    subject = rng.choice(["项目投标资料真实性", "合同履约情况", "知识产权归属", "数据使用与保密",
+                          "产品质量与合规性", "文件签章效力", "资信状况"])
+    title = f"关于{subject}的声明"
+    company = rand_company(rng)
+    place = rng.choice(CITIES)
+    date = date_cn(rng)
+    fmt = dict(subject=subject, company=company, place=place,
+               n=rng.choice([3, 5, 7, 10]), amount=f"{rng.randint(10, 500) * 10000:,}")
+    pool = SentencePool(rng, STATEMENT_SENTENCES)
+
+    blocks = [
+        ("title", title),
+        ("meta", f"声明编号：SM-{rng.randint(2020, 2025)}-{rng.randint(100, 999):03d}"),
+        ("meta", f"声明单位：{company}"),
+        ("meta", f"声明日期：{date}"),
+        ("spacer", 12),
+        ("h2", "一、基本情况"),
+    ]
+    rows = [
+        ["声明单位", company, "统一社会信用代码", f"91{rng.randint(100000, 999999)}{rng.randint(10000000, 99999999)}"],
+        ["法定代表人", rand_person(rng), "注册地址", rand_address(rng)],
+        ["联系人", rand_person(rng), "联系电话", rand_phone(rng)],
+        ["声明事项", subject, "声明日期", date],
+    ]
+    blocks.append(("table", {"rows": rows, "widths": [90, 150, 100, 111]}))
+    blocks.append(("p", f"本单位{company}现就{subject}相关事项声明如下，请相关单位予以核验。"))
+
+    blocks.append(("h2", "二、声明事项"))
+    for i in range(9):
+        blocks.append(("p", pool.next(fmt) + (pool.next(fmt) if rng.random() < 0.6 else "")))
+    for i in range(7):
+        blocks.append(("item", f"（{CN_ORD[i]}）{pool.next(fmt)}"))
+
+    blocks.append(("h2", "三、承诺与法律责任"))
+    for _ in range(5):
+        blocks.append(("p", pool.next(fmt) + (pool.next(fmt) if rng.random() < 0.5 else "")))
+    blocks.append(("p", "本单位已充分了解上述声明事项的法律后果，自愿作出上述承诺，并接受社会监督。"))
+
+    blocks.append(("h2", "四、其他说明"))
+    for _ in range(6):
+        blocks.append(("p", pool.next(fmt) + (pool.next(fmt) if rng.random() < 0.6 else "")))
+    blocks.append(("p", "本声明未尽事宜，按照国家有关法律法规及主管部门的规定执行；"
+                        "本声明与相关合同、协议不一致的，以本声明为准。"))
+
+    blocks.append(("spacer", 30))
+    sig = (f"声明单位（盖章）：<br/><br/>{company}<br/><br/>"
+           f"法定代表人或授权代表（签字）：<br/><br/>日期：{date}")
+    blocks.append(("sig", (sig, "")))
+
+    meta = {"title": title, "header": f"{company}　{title}",
+            "doc_no": f"SM-{rng.randint(1000, 9999)}"}
+    return meta, blocks
+
+
 def random_document(rng):
     kind = rng.choices(
-        ["loan", "lease", "service", "nda", "purchase", "paper", "report", "confirm"],
-        weights=[18, 14, 14, 10, 14, 13, 10, 7],
+        ["loan", "labor", "lease", "service", "nda", "purchase",
+         "statement", "paper", "report", "confirm"],
+        weights=[14, 12, 10, 10, 8, 10, 10, 12, 8, 6],
     )[0]
     if kind == "paper":
         return gen_paper(rng)
@@ -735,6 +849,8 @@ def random_document(rng):
         return gen_report(rng)
     if kind == "confirm":
         return gen_confirmation(rng)
+    if kind == "statement":
+        return gen_statement(rng)
     return gen_contract(rng, kind)
 
 
@@ -897,35 +1013,29 @@ def plan_seal(rng, reader, img_w, img_h, total_pages):
     return {page: (reader, target_w, target_h, x, y, angle)}
 
 
-def build_annotation(seal_path, out_path, meta, total_pages, seal_specs):
-    """生成印章在 PDF 中的页号与位置标注，返回 dict。"""
+PDFS_PER_SEAL = 2      # 每枚印章生成的 PDF 份数
+PNG_DPI = 150          # 印章所在页 PNG 的渲染分辨率
+
+
+def build_annotation(seal_path, out_path, png_path, total_pages, seal_specs):
+    """生成印章在 PDF 中的页号与位置标注。
+
+    x/y 为印章包围盒左下角，单位为 point（1/72 英寸），原点在页面左下角。
+    """
     page = next(iter(seal_specs))
     _reader, width, height, x, y, angle = seal_specs[page]
-
-    # 归一化坐标（YOLO 风格：中心点 + 宽高，0~1，y 轴自上而下）
-    cx_norm = (x + width / 2) / PAGE_W
-    cy_norm = (PAGE_H - (y + height / 2)) / PAGE_H
-    w_norm = width / PAGE_W
-    h_norm = height / PAGE_H
 
     return {
         "seal_image": seal_path.name,
         "pdf_file": out_path.name,
-        "document_title": meta["title"],
-        "document_no": meta["doc_no"],
+        "png_file": png_path.name,
+        "page": page,
+        "x": round(x, 2),
+        "y": round(y, 2),
+        "width": round(width, 2),
+        "height": round(height, 2),
+        "angle": round(angle, 2),
         "total_pages": total_pages,
-        "seal": {
-            "page": page,
-            # PDF 原生坐标：单位 point（1/72 英寸），原点左下角
-            "bbox": {"x": round(x, 2), "y": round(y, 2),
-                     "width": round(width, 2), "height": round(height, 2)},
-            "center": {"x": round(x + width / 2, 2),
-                       "y": round(y + height / 2, 2)},
-            "angle": round(angle, 2),
-            # 归一化坐标（0~1，用于检测模型标注）
-            "bbox_norm": {"cx": round(cx_norm, 6), "cy": round(cy_norm, 6),
-                          "w": round(w_norm, 6), "h": round(h_norm, 6)},
-        },
         "coordinate": {
             "unit": "point",
             "origin": "bottom-left",
@@ -934,12 +1044,20 @@ def build_annotation(seal_path, out_path, meta, total_pages, seal_specs):
     }
 
 
-def save_annotation(seal_path, out_path, meta, total_pages, seal_specs):
+def save_annotation(seal_path, out_path, png_path, total_pages, seal_specs):
     """把印章位置标注写入与 PDF 同名的 JSON 文件。"""
-    ann = build_annotation(seal_path, out_path, meta, total_pages, seal_specs)
+    ann = build_annotation(seal_path, out_path, png_path, total_pages, seal_specs)
     json_path = out_path.with_suffix(".json")
     json_path.write_text(json.dumps(ann, ensure_ascii=False, indent=2), encoding="utf-8")
     return json_path
+
+
+def export_page_png(pdf_path, png_path, page, dpi=PNG_DPI):
+    """把 PDF 中印章所在页渲染为同名 PNG。"""
+    with fitz.open(pdf_path) as pdf:
+        pix = pdf[page - 1].get_pixmap(dpi=dpi)
+        pix.save(str(png_path))
+    return png_path
 
 
 # ---------------------------------------------------------------------------
@@ -948,7 +1066,8 @@ def save_annotation(seal_path, out_path, meta, total_pages, seal_specs):
 
 def parse_args():
     here = Path(__file__).resolve().parent
-    parser = argparse.ArgumentParser(description="为每枚印章生成带大段正文的 PDF")
+    parser = argparse.ArgumentParser(
+        description="为每枚印章随机生成两份带大段正文的 PDF（含 JSON 标注与页面 PNG）")
     parser.add_argument("--seal-dir", type=Path, default=here / "seal-for-pdf",
                         help="印章图片目录，默认 dataset/seal-for-pdf")
     parser.add_argument("--out-dir", type=Path, default=here / "generated_pdfs",
@@ -971,27 +1090,32 @@ def main():
     if not seals:
         raise SystemExit(f"未在 {seal_dir} 找到印章图片")
 
-    print(f"共 {len(seals)} 枚印章，输出目录：{out_dir}")
+    print(f"共 {len(seals)} 枚印章，每枚生成 {PDFS_PER_SEAL} 份 PDF，输出目录：{out_dir}")
     for idx, seal_path in enumerate(seals, start=1):
-        rng = random.Random(args.seed * 100003 + idx)
-        meta, blocks = random_document(rng)
         reader, img_w, img_h = load_seal(seal_path)
+        for copy_no in range(1, PDFS_PER_SEAL + 1):
+            rng = random.Random(args.seed * 100003 + idx * 10 + copy_no)
+            meta, blocks = random_document(rng)
 
-        # 第一遍：排版并统计页数
-        buffer = io.BytesIO()
-        doc = build_document(buffer, blocks, meta)
+            # 第一遍：排版并统计页数
+            buffer = io.BytesIO()
+            doc = build_document(buffer, blocks, meta)
 
-        # 第二遍：按实际页数规划印章位置并正式输出
-        seal_specs = plan_seal(rng, reader, img_w, img_h, doc.page)
-        out_path = out_dir / f"{seal_path.stem}.pdf"
-        build_document(str(out_path), blocks, meta, total_pages=doc.page, seal_specs=seal_specs)
+            # 第二遍：按实际页数规划印章位置并正式输出
+            seal_specs = plan_seal(rng, reader, img_w, img_h, doc.page)
+            stem = f"{seal_path.stem}_{copy_no}"
+            out_pdf = out_dir / f"{stem}.pdf"
+            out_png = out_dir / f"{stem}.png"
+            build_document(str(out_pdf), blocks, meta,
+                           total_pages=doc.page, seal_specs=seal_specs)
 
-        # 生成同名 JSON 标注（印章页号与位置）
-        save_annotation(seal_path, out_path, meta, doc.page, seal_specs)
+            # 同名 JSON 标注 + 印章所在页 PNG
+            save_annotation(seal_path, out_pdf, out_png, doc.page, seal_specs)
+            page = next(iter(seal_specs))
+            export_page_png(out_pdf, out_png, page)
 
-        page = next(iter(seal_specs))
-        print(f"[{idx}/{len(seals)}] {seal_path.name} -> {out_path.name} "
-              f"（{meta['title']}，{doc.page} 页，印章在第 {page} 页）")
+            print(f"[{idx}/{len(seals)}] {seal_path.name} -> {out_pdf.name} "
+                  f"（{meta['title']}，{doc.page} 页，印章在第 {page} 页）")
 
     print("全部完成。")
 

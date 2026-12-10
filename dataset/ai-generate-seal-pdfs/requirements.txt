@@ -2,5 +2,6 @@
 reportlab>=4.0
 pillow>=10.0
 numpy>=1.24
+pymupdf>=1.24
 # download_hf_dataset.py 依赖
 huggingface_hub>=0.23

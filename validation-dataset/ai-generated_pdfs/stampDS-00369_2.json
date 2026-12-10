@@ -1,0 +1,20 @@
+{
+  "seal_image": "stampDS-00369.png",
+  "pdf_file": "stampDS-00369_2.pdf",
+  "png_file": "stampDS-00369_2.png",
+  "page": 2,
+  "x": 330.91,
+  "y": 525.34,
+  "width": 141.16,
+  "height": 142.36,
+  "angle": 0.63,
+  "total_pages": 3,
+  "coordinate": {
+    "unit": "point",
+    "origin": "bottom-left",
+    "page_size": [
+      595.28,
+      841.89
+    ]
+  }
+}

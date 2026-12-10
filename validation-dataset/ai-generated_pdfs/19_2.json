@@ -1,0 +1,20 @@
+{
+  "seal_image": "19.jpg",
+  "pdf_file": "19_2.pdf",
+  "png_file": "19_2.png",
+  "page": 4,
+  "x": 356.2,
+  "y": 186.1,
+  "width": 128.15,
+  "height": 128.15,
+  "angle": 13.0,
+  "total_pages": 4,
+  "coordinate": {
+    "unit": "point",
+    "origin": "bottom-left",
+    "page_size": [
+      595.28,
+      841.89
+    ]
+  }
+}

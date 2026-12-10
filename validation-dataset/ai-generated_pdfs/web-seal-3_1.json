@@ -1,0 +1,20 @@
+{
+  "seal_image": "web-seal-3.png",
+  "pdf_file": "web-seal-3_1.pdf",
+  "png_file": "web-seal-3_1.png",
+  "page": 1,
+  "x": 129.61,
+  "y": 388.61,
+  "width": 177.42,
+  "height": 156.3,
+  "angle": -6.94,
+  "total_pages": 3,
+  "coordinate": {
+    "unit": "point",
+    "origin": "bottom-left",
+    "page_size": [
+      595.28,
+      841.89
+    ]
+  }
+}
