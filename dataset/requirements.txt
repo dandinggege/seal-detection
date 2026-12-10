@@ -1,0 +1,4 @@
+# generate_seal_pdfs.py 依赖
+reportlab>=4.0
+pillow>=10.0
+numpy>=1.24

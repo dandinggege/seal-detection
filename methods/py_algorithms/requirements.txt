@@ -1,0 +1,4 @@
+# python_algorithms 印章提取算法依赖
+opencv-python>=4.8
+numpy>=1.24
+scikit-image>=0.21

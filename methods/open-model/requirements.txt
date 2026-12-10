@@ -1,0 +1,19 @@
+# methods/open-model 六个模型脚本的依赖（Python 3.10+，实测 Python 3.13.2）
+
+# --- Ooredoo Stamp Detection（YOLOS）---
+torch>=2.2
+transformers>=4.40
+
+# --- BlueCopa RF-DETR ---
+rfdetr>=1.13.1
+supervision>=0.20          # rfdetr 的检测结果类型
+
+# --- PP-DocLayout 系列（S / M / plus-L / V3）---
+paddlepaddle>=3.0
+paddlex>=3.4
+
+# --- 通用图像 / PDF 工具 ---
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+PyMuPDF>=1.24              # 从 PDF 渲染页面截图（可选）
