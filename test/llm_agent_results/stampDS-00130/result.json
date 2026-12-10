@@ -1,0 +1,221 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00130/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    472,
+    312,
+    772,
+    609
+  ],
+  "size": {
+    "width": 300,
+    "height": 297
+  },
+  "normalized_bbox": {
+    "cx": 0.501209,
+    "cy": 0.262543,
+    "w": 0.241741,
+    "h": 0.169327
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "cut_off",
+        "detail": "上边略切入印章外圈，顶部圆弧未完全包含"
+      },
+      {
+        "side": "bottom",
+        "problem": "cut_off",
+        "detail": "下边切掉印章底部外缘"
+      },
+      {
+        "side": "left",
+        "problem": "cut_off",
+        "detail": "左边略切入印章左侧外圈"
+      },
+      {
+        "side": "right",
+        "problem": "cut_off",
+        "detail": "右边略切入印章右侧外圈"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 28,
+      "bottom": 30,
+      "left": 26,
+      "right": 28
+    },
+    "suggestion": "四边均需向外扩展约25-30像素，使矩形完整包住印章最外圈及全部文字边缘。",
+    "tolerance_px": 6,
+    "adjust_image_px": {
+      "top": 13.9,
+      "bottom": 14.9,
+      "left": 12.9,
+      "right": 13.9
+    },
+    "max_abs_adjust_px": 14.9,
+    "next_bbox": [
+      463,
+      302,
+      782,
+      619
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 16249,
+      "bbox_before": [
+        500,
+        270,
+        770,
+        550
+      ],
+      "window": [
+        392,
+        158,
+        878,
+        662
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00130/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          500,
+          270,
+          770,
+          550
+        ],
+        "confidence": 0.99,
+        "reason": "文档上半部分表格位置存在一个蓝色的圆形印章，覆盖了部分表格内容。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        500,
+        270,
+        770,
+        550
+      ],
+      "refined_bbox": [
+        472,
+        312,
+        772,
+        609
+      ],
+      "ink": {
+        "ink_pixels": 16249,
+        "bbox_before": [
+          500,
+          270,
+          770,
+          550
+        ],
+        "window": [
+          392,
+          158,
+          878,
+          662
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        472,
+        312,
+        772,
+        609
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "cut_off",
+            "detail": "上边略切入印章外圈，顶部圆弧未完全包含"
+          },
+          {
+            "side": "bottom",
+            "problem": "cut_off",
+            "detail": "下边切掉印章底部外缘"
+          },
+          {
+            "side": "left",
+            "problem": "cut_off",
+            "detail": "左边略切入印章左侧外圈"
+          },
+          {
+            "side": "right",
+            "problem": "cut_off",
+            "detail": "右边略切入印章右侧外圈"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 28,
+          "bottom": 30,
+          "left": 26,
+          "right": 28
+        },
+        "suggestion": "四边均需向外扩展约25-30像素，使矩形完整包住印章最外圈及全部文字边缘。",
+        "tolerance_px": 6,
+        "adjust_image_px": {
+          "top": 13.9,
+          "bottom": 14.9,
+          "left": 12.9,
+          "right": 13.9
+        },
+        "max_abs_adjust_px": 14.9,
+        "next_bbox": [
+          463,
+          302,
+          782,
+          619
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 16249,
+          "bbox_before": [
+            500,
+            270,
+            770,
+            550
+          ],
+          "window": [
+            392,
+            158,
+            878,
+            662
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    437,
+    294,
+    801,
+    612
+  ],
+  "iou": 0.7697
+}

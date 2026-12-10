@@ -1,0 +1,16 @@
+{
+  "pdf": "stampDS-00366.pdf",
+  "page": 3,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": null,
+  "gt_bbox": [
+    578,
+    1264,
+    900,
+    1584
+  ],
+  "iou": 0.0
+}

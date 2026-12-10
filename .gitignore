@@ -5,11 +5,6 @@ open_models/
 dataset/generated_pdfs/
 dataset/seals/
 
-# 评测产物
-test/llm_agent_results/
-test/open-models/results/
-test/py_algorithms/results/
-
 # Python 缓存
 __pycache__/
 *.pyc

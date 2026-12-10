@@ -1,0 +1,11 @@
+{
+  "model": "ooredoo",
+  "title": "Ooredoo Stamp Detection",
+  "threshold": 0.5,
+  "total": 29,
+  "detected": 29,
+  "mean_iou": 0.6971,
+  "acc_iou_0.8": 0.1034,
+  "succ_iou_0.8": 3,
+  "mean_elapsed_ms": 223.7
+}

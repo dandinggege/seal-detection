@@ -1,0 +1,169 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/13/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    807,
+    935,
+    1062,
+    1191
+  ],
+  "size": {
+    "width": 255,
+    "height": 256
+  },
+  "normalized_bbox": {
+    "cx": 0.753022,
+    "cy": 0.606043,
+    "w": 0.205479,
+    "h": 0.145952
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": true,
+    "issues": [],
+    "adjust_crop_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "suggestion": "",
+    "tolerance_px": 6,
+    "adjust_image_px": {
+      "top": 0.0,
+      "bottom": 0.0,
+      "left": 0.0,
+      "right": 0.0
+    },
+    "max_abs_adjust_px": 0.0,
+    "next_bbox": null,
+    "accepted_by": "vlm",
+    "ink": {
+      "ink_pixels": 21249,
+      "bbox_before": [
+        850,
+        990,
+        1110,
+        1250
+      ],
+      "window": [
+        746,
+        886,
+        1214,
+        1354
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/13/page_seal_detected.png",
+  "reason": "VLM 验证通过",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          850,
+          990,
+          1110,
+          1250
+        ],
+        "confidence": 0.99,
+        "reason": "文档右侧中部存在一个清晰的红色圆形合同专用章"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        850,
+        990,
+        1110,
+        1250
+      ],
+      "refined_bbox": [
+        807,
+        935,
+        1062,
+        1191
+      ],
+      "ink": {
+        "ink_pixels": 21249,
+        "bbox_before": [
+          850,
+          990,
+          1110,
+          1250
+        ],
+        "window": [
+          746,
+          886,
+          1214,
+          1354
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        807,
+        935,
+        1062,
+        1191
+      ],
+      "verify": {
+        "valid": true,
+        "issues": [],
+        "adjust_crop_px": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "suggestion": "",
+        "tolerance_px": 6,
+        "adjust_image_px": {
+          "top": 0.0,
+          "bottom": 0.0,
+          "left": 0.0,
+          "right": 0.0
+        },
+        "max_abs_adjust_px": 0.0,
+        "next_bbox": null,
+        "accepted_by": "vlm",
+        "ink": {
+          "ink_pixels": 21249,
+          "bbox_before": [
+            850,
+            990,
+            1110,
+            1250
+          ],
+          "window": [
+            746,
+            886,
+            1214,
+            1354
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    805,
+    933,
+    1064,
+    1192
+  ],
+  "iou": 0.9732
+}

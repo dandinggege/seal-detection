@@ -1,0 +1,201 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/6/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    603,
+    1092,
+    965,
+    1454
+  ],
+  "size": {
+    "width": 362,
+    "height": 362
+  },
+  "normalized_bbox": {
+    "cx": 0.631749,
+    "cy": 0.72577,
+    "w": 0.2917,
+    "h": 0.206385
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "底边距离印章下部外圈有明显空白"
+      },
+      {
+        "side": "right",
+        "problem": "too_loose",
+        "detail": "右边框略微宽于印章外缘"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 0,
+      "bottom": -16,
+      "left": 0,
+      "right": -4
+    },
+    "suggestion": "下边界向内收缩约 16 像素，右边界向内收缩约 4 像素，使四边紧贴印章红圈外缘。",
+    "tolerance_px": 7.2,
+    "adjust_image_px": {
+      "top": 0.0,
+      "bottom": -9.6,
+      "left": 0.0,
+      "right": -2.4
+    },
+    "max_abs_adjust_px": 9.6,
+    "next_bbox": [
+      603,
+      1092,
+      963,
+      1447
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 34697,
+      "bbox_before": [
+        608,
+        1093,
+        972,
+        1461
+      ],
+      "window": [
+        463,
+        946,
+        1117,
+        1608
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/6/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          608,
+          1093,
+          972,
+          1461
+        ],
+        "confidence": 0.99,
+        "reason": "图像右下角存在一个红色的圆形公章，印有“恒纬区税务局”字样及星形图案。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        608,
+        1093,
+        972,
+        1461
+      ],
+      "refined_bbox": [
+        603,
+        1092,
+        965,
+        1454
+      ],
+      "ink": {
+        "ink_pixels": 34697,
+        "bbox_before": [
+          608,
+          1093,
+          972,
+          1461
+        ],
+        "window": [
+          463,
+          946,
+          1117,
+          1608
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        603,
+        1092,
+        965,
+        1454
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "底边距离印章下部外圈有明显空白"
+          },
+          {
+            "side": "right",
+            "problem": "too_loose",
+            "detail": "右边框略微宽于印章外缘"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 0,
+          "bottom": -16,
+          "left": 0,
+          "right": -4
+        },
+        "suggestion": "下边界向内收缩约 16 像素，右边界向内收缩约 4 像素，使四边紧贴印章红圈外缘。",
+        "tolerance_px": 7.2,
+        "adjust_image_px": {
+          "top": 0.0,
+          "bottom": -9.6,
+          "left": 0.0,
+          "right": -2.4
+        },
+        "max_abs_adjust_px": 9.6,
+        "next_bbox": [
+          603,
+          1092,
+          963,
+          1447
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 34697,
+          "bbox_before": [
+            608,
+            1093,
+            972,
+            1461
+          ],
+          "window": [
+            463,
+            946,
+            1117,
+            1608
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    600,
+    1089,
+    968,
+    1456
+  ],
+  "iou": 0.9703
+}

@@ -1,0 +1,36 @@
+{
+  "pdf": "stampDS-00368.pdf",
+  "model": "BlueCopa RF-DETR",
+  "page": 4,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": [
+    676,
+    990,
+    1095,
+    1407
+  ],
+  "det_score": 0.4687,
+  "gt_bbox": [
+    692,
+    998,
+    1081,
+    1393
+  ],
+  "iou": 0.8794,
+  "elapsed_ms": 233.2,
+  "all_detections": [
+    {
+      "label": "class_1",
+      "score": 0.4687,
+      "bbox": [
+        675.6,
+        989.7,
+        1095.0,
+        1406.6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/16/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    573,
+    696,
+    873,
+    996
+  ],
+  "size": {
+    "width": 300,
+    "height": 300
+  },
+  "normalized_bbox": {
+    "cx": 0.582595,
+    "cy": 0.482326,
+    "w": 0.241741,
+    "h": 0.171038
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "cut_off",
+        "detail": "蓝色框上边缘穿过了印章上方文字，未包含完整的印章外圈，约切掉36像素。"
+      },
+      {
+        "side": "bottom",
+        "problem": "cut_off",
+        "detail": "蓝色框下边缘切掉了印章外圈底部，约漏掉32像素。"
+      },
+      {
+        "side": "left",
+        "problem": "cut_off",
+        "detail": "蓝色框左边缘切掉了印章外圈左侧部分，约漏掉21像素。"
+      },
+      {
+        "side": "right",
+        "problem": "cut_off",
+        "detail": "蓝色框右边缘切掉了印章外圈右侧部分，约漏掉37像素。"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 36,
+      "bottom": 32,
+      "left": 21,
+      "right": 37
+    },
+    "suggestion": "蓝色框整体偏小且偏向右下，需要向上下左右四个方向同时向外扩展，确保完全包裹住印章的最外围边缘。",
+    "tolerance_px": 6,
+    "adjust_image_px": {
+      "top": 17.9,
+      "bottom": 15.9,
+      "left": 10.5,
+      "right": 18.4
+    },
+    "max_abs_adjust_px": 18.4,
+    "next_bbox": [
+      566,
+      683,
+      886,
+      1007
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 18100,
+      "bbox_before": [
+        595,
+        740,
+        885,
+        1025
+      ],
+      "window": [
+        479,
+        626,
+        1001,
+        1139
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/16/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          595,
+          740,
+          885,
+          1025
+        ],
+        "confidence": 0.99,
+        "reason": "在页面中部发现一个红色圆形印章，覆盖了部分正文文字。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        595,
+        740,
+        885,
+        1025
+      ],
+      "refined_bbox": [
+        573,
+        696,
+        873,
+        996
+      ],
+      "ink": {
+        "ink_pixels": 18100,
+        "bbox_before": [
+          595,
+          740,
+          885,
+          1025
+        ],
+        "window": [
+          479,
+          626,
+          1001,
+          1139
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        573,
+        696,
+        873,
+        996
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "cut_off",
+            "detail": "蓝色框上边缘穿过了印章上方文字，未包含完整的印章外圈，约切掉36像素。"
+          },
+          {
+            "side": "bottom",
+            "problem": "cut_off",
+            "detail": "蓝色框下边缘切掉了印章外圈底部，约漏掉32像素。"
+          },
+          {
+            "side": "left",
+            "problem": "cut_off",
+            "detail": "蓝色框左边缘切掉了印章外圈左侧部分，约漏掉21像素。"
+          },
+          {
+            "side": "right",
+            "problem": "cut_off",
+            "detail": "蓝色框右边缘切掉了印章外圈右侧部分，约漏掉37像素。"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 36,
+          "bottom": 32,
+          "left": 21,
+          "right": 37
+        },
+        "suggestion": "蓝色框整体偏小且偏向右下，需要向上下左右四个方向同时向外扩展，确保完全包裹住印章的最外围边缘。",
+        "tolerance_px": 6,
+        "adjust_image_px": {
+          "top": 17.9,
+          "bottom": 15.9,
+          "left": 10.5,
+          "right": 18.4
+        },
+        "max_abs_adjust_px": 18.4,
+        "next_bbox": [
+          566,
+          683,
+          886,
+          1007
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 18100,
+          "bbox_before": [
+            595,
+            740,
+            885,
+            1025
+          ],
+          "window": [
+            479,
+            626,
+            1001,
+            1139
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    570,
+    693,
+    875,
+    997
+  ],
+  "iou": 0.9707
+}

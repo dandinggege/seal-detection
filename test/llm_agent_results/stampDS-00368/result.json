@@ -1,0 +1,169 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00368/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    689,
+    997,
+    1082,
+    1393
+  ],
+  "size": {
+    "width": 393,
+    "height": 396
+  },
+  "normalized_bbox": {
+    "cx": 0.713537,
+    "cy": 0.6813,
+    "w": 0.31668,
+    "h": 0.22577
+  },
+  "confidence": 0.95,
+  "verification": {
+    "valid": true,
+    "issues": [],
+    "adjust_crop_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "suggestion": "",
+    "tolerance_px": 7.9,
+    "adjust_image_px": {
+      "top": 0.0,
+      "bottom": 0.0,
+      "left": 0.0,
+      "right": 0.0
+    },
+    "max_abs_adjust_px": 0.0,
+    "next_bbox": null,
+    "accepted_by": "vlm",
+    "ink": {
+      "ink_pixels": 20088,
+      "bbox_before": [
+        688,
+        983,
+        1088,
+        1393
+      ],
+      "window": [
+        528,
+        819,
+        1241,
+        1557
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00368/page_seal_detected.png",
+  "reason": "VLM 验证通过",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          688,
+          983,
+          1088,
+          1393
+        ],
+        "confidence": 0.95,
+        "reason": "图片右下角存在一个蓝色圆形印章（内含'OK'字样），位于乙方签署区域下方，边界框精确覆盖印章外缘。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        688,
+        983,
+        1088,
+        1393
+      ],
+      "refined_bbox": [
+        689,
+        997,
+        1082,
+        1393
+      ],
+      "ink": {
+        "ink_pixels": 20088,
+        "bbox_before": [
+          688,
+          983,
+          1088,
+          1393
+        ],
+        "window": [
+          528,
+          819,
+          1241,
+          1557
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        689,
+        997,
+        1082,
+        1393
+      ],
+      "verify": {
+        "valid": true,
+        "issues": [],
+        "adjust_crop_px": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "suggestion": "",
+        "tolerance_px": 7.9,
+        "adjust_image_px": {
+          "top": 0.0,
+          "bottom": 0.0,
+          "left": 0.0,
+          "right": 0.0
+        },
+        "max_abs_adjust_px": 0.0,
+        "next_bbox": null,
+        "accepted_by": "vlm",
+        "ink": {
+          "ink_pixels": 20088,
+          "bbox_before": [
+            688,
+            983,
+            1088,
+            1393
+          ],
+          "window": [
+            528,
+            819,
+            1241,
+            1557
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    692,
+    998,
+    1081,
+    1393
+  ],
+  "iou": 0.9873
+}

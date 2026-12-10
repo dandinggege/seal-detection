@@ -1,0 +1,20 @@
+{
+  "pdf": "stampDS-00364.pdf",
+  "model": "PP-DocLayout-M",
+  "page": 4,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": null,
+  "det_score": null,
+  "gt_bbox": [
+    645,
+    1216,
+    997,
+    1594
+  ],
+  "iou": 0.0,
+  "elapsed_ms": 368.7,
+  "all_detections": []
+}

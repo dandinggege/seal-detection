@@ -1,0 +1,11 @@
+{
+  "model": "pp_doclayout_plus_l",
+  "title": "PP-DocLayout_plus-L",
+  "threshold": 0.5,
+  "total": 29,
+  "detected": 18,
+  "mean_iou": 0.5627,
+  "acc_iou_0.8": 0.5172,
+  "succ_iou_0.8": 15,
+  "mean_elapsed_ms": 727.0
+}

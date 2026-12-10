@@ -1,0 +1,211 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/19/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    620,
+    545,
+    938,
+    864
+  ],
+  "size": {
+    "width": 318,
+    "height": 319
+  },
+  "normalized_bbox": {
+    "cx": 0.62772,
+    "cy": 0.401653,
+    "w": 0.256245,
+    "h": 0.18187
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "left",
+        "problem": "too_loose",
+        "detail": "左侧多出约16像素空白，未紧贴印章外圈"
+      },
+      {
+        "side": "right",
+        "problem": "too_loose",
+        "detail": "右侧多出约14像素空白，未紧贴印章外圈"
+      },
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "下侧多出约14像素空白，未紧贴印章外圈"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 0,
+      "bottom": -14,
+      "left": -16,
+      "right": -14
+    },
+    "suggestion": "将左边向右收缩约16像素、右边向左收缩约14像素、下边向上收缩约14像素；上边误差在允许范围内，保持不动。",
+    "tolerance_px": 6.4,
+    "adjust_image_px": {
+      "top": 0.0,
+      "bottom": -7.4,
+      "left": -8.5,
+      "right": -7.4
+    },
+    "max_abs_adjust_px": 8.5,
+    "next_bbox": [
+      626,
+      545,
+      933,
+      859
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 22766,
+      "bbox_before": [
+        600,
+        490,
+        900,
+        800
+      ],
+      "window": [
+        480,
+        366,
+        1020,
+        924
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/19/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          600,
+          490,
+          900,
+          800
+        ],
+        "confidence": 0.99,
+        "reason": "图像中部偏右位置覆盖着一个醒目的红色圆形公章。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        600,
+        490,
+        900,
+        800
+      ],
+      "refined_bbox": [
+        620,
+        545,
+        938,
+        864
+      ],
+      "ink": {
+        "ink_pixels": 22766,
+        "bbox_before": [
+          600,
+          490,
+          900,
+          800
+        ],
+        "window": [
+          480,
+          366,
+          1020,
+          924
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        620,
+        545,
+        938,
+        864
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "left",
+            "problem": "too_loose",
+            "detail": "左侧多出约16像素空白，未紧贴印章外圈"
+          },
+          {
+            "side": "right",
+            "problem": "too_loose",
+            "detail": "右侧多出约14像素空白，未紧贴印章外圈"
+          },
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "下侧多出约14像素空白，未紧贴印章外圈"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 0,
+          "bottom": -14,
+          "left": -16,
+          "right": -14
+        },
+        "suggestion": "将左边向右收缩约16像素、右边向左收缩约14像素、下边向上收缩约14像素；上边误差在允许范围内，保持不动。",
+        "tolerance_px": 6.4,
+        "adjust_image_px": {
+          "top": 0.0,
+          "bottom": -7.4,
+          "left": -8.5,
+          "right": -7.4
+        },
+        "max_abs_adjust_px": 8.5,
+        "next_bbox": [
+          626,
+          545,
+          933,
+          859
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 22766,
+          "bbox_before": [
+            600,
+            490,
+            900,
+            800
+          ],
+          "window": [
+            480,
+            366,
+            1020,
+            924
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    617,
+    543,
+    940,
+    865
+  ],
+  "iou": 0.9753
+}

@@ -1,0 +1,36 @@
+{
+  "pdf": "9.pdf",
+  "model": "PP-DocLayout_plus-L",
+  "page": 4,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": [
+    693,
+    1174,
+    1006,
+    1487
+  ],
+  "det_score": 0.9793,
+  "gt_bbox": [
+    692,
+    1175,
+    1005,
+    1487
+  ],
+  "iou": 0.9905,
+  "elapsed_ms": 706.2,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.9793,
+      "bbox": [
+        692.8,
+        1173.9,
+        1006.0,
+        1486.7
+      ]
+    }
+  ]
+}

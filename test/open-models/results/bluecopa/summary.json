@@ -1,0 +1,11 @@
+{
+  "model": "bluecopa",
+  "title": "BlueCopa RF-DETR",
+  "threshold": 0.3,
+  "total": 29,
+  "detected": 16,
+  "mean_iou": 0.4822,
+  "acc_iou_0.8": 0.5172,
+  "succ_iou_0.8": 15,
+  "mean_elapsed_ms": 259.4
+}

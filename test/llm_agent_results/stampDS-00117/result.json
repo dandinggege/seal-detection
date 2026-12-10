@@ -1,0 +1,221 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00117/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    357,
+    1126,
+    587,
+    1337
+  ],
+  "size": {
+    "width": 230,
+    "height": 211
+  },
+  "normalized_bbox": {
+    "cx": 0.380338,
+    "cy": 0.702109,
+    "w": 0.185334,
+    "h": 0.120296
+  },
+  "confidence": 0.95,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "cut_off",
+        "detail": "印章上侧外圈明显超出蓝色框上边，顶部弧线被切掉约110像素。"
+      },
+      {
+        "side": "bottom",
+        "problem": "cut_off",
+        "detail": "印章下侧外圈超出蓝色框下边，底部弧线被切掉约100像素。"
+      },
+      {
+        "side": "left",
+        "problem": "cut_off",
+        "detail": "印章左侧外圈超出蓝色框左边，左边缘弧线被切掉约35像素。"
+      },
+      {
+        "side": "right",
+        "problem": "cut_off",
+        "detail": "印章右侧外圈超出蓝色框右边，右边缘弧线被切掉约40像素。"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 110,
+      "bottom": 100,
+      "left": 35,
+      "right": 40
+    },
+    "suggestion": "将蓝色框四边向外扩展，使上、下、左、右均包含印章最外侧圆弧，确保完整覆盖印章外圈和全部文字。",
+    "tolerance_px": 6,
+    "adjust_image_px": {
+      "top": 41.9,
+      "bottom": 38.1,
+      "left": 13.3,
+      "right": 15.2
+    },
+    "max_abs_adjust_px": 41.9,
+    "next_bbox": [
+      348,
+      1097,
+      598,
+      1364
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 12886,
+      "bbox_before": [
+        352,
+        1100,
+        655,
+        1400
+      ],
+      "window": [
+        231,
+        980,
+        776,
+        1520
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00117/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          352,
+          1100,
+          655,
+          1400
+        ],
+        "confidence": 0.95,
+        "reason": "页面中下部（第十一条争议解决处）有明显蓝色圆形印章，含英文EasyPrint及中文弧形成分，边界框覆盖印章全部墨迹范围"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        352,
+        1100,
+        655,
+        1400
+      ],
+      "refined_bbox": [
+        357,
+        1126,
+        587,
+        1337
+      ],
+      "ink": {
+        "ink_pixels": 12886,
+        "bbox_before": [
+          352,
+          1100,
+          655,
+          1400
+        ],
+        "window": [
+          231,
+          980,
+          776,
+          1520
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        357,
+        1126,
+        587,
+        1337
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "cut_off",
+            "detail": "印章上侧外圈明显超出蓝色框上边，顶部弧线被切掉约110像素。"
+          },
+          {
+            "side": "bottom",
+            "problem": "cut_off",
+            "detail": "印章下侧外圈超出蓝色框下边，底部弧线被切掉约100像素。"
+          },
+          {
+            "side": "left",
+            "problem": "cut_off",
+            "detail": "印章左侧外圈超出蓝色框左边，左边缘弧线被切掉约35像素。"
+          },
+          {
+            "side": "right",
+            "problem": "cut_off",
+            "detail": "印章右侧外圈超出蓝色框右边，右边缘弧线被切掉约40像素。"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 110,
+          "bottom": 100,
+          "left": 35,
+          "right": 40
+        },
+        "suggestion": "将蓝色框四边向外扩展，使上、下、左、右均包含印章最外侧圆弧，确保完整覆盖印章外圈和全部文字。",
+        "tolerance_px": 6,
+        "adjust_image_px": {
+          "top": 41.9,
+          "bottom": 38.1,
+          "left": 13.3,
+          "right": 15.2
+        },
+        "max_abs_adjust_px": 41.9,
+        "next_bbox": [
+          348,
+          1097,
+          598,
+          1364
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 12886,
+          "bbox_before": [
+            352,
+            1100,
+            655,
+            1400
+          ],
+          "window": [
+            231,
+            980,
+            776,
+            1520
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    329,
+    1121,
+    609,
+    1385
+  ],
+  "iou": 0.6565
+}

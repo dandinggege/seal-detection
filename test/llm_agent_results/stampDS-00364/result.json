@@ -1,0 +1,201 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00364/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    698,
+    1281,
+    955,
+    1542
+  ],
+  "size": {
+    "width": 257,
+    "height": 261
+  },
+  "normalized_bbox": {
+    "cx": 0.665995,
+    "cy": 0.804732,
+    "w": 0.207091,
+    "h": 0.148803
+  },
+  "confidence": 0.95,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "too_loose",
+        "detail": "印章外圈顶部距蓝色框上边约22像素，留白超过允许误差"
+      },
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "印章外圈底部距蓝色框下边约22像素，留白超过允许误差"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": -22,
+      "bottom": -22,
+      "left": 0,
+      "right": 0
+    },
+    "suggestion": "建议将蓝色框上边向下移动约22像素、下边向上移动约22像素，使上下边紧贴印章外圈；左右边基本贴合，无需调整。",
+    "tolerance_px": 6,
+    "adjust_image_px": {
+      "top": -9.5,
+      "bottom": -9.5,
+      "left": 0.0,
+      "right": 0.0
+    },
+    "max_abs_adjust_px": 9.5,
+    "next_bbox": [
+      698,
+      1288,
+      955,
+      1535
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 8527,
+      "bbox_before": [
+        685,
+        1278,
+        975,
+        1568
+      ],
+      "window": [
+        569,
+        1162,
+        1091,
+        1684
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/stampDS-00364/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          685,
+          1278,
+          975,
+          1568
+        ],
+        "confidence": 0.95,
+        "reason": "在图片右下方发现一个蓝色的圆形印章图案。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        685,
+        1278,
+        975,
+        1568
+      ],
+      "refined_bbox": [
+        698,
+        1281,
+        955,
+        1542
+      ],
+      "ink": {
+        "ink_pixels": 8527,
+        "bbox_before": [
+          685,
+          1278,
+          975,
+          1568
+        ],
+        "window": [
+          569,
+          1162,
+          1091,
+          1684
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        698,
+        1281,
+        955,
+        1542
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "too_loose",
+            "detail": "印章外圈顶部距蓝色框上边约22像素，留白超过允许误差"
+          },
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "印章外圈底部距蓝色框下边约22像素，留白超过允许误差"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": -22,
+          "bottom": -22,
+          "left": 0,
+          "right": 0
+        },
+        "suggestion": "建议将蓝色框上边向下移动约22像素、下边向上移动约22像素，使上下边紧贴印章外圈；左右边基本贴合，无需调整。",
+        "tolerance_px": 6,
+        "adjust_image_px": {
+          "top": -9.5,
+          "bottom": -9.5,
+          "left": 0.0,
+          "right": 0.0
+        },
+        "max_abs_adjust_px": 9.5,
+        "next_bbox": [
+          698,
+          1288,
+          955,
+          1535
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 8527,
+          "bbox_before": [
+            685,
+            1278,
+            975,
+            1568
+          ],
+          "window": [
+            569,
+            1162,
+            1091,
+            1684
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    645,
+    1216,
+    997,
+    1594
+  ],
+  "iou": 0.5041
+}

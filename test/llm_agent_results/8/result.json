@@ -1,0 +1,201 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/8/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    709,
+    1218,
+    976,
+    1485
+  ],
+  "size": {
+    "width": 267,
+    "height": 267
+  },
+  "normalized_bbox": {
+    "cx": 0.678888,
+    "cy": 0.770525,
+    "w": 0.215149,
+    "h": 0.152223
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "left",
+        "problem": "too_loose",
+        "detail": "左侧边框距印章外圈约16像素，略有多余空白"
+      },
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "底部边框距印章外圈约17像素，略有多余空白"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 0,
+      "bottom": -17,
+      "left": -16,
+      "right": 0
+    },
+    "suggestion": "将左边框向右收约16像素，下边框向上收约17像素，使四边紧贴印章外缘。",
+    "tolerance_px": 6,
+    "adjust_image_px": {
+      "top": 0.0,
+      "bottom": -7.5,
+      "left": -7.1,
+      "right": 0.0
+    },
+    "max_abs_adjust_px": 7.5,
+    "next_bbox": [
+      714,
+      1218,
+      976,
+      1480
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 22763,
+      "bbox_before": [
+        700,
+        1195,
+        990,
+        1465
+      ],
+      "window": [
+        584,
+        1087,
+        1106,
+        1573
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/8/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          700,
+          1195,
+          990,
+          1465
+        ],
+        "confidence": 0.99,
+        "reason": "在文档图片右下角发现一个红色的圆形公章，包含五角星和文字。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        700,
+        1195,
+        990,
+        1465
+      ],
+      "refined_bbox": [
+        709,
+        1218,
+        976,
+        1485
+      ],
+      "ink": {
+        "ink_pixels": 22763,
+        "bbox_before": [
+          700,
+          1195,
+          990,
+          1465
+        ],
+        "window": [
+          584,
+          1087,
+          1106,
+          1573
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        709,
+        1218,
+        976,
+        1485
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "left",
+            "problem": "too_loose",
+            "detail": "左侧边框距印章外圈约16像素，略有多余空白"
+          },
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "底部边框距印章外圈约17像素，略有多余空白"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 0,
+          "bottom": -17,
+          "left": -16,
+          "right": 0
+        },
+        "suggestion": "将左边框向右收约16像素，下边框向上收约17像素，使四边紧贴印章外缘。",
+        "tolerance_px": 6,
+        "adjust_image_px": {
+          "top": 0.0,
+          "bottom": -7.5,
+          "left": -7.1,
+          "right": 0.0
+        },
+        "max_abs_adjust_px": 7.5,
+        "next_bbox": [
+          714,
+          1218,
+          976,
+          1480
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 22763,
+          "bbox_before": [
+            700,
+            1195,
+            990,
+            1465
+          ],
+          "window": [
+            584,
+            1087,
+            1106,
+            1573
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    707,
+    1216,
+    978,
+    1486
+  ],
+  "iou": 0.9743
+}

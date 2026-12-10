@@ -1,0 +1,221 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/0/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    678,
+    1227,
+    1051,
+    1600
+  ],
+  "size": {
+    "width": 373,
+    "height": 373
+  },
+  "normalized_bbox": {
+    "cx": 0.696616,
+    "cy": 0.805872,
+    "w": 0.300564,
+    "h": 0.212657
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "too_loose",
+        "detail": "顶部留白约18像素，未贴紧印章外缘。"
+      },
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "底部留白约22像素，未贴紧印章外缘。"
+      },
+      {
+        "side": "left",
+        "problem": "too_loose",
+        "detail": "左侧留白约16像素，未贴紧印章外缘。"
+      },
+      {
+        "side": "right",
+        "problem": "too_loose",
+        "detail": "右侧留白约16像素，未贴紧印章外缘。"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": -18,
+      "bottom": -22,
+      "left": -16,
+      "right": -16
+    },
+    "suggestion": "建议将蓝色框四边分别向内收缩约16–22像素，使外框紧贴红色印章外缘。",
+    "tolerance_px": 7.5,
+    "adjust_image_px": {
+      "top": -11.1,
+      "bottom": -13.6,
+      "left": -9.9,
+      "right": -9.9
+    },
+    "max_abs_adjust_px": 13.6,
+    "next_bbox": [
+      685,
+      1235,
+      1044,
+      1590
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 41659,
+      "bbox_before": [
+        700,
+        1130,
+        1030,
+        1470
+      ],
+      "window": [
+        568,
+        994,
+        1162,
+        1606
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/0/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          700,
+          1130,
+          1030,
+          1470
+        ],
+        "confidence": 0.99,
+        "reason": "图片右下角存在明显的红色圆形印章，包含五角星和文字。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        700,
+        1130,
+        1030,
+        1470
+      ],
+      "refined_bbox": [
+        678,
+        1227,
+        1051,
+        1600
+      ],
+      "ink": {
+        "ink_pixels": 41659,
+        "bbox_before": [
+          700,
+          1130,
+          1030,
+          1470
+        ],
+        "window": [
+          568,
+          994,
+          1162,
+          1606
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        678,
+        1227,
+        1051,
+        1600
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "too_loose",
+            "detail": "顶部留白约18像素，未贴紧印章外缘。"
+          },
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "底部留白约22像素，未贴紧印章外缘。"
+          },
+          {
+            "side": "left",
+            "problem": "too_loose",
+            "detail": "左侧留白约16像素，未贴紧印章外缘。"
+          },
+          {
+            "side": "right",
+            "problem": "too_loose",
+            "detail": "右侧留白约16像素，未贴紧印章外缘。"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": -18,
+          "bottom": -22,
+          "left": -16,
+          "right": -16
+        },
+        "suggestion": "建议将蓝色框四边分别向内收缩约16–22像素，使外框紧贴红色印章外缘。",
+        "tolerance_px": 7.5,
+        "adjust_image_px": {
+          "top": -11.1,
+          "bottom": -13.6,
+          "left": -9.9,
+          "right": -9.9
+        },
+        "max_abs_adjust_px": 13.6,
+        "next_bbox": [
+          685,
+          1235,
+          1044,
+          1590
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 41659,
+          "bbox_before": [
+            700,
+            1130,
+            1030,
+            1470
+          ],
+          "window": [
+            568,
+            994,
+            1162,
+            1606
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    676,
+    1224,
+    1053,
+    1601
+  ],
+  "iou": 0.9789
+}

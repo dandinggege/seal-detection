@@ -1,0 +1,71 @@
+{
+  "dpi": 150,
+  "models": {
+    "ooredoo": {
+      "model": "ooredoo",
+      "title": "Ooredoo Stamp Detection",
+      "threshold": 0.5,
+      "total": 29,
+      "detected": 29,
+      "mean_iou": 0.6971,
+      "acc_iou_0.8": 0.1034,
+      "succ_iou_0.8": 3,
+      "mean_elapsed_ms": 223.7
+    },
+    "bluecopa": {
+      "model": "bluecopa",
+      "title": "BlueCopa RF-DETR",
+      "threshold": 0.3,
+      "total": 29,
+      "detected": 16,
+      "mean_iou": 0.4822,
+      "acc_iou_0.8": 0.5172,
+      "succ_iou_0.8": 15,
+      "mean_elapsed_ms": 259.4
+    },
+    "pp_doclayout_s": {
+      "model": "pp_doclayout_s",
+      "title": "PP-DocLayout-S",
+      "threshold": 0.5,
+      "total": 29,
+      "detected": 23,
+      "mean_iou": 0.7159,
+      "acc_iou_0.8": 0.6552,
+      "succ_iou_0.8": 19,
+      "mean_elapsed_ms": 113.9
+    },
+    "pp_doclayout_m": {
+      "model": "pp_doclayout_m",
+      "title": "PP-DocLayout-M",
+      "threshold": 0.5,
+      "total": 29,
+      "detected": 24,
+      "mean_iou": 0.7908,
+      "acc_iou_0.8": 0.7931,
+      "succ_iou_0.8": 23,
+      "mean_elapsed_ms": 374.7
+    },
+    "pp_doclayout_plus_l": {
+      "model": "pp_doclayout_plus_l",
+      "title": "PP-DocLayout_plus-L",
+      "threshold": 0.5,
+      "total": 29,
+      "detected": 18,
+      "mean_iou": 0.5627,
+      "acc_iou_0.8": 0.5172,
+      "succ_iou_0.8": 15,
+      "mean_elapsed_ms": 727.0
+    },
+    "pp_doclayout_v3": {
+      "model": "pp_doclayout_v3",
+      "title": "PP-DocLayoutV3",
+      "threshold": 0.5,
+      "total": 29,
+      "detected": 23,
+      "mean_iou": 0.7396,
+      "acc_iou_0.8": 0.7586,
+      "succ_iou_0.8": 22,
+      "mean_elapsed_ms": 1043.0
+    }
+  }
+}

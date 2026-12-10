@@ -1,0 +1,20 @@
+{
+  "pdf": "17.pdf",
+  "model": "PP-DocLayout_plus-L",
+  "page": 1,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": null,
+  "det_score": null,
+  "gt_bbox": [
+    600,
+    388,
+    972,
+    760
+  ],
+  "iou": 0.0,
+  "elapsed_ms": 713.0,
+  "all_detections": []
+}

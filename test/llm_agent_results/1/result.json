@@ -1,0 +1,201 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/1/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    692,
+    1174,
+    1072,
+    1554
+  ],
+  "size": {
+    "width": 380,
+    "height": 380
+  },
+  "normalized_bbox": {
+    "cx": 0.710717,
+    "cy": 0.777651,
+    "w": 0.306205,
+    "h": 0.216648
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "right",
+        "problem": "too_loose",
+        "detail": "右侧留白约16像素，略大于允许误差"
+      },
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "下侧留白约13像素，略微宽松"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 0,
+      "bottom": -13,
+      "left": 0,
+      "right": -16
+    },
+    "suggestion": "当前框基本包住印章，左侧和上侧贴合良好，只需将右侧和下侧边框微微向内收缩即可达到精确贴合。",
+    "tolerance_px": 7.6,
+    "adjust_image_px": {
+      "top": 0.0,
+      "bottom": -8.2,
+      "left": 0.0,
+      "right": -10.1
+    },
+    "max_abs_adjust_px": 10.1,
+    "next_bbox": [
+      692,
+      1174,
+      1065,
+      1548
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 31842,
+      "bbox_before": [
+        695,
+        1090,
+        1095,
+        1490
+      ],
+      "window": [
+        535,
+        930,
+        1241,
+        1650
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/1/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          695,
+          1090,
+          1095,
+          1490
+        ],
+        "confidence": 0.99,
+        "reason": "在图片右下方乙方盖章处发现红色的圆形公章，印章清晰完整。"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        695,
+        1090,
+        1095,
+        1490
+      ],
+      "refined_bbox": [
+        692,
+        1174,
+        1072,
+        1554
+      ],
+      "ink": {
+        "ink_pixels": 31842,
+        "bbox_before": [
+          695,
+          1090,
+          1095,
+          1490
+        ],
+        "window": [
+          535,
+          930,
+          1241,
+          1650
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        692,
+        1174,
+        1072,
+        1554
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "right",
+            "problem": "too_loose",
+            "detail": "右侧留白约16像素，略大于允许误差"
+          },
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "下侧留白约13像素，略微宽松"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 0,
+          "bottom": -13,
+          "left": 0,
+          "right": -16
+        },
+        "suggestion": "当前框基本包住印章，左侧和上侧贴合良好，只需将右侧和下侧边框微微向内收缩即可达到精确贴合。",
+        "tolerance_px": 7.6,
+        "adjust_image_px": {
+          "top": 0.0,
+          "bottom": -8.2,
+          "left": 0.0,
+          "right": -10.1
+        },
+        "max_abs_adjust_px": 10.1,
+        "next_bbox": [
+          692,
+          1174,
+          1065,
+          1548
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 31842,
+          "bbox_before": [
+            695,
+            1090,
+            1095,
+            1490
+          ],
+          "window": [
+            535,
+            930,
+            1241,
+            1650
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    689,
+    1171,
+    1075,
+    1556
+  ],
+  "iou": 0.9717
+}

@@ -1,0 +1,46 @@
+{
+  "pdf": "4.pdf",
+  "model": "Ooredoo Stamp Detection",
+  "page": 3,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": [
+    660,
+    1188,
+    970,
+    1450
+  ],
+  "det_score": 0.9476,
+  "gt_bbox": [
+    655,
+    1203,
+    961,
+    1509
+  ],
+  "iou": 0.7397,
+  "elapsed_ms": 221.9,
+  "all_detections": [
+    {
+      "label": "stamp",
+      "score": 0.9182,
+      "bbox": [
+        652.7,
+        1223.5,
+        968.3,
+        1480.7
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.9476,
+      "bbox": [
+        660.4,
+        1188.1,
+        969.6,
+        1449.7
+      ]
+    }
+  ]
+}

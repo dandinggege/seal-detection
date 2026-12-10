@@ -1,0 +1,36 @@
+{
+  "pdf": "stampDS-00375.pdf",
+  "model": "Ooredoo Stamp Detection",
+  "page": 3,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": [
+    598,
+    1216,
+    962,
+    1518
+  ],
+  "det_score": 0.9906,
+  "gt_bbox": [
+    594,
+    1184,
+    944,
+    1543
+  ],
+  "iou": 0.7971,
+  "elapsed_ms": 224.5,
+  "all_detections": [
+    {
+      "label": "stamp",
+      "score": 0.9906,
+      "bbox": [
+        598.0,
+        1215.8,
+        961.7,
+        1518.2
+      ]
+    }
+  ]
+}

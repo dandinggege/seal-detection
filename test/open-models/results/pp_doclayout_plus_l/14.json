@@ -1,0 +1,46 @@
+{
+  "pdf": "14.pdf",
+  "model": "PP-DocLayout_plus-L",
+  "page": 1,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": [
+    645,
+    898,
+    962,
+    1194
+  ],
+  "det_score": 0.9244,
+  "gt_bbox": [
+    639,
+    898,
+    964,
+    1222
+  ],
+  "iou": 0.8911,
+  "elapsed_ms": 712.8,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.9244,
+      "bbox": [
+        645.0,
+        897.8,
+        962.3,
+        1194.0
+      ]
+    },
+    {
+      "label": "seal",
+      "score": 0.9124,
+      "bbox": [
+        644.8,
+        898.1,
+        960.8,
+        1189.4
+      ]
+    }
+  ]
+}

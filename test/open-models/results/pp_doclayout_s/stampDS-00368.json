@@ -1,0 +1,36 @@
+{
+  "pdf": "stampDS-00368.pdf",
+  "model": "PP-DocLayout-S",
+  "page": 4,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": [
+    689,
+    995,
+    1084,
+    1394
+  ],
+  "det_score": 0.6466,
+  "gt_bbox": [
+    692,
+    998,
+    1081,
+    1393
+  ],
+  "iou": 0.9749,
+  "elapsed_ms": 108.5,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.6466,
+      "bbox": [
+        689.2,
+        995.4,
+        1083.6,
+        1393.6
+      ]
+    }
+  ]
+}

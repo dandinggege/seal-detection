@@ -1,0 +1,20 @@
+{
+  "pdf": "19.pdf",
+  "model": "BlueCopa RF-DETR",
+  "page": 1,
+  "image_size": [
+    1241,
+    1754
+  ],
+  "det_bbox": null,
+  "det_score": null,
+  "gt_bbox": [
+    617,
+    543,
+    940,
+    865
+  ],
+  "iou": 0.0,
+  "elapsed_ms": 235.3,
+  "all_detections": []
+}

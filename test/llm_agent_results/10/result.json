@@ -1,0 +1,221 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/10/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    635,
+    1166,
+    1004,
+    1536
+  ],
+  "size": {
+    "width": 369,
+    "height": 370
+  },
+  "normalized_bbox": {
+    "cx": 0.660355,
+    "cy": 0.770239,
+    "w": 0.297341,
+    "h": 0.210946
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "too_loose",
+        "detail": "上边距印章外缘约25像素空白"
+      },
+      {
+        "side": "bottom",
+        "problem": "too_loose",
+        "detail": "下边距印章外缘约20像素空白"
+      },
+      {
+        "side": "left",
+        "problem": "too_loose",
+        "detail": "左边距印章外缘约18像素空白"
+      },
+      {
+        "side": "right",
+        "problem": "too_loose",
+        "detail": "右边距印章外缘约18像素空白"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": -25,
+      "bottom": -20,
+      "left": -18,
+      "right": -18
+    },
+    "suggestion": "将候选框四条边分别向内收缩，使外圈边缘紧贴蓝色框",
+    "tolerance_px": 7.4,
+    "adjust_image_px": {
+      "top": -15.3,
+      "bottom": -12.3,
+      "left": -11.0,
+      "right": -11.0
+    },
+    "max_abs_adjust_px": 15.3,
+    "next_bbox": [
+      643,
+      1177,
+      996,
+      1527
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 23329,
+      "bbox_before": [
+        625,
+        1085,
+        1050,
+        1505
+      ],
+      "window": [
+        455,
+        917,
+        1220,
+        1673
+      ],
+      "margin": 0.4
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/10/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          625,
+          1085,
+          1050,
+          1505
+        ],
+        "confidence": 0.99,
+        "reason": "图片右下方存在一个明显的红色圆形印章，包含五角星及文字"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        625,
+        1085,
+        1050,
+        1505
+      ],
+      "refined_bbox": [
+        635,
+        1166,
+        1004,
+        1536
+      ],
+      "ink": {
+        "ink_pixels": 23329,
+        "bbox_before": [
+          625,
+          1085,
+          1050,
+          1505
+        ],
+        "window": [
+          455,
+          917,
+          1220,
+          1673
+        ],
+        "margin": 0.4
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        635,
+        1166,
+        1004,
+        1536
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "too_loose",
+            "detail": "上边距印章外缘约25像素空白"
+          },
+          {
+            "side": "bottom",
+            "problem": "too_loose",
+            "detail": "下边距印章外缘约20像素空白"
+          },
+          {
+            "side": "left",
+            "problem": "too_loose",
+            "detail": "左边距印章外缘约18像素空白"
+          },
+          {
+            "side": "right",
+            "problem": "too_loose",
+            "detail": "右边距印章外缘约18像素空白"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": -25,
+          "bottom": -20,
+          "left": -18,
+          "right": -18
+        },
+        "suggestion": "将候选框四条边分别向内收缩，使外圈边缘紧贴蓝色框",
+        "tolerance_px": 7.4,
+        "adjust_image_px": {
+          "top": -15.3,
+          "bottom": -12.3,
+          "left": -11.0,
+          "right": -11.0
+        },
+        "max_abs_adjust_px": 15.3,
+        "next_bbox": [
+          643,
+          1177,
+          996,
+          1527
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 23329,
+          "bbox_before": [
+            625,
+            1085,
+            1050,
+            1505
+          ],
+          "window": [
+            455,
+            917,
+            1220,
+            1673
+          ],
+          "margin": 0.4
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    632,
+    1163,
+    1007,
+    1537
+  ],
+  "iou": 0.9735
+}

@@ -1,0 +1,191 @@
+{
+  "found": true,
+  "verified": true,
+  "image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/20/page.png",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "attempts": 2,
+  "bbox": [
+    461,
+    942,
+    779,
+    1260
+  ],
+  "size": {
+    "width": 318,
+    "height": 318
+  },
+  "normalized_bbox": {
+    "cx": 0.499597,
+    "cy": 0.627708,
+    "w": 0.256245,
+    "h": 0.1813
+  },
+  "confidence": 0.99,
+  "verification": {
+    "valid": false,
+    "issues": [
+      {
+        "side": "top",
+        "problem": "cut_off",
+        "detail": "上边切掉了印章红色外圈顶部，约缺30像素"
+      }
+    ],
+    "adjust_crop_px": {
+      "top": 30,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "suggestion": "将候选框上边向上扩展约30像素，使红色外圈顶部完整包含；其余三边基本贴合，无需调整。",
+    "tolerance_px": 6.4,
+    "adjust_image_px": {
+      "top": 15.8,
+      "bottom": 0.0,
+      "left": 0.0,
+      "right": 0.0
+    },
+    "max_abs_adjust_px": 15.8,
+    "next_bbox": [
+      461,
+      931,
+      779,
+      1260
+    ],
+    "accepted_by": "ink",
+    "ink": {
+      "ink_pixels": 18463,
+      "bbox_before": [
+        514,
+        863,
+        775,
+        1122
+      ],
+      "window": [
+        306,
+        656,
+        983,
+        1329
+      ],
+      "margin": 0.8
+    }
+  },
+  "annotated_image": "/Users/mac/Desktop/seal-detection/test/llm_agent_results/20/page_seal_detected.png",
+  "reason": "墨迹精修框（VLM 未确认，以客观墨迹结果为准）",
+  "history": [
+    {
+      "attempt": 1,
+      "stage": "detect",
+      "detect": {
+        "found": true,
+        "bbox": [
+          514,
+          863,
+          775,
+          1122
+        ],
+        "confidence": 0.99,
+        "reason": "在文档中部发现一个红色的圆形公章，印有‘杭州博远国际贸易有限公司’等字样"
+      }
+    },
+    {
+      "attempt": 1,
+      "stage": "ink_refine",
+      "input_bbox": [
+        514,
+        863,
+        775,
+        1122
+      ],
+      "refined_bbox": [
+        461,
+        942,
+        779,
+        1260
+      ],
+      "ink": {
+        "ink_pixels": 18463,
+        "bbox_before": [
+          514,
+          863,
+          775,
+          1122
+        ],
+        "window": [
+          306,
+          656,
+          983,
+          1329
+        ],
+        "margin": 0.8
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verify",
+      "bbox": [
+        461,
+        942,
+        779,
+        1260
+      ],
+      "verify": {
+        "valid": false,
+        "issues": [
+          {
+            "side": "top",
+            "problem": "cut_off",
+            "detail": "上边切掉了印章红色外圈顶部，约缺30像素"
+          }
+        ],
+        "adjust_crop_px": {
+          "top": 30,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "suggestion": "将候选框上边向上扩展约30像素，使红色外圈顶部完整包含；其余三边基本贴合，无需调整。",
+        "tolerance_px": 6.4,
+        "adjust_image_px": {
+          "top": 15.8,
+          "bottom": 0.0,
+          "left": 0.0,
+          "right": 0.0
+        },
+        "max_abs_adjust_px": 15.8,
+        "next_bbox": [
+          461,
+          931,
+          779,
+          1260
+        ],
+        "accepted_by": "ink",
+        "ink": {
+          "ink_pixels": 18463,
+          "bbox_before": [
+            514,
+            863,
+            775,
+            1122
+          ],
+          "window": [
+            306,
+            656,
+            983,
+            1329
+          ],
+          "margin": 0.8
+        }
+      }
+    }
+  ],
+  "gt_bbox": [
+    458,
+    939,
+    781,
+    1261
+  ],
+  "iou": 0.9723
+}
