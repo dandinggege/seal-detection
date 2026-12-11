@@ -1,0 +1,44 @@
+{
+  "synthetic-stamped-documents": {
+    "dataset": "synthetic-stamped-documents",
+    "total": 30,
+    "found": 29,
+    "mean_iou": 0.7121,
+    "acc_iou_0.8": 0.5667,
+    "succ_iou_0.8": 17,
+    "total_requests": 83,
+    "mean_requests_per_image": 2.767,
+    "request_mean_ms": 13849.8,
+    "request_min_ms": 2024.1,
+    "request_max_ms": 65063.9,
+    "mean_total_ms_per_image": 38391.0
+  },
+  "Kaggle-StaVer_Stamp-Verification_Dataset": {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "total": 30,
+    "found": 21,
+    "mean_iou": 0.4356,
+    "acc_iou_0.8": 0.1,
+    "succ_iou_0.8": 3,
+    "total_requests": 59,
+    "mean_requests_per_image": 1.967,
+    "request_mean_ms": 11359.6,
+    "request_min_ms": 2645.5,
+    "request_max_ms": 59793.7,
+    "mean_total_ms_per_image": 22511.7
+  },
+  "ai-generated_pdfs": {
+    "dataset": "ai-generated_pdfs",
+    "total": 30,
+    "found": 30,
+    "mean_iou": 0.9744,
+    "acc_iou_0.8": 1.0,
+    "succ_iou_0.8": 30,
+    "total_requests": 60,
+    "mean_requests_per_image": 2.0,
+    "request_mean_ms": 6885.1,
+    "request_min_ms": 1986.7,
+    "request_max_ms": 37921.6,
+    "mean_total_ms_per_image": 13826.8
+  }
+}

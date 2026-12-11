@@ -13,3 +13,9 @@ __pycache__/
 
 # 系统文件
 .DS_Store
+
+# 评估结果：每样本检测框 JSON 与标注图体积巨大（约 48GB），不入库；
+# 仅保留各 results 顶层 summary.json 与 evaluation_report.md。
+test/py_algorithms/results/*/
+test/open-models/results/*/
+test/llm_agent_results/*/

@@ -33,6 +33,8 @@ import json
 import os
 import re
 import sys
+import threading
+import time
 from pathlib import Path
 
 import cv2
@@ -46,7 +48,7 @@ import requests
 # 另有 https://api.deepseek.com/anthropic 仅供 Anthropic SDK 使用，本脚本用不到
 LLM_BASE_URL = os.getenv("SEAL_LLM_BASE_URL", "https://api.deepseek.com")
 # 到 https://platform.deepseek.com 申请后填入，或用环境变量 SEAL_LLM_API_KEY
-LLM_API_KEY = os.getenv("SEAL_LLM_API_KEY", "sk-b68aad26b2a94717ac2b0afe265e19bc")
+LLM_API_KEY = os.getenv("SEAL_LLM_API_KEY", "sk-35cbce5099514128b536dfce17d2834b")
 # 可选：deepseek-flash / deepseek-v4-pro，当前使用 flash
 LLM_MODEL = os.getenv("SEAL_LLM_MODEL", "deepseek-flash")
 
@@ -72,6 +74,28 @@ INK_SEARCH_MARGIN = 0.4
 INK_MIN_AREA_RATIO = 0.01
 
 BLUE = (255, 0, 0)         # BGR，检测框颜色
+
+# 每次 LLM 请求耗时（ms）记录，使用线程本地存储（thread-local），
+# 使多线程并发评估时每个样本的耗时互不干扰。
+_tls = threading.local()
+
+
+def reset_request_times():
+    """清空当前线程的请求耗时记录（每个样本开始前调用）。"""
+    _tls.request_elapsed_ms = []
+
+
+def get_request_times():
+    """返回当前线程记录的每次请求耗时（ms）。"""
+    return list(getattr(_tls, "request_elapsed_ms", []))
+
+
+def _record_request(elapsed_ms):
+    lst = getattr(_tls, "request_elapsed_ms", None)
+    if lst is None:
+        lst = []
+        _tls.request_elapsed_ms = lst
+    lst.append(elapsed_ms)
 
 # ============================== 提示词 ==============================
 
@@ -127,21 +151,25 @@ def _encode_image(image_path):
 
 def chat(messages):
     """调用 OpenAI 兼容的 /chat/completions 接口，返回文本。"""
-    url = LLM_BASE_URL.rstrip("/") + "/chat/completions"
-    headers = {
-        "Authorization": f"Bearer {LLM_API_KEY}",
-        "Content-Type": "application/json",
-    }
-    payload = {
-        "model": LLM_MODEL,
-        "messages": messages,
-        "temperature": LLM_TEMPERATURE,
-    }
-    resp = requests.post(url, headers=headers, json=payload, timeout=LLM_TIMEOUT)
-    if resp.status_code != 200:
-        raise RuntimeError(f"LLM 请求失败 HTTP {resp.status_code}: {resp.text[:500]}")
-    data = resp.json()
-    return data["choices"][0]["message"]["content"]
+    t0 = time.perf_counter()
+    try:
+        url = LLM_BASE_URL.rstrip("/") + "/chat/completions"
+        headers = {
+            "Authorization": f"Bearer {LLM_API_KEY}",
+            "Content-Type": "application/json",
+        }
+        payload = {
+            "model": LLM_MODEL,
+            "messages": messages,
+            "temperature": LLM_TEMPERATURE,
+        }
+        resp = requests.post(url, headers=headers, json=payload, timeout=LLM_TIMEOUT)
+        if resp.status_code != 200:
+            raise RuntimeError(f"LLM 请求失败 HTTP {resp.status_code}: {resp.text[:500]}")
+        data = resp.json()
+        return data["choices"][0]["message"]["content"]
+    finally:
+        _record_request((time.perf_counter() - t0) * 1000)
 
 
 def chat_with_image(image_path, prompt):
