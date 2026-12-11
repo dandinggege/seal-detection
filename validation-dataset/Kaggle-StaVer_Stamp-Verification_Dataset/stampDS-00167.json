@@ -1,0 +1,30 @@
+{
+  "image": "stampDS-00167.png",
+  "width": 1632,
+  "height": 2302,
+  "num_stamps": 1,
+  "stamps": [
+    {
+      "bbox": [
+        627,
+        766,
+        862,
+        1041
+      ],
+      "area": 65136
+    }
+  ],
+  "coordinate": {
+    "format": "x1,y1,x2,y2",
+    "origin": "top-left",
+    "unit": "pixel"
+  },
+  "attributes": {
+    "signature": 0,
+    "text_overlap": 0,
+    "bw_stamps": [
+      0
+    ]
+  },
+  "source": "StaVer ground-truth-maps / info"
+}
