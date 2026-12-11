@@ -1,0 +1,50 @@
+{
+  "image": "stampDS-00236.png",
+  "width": 1632,
+  "height": 2302,
+  "num_stamps": 3,
+  "stamps": [
+    {
+      "bbox": [
+        648,
+        201,
+        951,
+        370
+      ],
+      "area": 51680
+    },
+    {
+      "bbox": [
+        849,
+        542,
+        1018,
+        764
+      ],
+      "area": 37910
+    },
+    {
+      "bbox": [
+        1019,
+        542,
+        1187,
+        764
+      ],
+      "area": 37687
+    }
+  ],
+  "coordinate": {
+    "format": "x1,y1,x2,y2",
+    "origin": "top-left",
+    "unit": "pixel"
+  },
+  "attributes": {
+    "signature": 0,
+    "text_overlap": 0,
+    "bw_stamps": [
+      0,
+      0,
+      0
+    ]
+  },
+  "source": "StaVer ground-truth-maps / info"
+}
