@@ -1,0 +1,22 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "sample": "stampDS-00130_2",
+  "model": "PP-DocLayoutV3",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      359,
+      603,
+      741,
+      972
+    ]
+  ],
+  "det_bboxes": [],
+  "det_scores": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 1026.1,
+  "all_detections": []
+}

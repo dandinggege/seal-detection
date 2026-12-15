@@ -1,0 +1,48 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "sample": "stampDS-00370",
+  "model": "PP-DocLayout_plus-L",
+  "image_size": [
+    1605,
+    2280
+  ],
+  "gt_bboxes": [
+    [
+      619,
+      729,
+      988,
+      993
+    ],
+    [
+      1080,
+      1660,
+      1195,
+      1775
+    ]
+  ],
+  "det_bboxes": [
+    [
+      1079,
+      1660,
+      1206,
+      1775
+    ]
+  ],
+  "det_scores": [
+    0.7457
+  ],
+  "best_iou": 0.9055,
+  "elapsed_ms": 757.1,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.7457,
+      "bbox": [
+        1078.8,
+        1659.7,
+        1205.9,
+        1775.4
+      ]
+    }
+  ]
+}

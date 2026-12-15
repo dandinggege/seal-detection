@@ -1,0 +1,28 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "sample": "stampDS-00219",
+  "model": "PP-DocLayout-M",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      922,
+      690,
+      1350,
+      798
+    ],
+    [
+      109,
+      766,
+      769,
+      1131
+    ]
+  ],
+  "det_bboxes": [],
+  "det_scores": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 399.3,
+  "all_detections": []
+}

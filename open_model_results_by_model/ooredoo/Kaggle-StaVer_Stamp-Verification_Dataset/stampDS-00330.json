@@ -1,0 +1,59 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "sample": "stampDS-00330",
+  "model": "Ooredoo Stamp Detection",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      167,
+      452,
+      442,
+      521
+    ]
+  ],
+  "det_bboxes": [
+    [
+      168,
+      430,
+      440,
+      506
+    ],
+    [
+      175,
+      461,
+      427,
+      532
+    ]
+  ],
+  "det_scores": [
+    0.9394,
+    0.5555
+  ],
+  "best_iou": 0.6953,
+  "elapsed_ms": 327.7,
+  "all_detections": [
+    {
+      "label": "stamp",
+      "score": 0.9394,
+      "bbox": [
+        168.4,
+        430.1,
+        440.2,
+        505.7
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.5555,
+      "bbox": [
+        175.4,
+        461.1,
+        426.7,
+        532.4
+      ]
+    }
+  ]
+}

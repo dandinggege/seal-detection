@@ -1,0 +1,42 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "sample": "stamp-0022.jpg",
+  "model": "PP-DocLayoutV3",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      716,
+      485,
+      923,
+      612
+    ]
+  ],
+  "det_bboxes": [
+    [
+      724,
+      495,
+      921,
+      608
+    ]
+  ],
+  "det_scores": [
+    0.5967
+  ],
+  "best_iou": 0.8468,
+  "elapsed_ms": 1023.8,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.5967,
+      "bbox": [
+        724.0,
+        495.0,
+        921.0,
+        608.0
+      ]
+    }
+  ]
+}

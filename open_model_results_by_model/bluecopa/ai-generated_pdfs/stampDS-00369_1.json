@@ -1,0 +1,42 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "sample": "stampDS-00369_1",
+  "model": "BlueCopa RF-DETR",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      646,
+      1208,
+      957,
+      1521
+    ]
+  ],
+  "det_bboxes": [
+    [
+      634,
+      1198,
+      969,
+      1528
+    ]
+  ],
+  "det_scores": [
+    0.7172
+  ],
+  "best_iou": 0.8805,
+  "elapsed_ms": 380.8,
+  "all_detections": [
+    {
+      "label": "class_1",
+      "score": 0.7172,
+      "bbox": [
+        634.5,
+        1197.6,
+        968.6,
+        1528.5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "model": "PP-OCRv4_server_seal_det",
+  "dataset": "synthetic-stamped-documents",
+  "sample": "stamp-0019.jpg",
+  "gt_bboxes": [
+    [
+      286,
+      727,
+      510,
+      866
+    ]
+  ],
+  "det_bboxes": [
+    [
+      126.0,
+      82.0,
+      330.0,
+      214.0
+    ],
+    [
+      245.0,
+      13.0,
+      406.0,
+      93.0
+    ],
+    [
+      1046.0,
+      634.0,
+      1155.0,
+      779.0
+    ]
+  ],
+  "best_iou": 0.0,
+  "recall_iou_0.5": 0.0,
+  "precision_iou_0.5": 0.0,
+  "n_polys": 7,
+  "n_candidates": 3,
+  "wall_ms": 10673.3,
+  "seals": [
+    {
+      "bbox": [
+        126.0,
+        82.0,
+        330.0,
+        214.0
+      ],
+      "score": 0.9291,
+      "n_polys": 1,
+      "source": "poly"
+    },
+    {
+      "bbox": [
+        245.0,
+        13.0,
+        406.0,
+        93.0
+      ],
+      "score": 0.9257,
+      "n_polys": 1,
+      "source": "poly"
+    },
+    {
+      "bbox": [
+        1046.0,
+        634.0,
+        1155.0,
+        779.0
+      ],
+      "score": 0.8245,
+      "n_polys": 1,
+      "source": "poly"
+    }
+  ]
+}

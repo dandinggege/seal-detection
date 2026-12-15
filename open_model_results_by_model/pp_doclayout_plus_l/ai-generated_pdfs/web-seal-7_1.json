@@ -1,0 +1,59 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "sample": "web-seal-7_1",
+  "model": "PP-DocLayout_plus-L",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      521,
+      813,
+      795,
+      1087
+    ]
+  ],
+  "det_bboxes": [
+    [
+      522,
+      816,
+      797,
+      1039
+    ],
+    [
+      517,
+      918,
+      792,
+      1035
+    ]
+  ],
+  "det_scores": [
+    0.7763,
+    0.617
+  ],
+  "best_iou": 0.8061,
+  "elapsed_ms": 717.0,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.7763,
+      "bbox": [
+        521.7,
+        816.0,
+        797.5,
+        1038.6
+      ]
+    },
+    {
+      "label": "seal",
+      "score": 0.617,
+      "bbox": [
+        517.5,
+        917.6,
+        792.2,
+        1034.8
+      ]
+    }
+  ]
+}

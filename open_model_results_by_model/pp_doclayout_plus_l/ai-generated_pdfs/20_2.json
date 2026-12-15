@@ -1,0 +1,42 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "sample": "20_2",
+  "model": "PP-DocLayout_plus-L",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      752,
+      1272,
+      1048,
+      1568
+    ]
+  ],
+  "det_bboxes": [
+    [
+      752,
+      1272,
+      1048,
+      1568
+    ]
+  ],
+  "det_scores": [
+    0.9778
+  ],
+  "best_iou": 1.0,
+  "elapsed_ms": 718.2,
+  "all_detections": [
+    {
+      "label": "seal",
+      "score": 0.9778,
+      "bbox": [
+        751.8,
+        1271.6,
+        1048.4,
+        1568.2
+      ]
+    }
+  ]
+}

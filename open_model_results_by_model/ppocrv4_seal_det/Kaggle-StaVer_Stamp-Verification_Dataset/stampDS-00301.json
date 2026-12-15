@@ -1,0 +1,91 @@
+{
+  "model": "PP-OCRv4_server_seal_det",
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "sample": "stampDS-00301",
+  "gt_bboxes": [
+    [
+      1163,
+      226,
+      1492,
+      328
+    ]
+  ],
+  "det_bboxes": [
+    [
+      935.0,
+      792.0,
+      1632.0,
+      2302.0
+    ],
+    [
+      1514.0,
+      1016.0,
+      1632.0,
+      1207.0
+    ],
+    [
+      1148.0,
+      792.0,
+      1449.0,
+      945.0
+    ],
+    [
+      935.0,
+      1068.0,
+      1517.0,
+      2302.0
+    ]
+  ],
+  "best_iou": 0.0,
+  "recall_iou_0.5": 0.0,
+  "precision_iou_0.5": 0.0,
+  "n_polys": 6,
+  "n_candidates": 4,
+  "wall_ms": 19815.3,
+  "seals": [
+    {
+      "bbox": [
+        935.0,
+        792.0,
+        1632.0,
+        2302.0
+      ],
+      "score": 0.8874,
+      "n_polys": 4,
+      "source": "merge_0.35"
+    },
+    {
+      "bbox": [
+        1514.0,
+        1016.0,
+        1632.0,
+        1207.0
+      ],
+      "score": 0.945,
+      "n_polys": 1,
+      "source": "poly"
+    },
+    {
+      "bbox": [
+        1148.0,
+        792.0,
+        1449.0,
+        945.0
+      ],
+      "score": 0.9024,
+      "n_polys": 1,
+      "source": "poly"
+    },
+    {
+      "bbox": [
+        935.0,
+        1068.0,
+        1517.0,
+        2302.0
+      ],
+      "score": 0.8619,
+      "n_polys": 1,
+      "source": "poly"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "model": "PP-OCRv4_server_seal_det",
+  "dataset": "ai-generated_pdfs",
+  "sample": "stampDS-00399_2",
+  "gt_bboxes": [
+    [
+      693,
+      1069,
+      1002,
+      1347
+    ]
+  ],
+  "det_bboxes": [
+    [
+      781.0,
+      1431.0,
+      972.0,
+      1754.0
+    ],
+    [
+      570.0,
+      603.0,
+      942.0,
+      965.0
+    ],
+    [
+      975.0,
+      652.0,
+      1088.0,
+      787.0
+    ]
+  ],
+  "best_iou": 0.0,
+  "recall_iou_0.5": 0.0,
+  "precision_iou_0.5": 0.0,
+  "n_polys": 10,
+  "n_candidates": 3,
+  "wall_ms": 10715.7,
+  "seals": [
+    {
+      "bbox": [
+        781.0,
+        1431.0,
+        972.0,
+        1754.0
+      ],
+      "score": 0.9495,
+      "n_polys": 1,
+      "source": "poly"
+    },
+    {
+      "bbox": [
+        570.0,
+        603.0,
+        942.0,
+        965.0
+      ],
+      "score": 0.9469,
+      "n_polys": 1,
+      "source": "poly"
+    },
+    {
+      "bbox": [
+        975.0,
+        652.0,
+        1088.0,
+        787.0
+      ],
+      "score": 0.9322,
+      "n_polys": 1,
+      "source": "poly"
+    }
+  ]
+}

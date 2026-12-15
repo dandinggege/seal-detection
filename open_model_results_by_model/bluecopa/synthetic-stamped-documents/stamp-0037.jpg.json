@@ -1,0 +1,48 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "sample": "stamp-0037.jpg",
+  "model": "BlueCopa RF-DETR",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      775,
+      495,
+      1140,
+      696
+    ],
+    [
+      870,
+      998,
+      1063,
+      1124
+    ]
+  ],
+  "det_bboxes": [
+    [
+      855,
+      981,
+      1080,
+      1137
+    ]
+  ],
+  "det_scores": [
+    0.4009
+  ],
+  "best_iou": 0.6928,
+  "elapsed_ms": 237.8,
+  "all_detections": [
+    {
+      "label": "class_1",
+      "score": 0.4009,
+      "bbox": [
+        854.5,
+        981.3,
+        1079.5,
+        1137.4
+      ]
+    }
+  ]
+}
