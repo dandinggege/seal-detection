@@ -41,6 +41,7 @@ def main():
     img, args = common.init_args("Watershed 分水岭分割")
     mask = detect(img)
     mask = common.keep_largest_components(mask, args.min_area)
+    mask = common.apply_postprocess("watershed", mask, img)
     common.save_results(img, mask, args, "watershed")
 
 

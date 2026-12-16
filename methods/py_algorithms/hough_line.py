@@ -28,6 +28,7 @@ def detect(img):
 def main():
     img, args = common.init_args("Hough Line 直线检测")
     mask = detect(img)
+    mask = common.apply_postprocess("hough_line", mask, img)
     common.save_results(img, mask, args, "hough_line")
 
 

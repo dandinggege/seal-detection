@@ -51,6 +51,7 @@ def main():
     if template is None:
         raise SystemExit(f"无法读取模板：{args.template}")
     mask = detect(img, template)
+    mask = common.apply_postprocess("sift", mask, img)
     common.save_results(img, mask, args, "sift")
 
 

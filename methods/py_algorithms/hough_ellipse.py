@@ -31,6 +31,7 @@ def detect(img):
 def main():
     img, args = common.init_args("Hough Ellipse 椭圆检测")
     mask = detect(img)
+    mask = common.apply_postprocess("hough_ellipse", mask, img)
     common.save_results(img, mask, args, "hough_ellipse")
 
 

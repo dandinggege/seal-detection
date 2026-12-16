@@ -16,6 +16,13 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+from postprocess import postprocess as _apply_postprocess
+
+
+def apply_postprocess(algo_name, mask, img=None):
+    """调用 postprocess 模块中该算法对应的后处理。"""
+    return _apply_postprocess(algo_name, mask, img)
+
 
 def init_args(description, extra=None):
     """解析命令行参数并加载输入图像，返回 (image_bgr, args)。"""

@@ -31,6 +31,7 @@ def detect(img, min_radius=15):
 def main():
     img, args = common.init_args("Hough Circle 圆形检测")
     mask = detect(img)
+    mask = common.apply_postprocess("hough_circle", mask, img)
     common.save_results(img, mask, args, "hough_circle")
 
 

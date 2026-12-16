@@ -29,6 +29,7 @@ def main():
     img, args = common.init_args("GrabCut 图割分割")
     mask = detect(img)
     mask = common.keep_largest_components(mask, args.min_area)
+    mask = common.apply_postprocess("grabcut", mask, img)
     common.save_results(img, mask, args, "grabcut")
 
 

@@ -26,6 +26,7 @@ def main():
     img, args = common.init_args("Lab 颜色空间检测")
     mask = detect(img)
     mask = common.keep_largest_components(mask, args.min_area)
+    mask = common.apply_postprocess("lab_color", mask, img)
     common.save_results(img, mask, args, "lab_color")
 
 

@@ -38,6 +38,7 @@ ALGO_DIR = ROOT / "methods" / "py_algorithms"
 VAL_DIR = ROOT / "validation-dataset"
 SEAL_DIR = ROOT / "dataset" / "ai-generate-seal-pdfs" / "seal-for-pdf"
 sys.path.insert(0, str(ALGO_DIR))
+import postprocess  # noqa: E402  (methods/py_algorithms/postprocess.py)
 
 # 20 种算法模块名；MATCH_ALGOS 需要模板图
 ALGOS = [
@@ -69,6 +70,8 @@ def parse_args():
     parser.add_argument("--max-det", type=int, default=5,
                         help="每个样本最多记录的检测框数量")
     parser.add_argument("--limit", type=int, default=0, help="每个数据集只处理前 N 个样本，0 表示全部")
+    parser.add_argument("--postprocess", action="store_true",
+                        help="启用按算法分别配置的后处理（methods/py_algorithms/postprocess.py）")
     return parser.parse_args()
 
 
@@ -301,6 +304,8 @@ def main():
                         det_bboxes = []
                     else:
                         mask = run_algo(algo, img, template)
+                        if args.postprocess:
+                            mask = postprocess.postprocess(algo, mask, img)
                         det_bboxes = mask_to_bboxes(mask, args.min_area, args.max_det)
                 except Exception as exc:  # noqa: BLE001
                     print(f"[错误] {ds_name}/{sid} / {algo}: {exc}")

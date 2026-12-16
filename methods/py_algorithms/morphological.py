@@ -25,6 +25,7 @@ def main():
     img, args = common.init_args("形态学处理")
     mask = detect(img)
     mask = common.keep_largest_components(mask, args.min_area)
+    mask = common.apply_postprocess("morphological", mask, img)
     common.save_results(img, mask, args, "morphological")
 
 

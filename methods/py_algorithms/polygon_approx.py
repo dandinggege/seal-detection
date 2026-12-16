@@ -33,6 +33,7 @@ def detect(img, min_area_ratio=0.001):
 def main():
     img, args = common.init_args("Polygon Approximation 多边形近似")
     mask = detect(img)
+    mask = common.apply_postprocess("polygon_approx", mask, img)
     common.save_results(img, mask, args, "polygon_approx")
 
 

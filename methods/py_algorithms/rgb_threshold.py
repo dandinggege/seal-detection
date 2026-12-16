@@ -22,6 +22,7 @@ def main():
     img, args = common.init_args("RGB 颜色阈值检测")
     mask = detect(img)
     mask = common.keep_largest_components(mask, args.min_area)
+    mask = common.apply_postprocess("rgb_threshold", mask, img)
     common.save_results(img, mask, args, "rgb_threshold")
 
 

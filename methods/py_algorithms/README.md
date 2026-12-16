@@ -8,6 +8,7 @@
 ```
 python_algorithms/
 ├── common.py              # 公共工具：参数解析、结果保存、连通域筛选
+├── postprocess.py         # 20 种算法分别配置的 mask 后处理
 ├── run_all.py             # 批量运行所有无需模板的算法
 ├── requirements.txt       # 依赖清单
 ├── hsv_red.py             # 1  HSV 红色阈值检测
@@ -66,6 +67,25 @@ python3 sift.py <图像> --template <模板图>
 | `--out-dir DIR` | 输出目录（默认 `results/`） |
 | `--min-area N` | 过滤面积小于 N 的连通域 |
 | `--show` | 弹窗显示结果 |
+
+## 后处理
+
+`postprocess.py` 为 20 种算法分别配置了对应的 mask 后处理，单文件运行、
+`run_all.py` 以及评估脚本 `--postprocess` 都会调用：
+
+| 算法类型 | 算法 | 后处理策略 |
+|----------|------|------------|
+| 颜色阈值 | hsv_red / hsv_blue / hsv_multi / rgb_threshold / lab_color | 3×3 开运算去噪点、小核闭运算连接笔画、填孔、碎片近邻聚类 |
+| 灰度阈值 | gray_threshold | 若已有近方形大连通域则直接填孔，否则闭运算 + 近邻聚类（合并印章字符） |
+| 自适应/Otsu | adaptive_threshold / otsu | 开运算去毛刺 + 闭运算 + 填孔 |
+| 连通域 | connected_components | 闭运算 + 近邻聚类 |
+| 轮廓/形态学 | contour_detection / morphological | 开闭运算去毛刺 + 连接断裂 + 填孔 |
+| 几何 | hough_circle / hough_ellipse / polygon_approx | 填孔、包含框去重 |
+| 直线 | hough_line | 较大核聚类，把线段围成候选矩形 |
+| 分割 | watershed / grabcut | watershed 仅填孔；grabcut 开闭运算 + 聚类 |
+| 匹配 | template_matching / orb / sift | 填孔（单区域输出） |
+
+后处理参数（核尺寸、面积占比阈值）按图像短边自适应计算。
 
 ## 输出文件
 

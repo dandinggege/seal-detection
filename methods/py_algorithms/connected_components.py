@@ -26,6 +26,7 @@ def main():
     img, args = common.init_args("Connected Components 连通域检测")
     mask = detect(img)
     mask = common.keep_largest_components(mask, args.min_area)
+    mask = common.apply_postprocess("connected_components", mask, img)
     common.save_results(img, mask, args, "connected_components")
 
 

@@ -43,6 +43,7 @@ def main():
             mod = importlib.import_module(module_name)
             mask = mod.detect(img)
             mask = common.keep_largest_components(mask, args.min_area)
+            mask = common.apply_postprocess(module_name, mask, img)
             common.save_results(img, mask, args, module_name)
         except Exception as exc:  # noqa: BLE001
             print(f"[{module_name}] 运行失败：{exc}")
