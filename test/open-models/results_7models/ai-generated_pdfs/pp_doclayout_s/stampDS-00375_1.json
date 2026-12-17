@@ -1,0 +1,23 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_doclayout_s",
+  "model_title": "PP-DocLayout-S",
+  "sample": "stampDS-00375_1",
+  "source_file": "stampDS-00375_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      689,
+      1131,
+      1006,
+      1456
+    ]
+  ],
+  "det_bboxes": [],
+  "detections": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 226.84
+}

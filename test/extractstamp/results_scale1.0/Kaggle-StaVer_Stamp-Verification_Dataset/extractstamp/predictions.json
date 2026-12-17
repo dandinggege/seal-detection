@@ -1,0 +1,9586 @@
+[
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00001",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        249,
+        197,
+        661,
+        266
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 185.0,
+    "server_ms": 47.35,
+    "red_pixels": 7901,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00002",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        687,
+        612,
+        1067,
+        793
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.7,
+    "server_ms": 32.21,
+    "red_pixels": 6697,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00003",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        122,
+        217,
+        487,
+        449
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.2,
+    "server_ms": 31.86,
+    "red_pixels": 5768,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00004",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        281,
+        215,
+        699,
+        304
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 32.12,
+    "red_pixels": 5461,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00005",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        526,
+        658,
+        957,
+        716
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.9,
+    "server_ms": 37.57,
+    "red_pixels": 17478,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00006",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1043,
+        596,
+        1465,
+        688
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.4,
+    "server_ms": 39.63,
+    "red_pixels": 5168,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00007",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        452,
+        1724,
+        870,
+        1835
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.4,
+    "server_ms": 40.03,
+    "red_pixels": 10519,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00008",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.8,
+    "server_ms": 31.64,
+    "red_pixels": 7309,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00009",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        573,
+        768,
+        904,
+        1036
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.5,
+    "server_ms": 32.03,
+    "red_pixels": 3601,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00010",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.6,
+    "server_ms": 39.55,
+    "red_pixels": 8194,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00011",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        553,
+        742,
+        917,
+        999
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.4,
+    "server_ms": 32.43,
+    "red_pixels": 3347,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00012",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        775,
+        333,
+        983,
+        518
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.3,
+    "server_ms": 39.76,
+    "red_pixels": 12319,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00013",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        851,
+        391,
+        1081,
+        619
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.1,
+    "server_ms": 31.68,
+    "red_pixels": 5359,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00014",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        635,
+        146,
+        846,
+        363
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 184.9,
+    "server_ms": 43.13,
+    "red_pixels": 32610,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00015",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.7,
+    "server_ms": 32.52,
+    "red_pixels": 6058,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00016",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        587,
+        193,
+        973,
+        241
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.8,
+    "server_ms": 32.29,
+    "red_pixels": 5808,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00017",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1168,
+        43,
+        1554,
+        196
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.7,
+    "server_ms": 32.59,
+    "red_pixels": 7738,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00018",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        112,
+        133,
+        489,
+        328
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.3,
+    "server_ms": 42.18,
+    "red_pixels": 6216,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00019",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1295,
+        83,
+        1585,
+        378
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.2,
+    "server_ms": 39.32,
+    "red_pixels": 16711,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00020",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        653,
+        1561,
+        973,
+        1732
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.6,
+    "server_ms": 33.29,
+    "red_pixels": 9181,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00021",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.1,
+    "server_ms": 31.99,
+    "red_pixels": 20996,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00022",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        598,
+        626,
+        936,
+        692
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.4,
+    "server_ms": 31.39,
+    "red_pixels": 4936,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00023",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        526,
+        1616,
+        888,
+        1727
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.1,
+    "server_ms": 33.36,
+    "red_pixels": 6804,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00024",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        521,
+        1804,
+        867,
+        1912
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.0,
+    "server_ms": 34.2,
+    "red_pixels": 6110,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00025",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        194,
+        175,
+        611,
+        265
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.2,
+    "server_ms": 32.16,
+    "red_pixels": 7029,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00026",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        455,
+        201,
+        854,
+        297
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.1,
+    "server_ms": 36.33,
+    "red_pixels": 16633,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00027",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.3,
+    "server_ms": 32.71,
+    "red_pixels": 7101,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00028",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1028,
+        659,
+        1406,
+        791
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.1,
+    "server_ms": 33.97,
+    "red_pixels": 5737,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00029",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        125,
+        159,
+        503,
+        236
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.0,
+    "server_ms": 30.41,
+    "red_pixels": 4816,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00030",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1004,
+        642,
+        1416,
+        737
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.6,
+    "server_ms": 32.19,
+    "red_pixels": 6465,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00031",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.4,
+    "server_ms": 39.87,
+    "red_pixels": 6575,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00032",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        495,
+        640,
+        880,
+        777
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 163.1,
+    "server_ms": 31.19,
+    "red_pixels": 5670,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00033",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        112,
+        138,
+        606,
+        352
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.2,
+    "server_ms": 36.21,
+    "red_pixels": 16454,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00034",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        553,
+        1698,
+        1044,
+        1899
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.5,
+    "server_ms": 34.36,
+    "red_pixels": 4104,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00035",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        600,
+        1801,
+        1094,
+        1965
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.7,
+    "server_ms": 33.56,
+    "red_pixels": 4682,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00036",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        489,
+        1777,
+        941,
+        1949
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.0,
+    "server_ms": 32.28,
+    "red_pixels": 8726,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00037",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1088,
+        200,
+        1493,
+        273
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.8,
+    "server_ms": 32.66,
+    "red_pixels": 4932,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00038",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        90,
+        215,
+        450,
+        497
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.5,
+    "server_ms": 32.89,
+    "red_pixels": 4299,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00039",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.0,
+    "server_ms": 31.57,
+    "red_pixels": 8621,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00040",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        437,
+        798,
+        814,
+        1007
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.4,
+    "server_ms": 31.94,
+    "red_pixels": 3799,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00041",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.0,
+    "server_ms": 32.47,
+    "red_pixels": 5273,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00042",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        207,
+        824,
+        590,
+        972
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.8,
+    "server_ms": 33.36,
+    "red_pixels": 2307,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00043",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        206,
+        1712,
+        533,
+        1796
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.2,
+    "server_ms": 31.81,
+    "red_pixels": 4292,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00044",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        942,
+        651,
+        1417,
+        808
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.8,
+    "server_ms": 39.59,
+    "red_pixels": 12700,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00045",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        925,
+        489,
+        1371,
+        626
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.3,
+    "server_ms": 31.84,
+    "red_pixels": 10616,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00046",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        914,
+        456,
+        1344,
+        529
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.4,
+    "server_ms": 31.92,
+    "red_pixels": 5513,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00047",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        759,
+        199,
+        967,
+        428
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 33.52,
+    "red_pixels": 7494,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00048",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        561,
+        1524,
+        827,
+        1838
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.3,
+    "server_ms": 40.19,
+    "red_pixels": 10173,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00049",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.1,
+    "server_ms": 40.29,
+    "red_pixels": 15858,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00050",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        983,
+        603,
+        1217,
+        869
+      ],
+      [
+        1218,
+        603,
+        1451,
+        869
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.6,
+    "server_ms": 32.93,
+    "red_pixels": 1581,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00051",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        474,
+        1664,
+        616,
+        1870
+      ],
+      [
+        617,
+        1664,
+        759,
+        1870
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.7,
+    "server_ms": 32.5,
+    "red_pixels": 4670,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00052",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        109,
+        75,
+        257,
+        172
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.7,
+    "server_ms": 33.07,
+    "red_pixels": 10075,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00053",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        80,
+        54,
+        238,
+        162
+      ],
+      [
+        141,
+        835,
+        471,
+        938
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.4,
+    "server_ms": 33.16,
+    "red_pixels": 4294,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00054",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        397,
+        159,
+        640,
+        355
+      ],
+      [
+        641,
+        159,
+        883,
+        355
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.0,
+    "server_ms": 33.0,
+    "red_pixels": 5545,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00055",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        149,
+        62,
+        299,
+        170
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.6,
+    "server_ms": 32.34,
+    "red_pixels": 3938,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00056",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        254,
+        154,
+        608,
+        299
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.5,
+    "server_ms": 39.78,
+    "red_pixels": 5110,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00057",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        204,
+        93,
+        532,
+        244
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.7,
+    "server_ms": 34.98,
+    "red_pixels": 2512,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00058",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1054,
+        214,
+        1358,
+        291
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.9,
+    "server_ms": 31.59,
+    "red_pixels": 8262,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00059",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.2,
+    "server_ms": 32.37,
+    "red_pixels": 6759,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00060",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        46,
+        236,
+        442,
+        450
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.5,
+    "server_ms": 31.81,
+    "red_pixels": 5368,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00061",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        122,
+        155,
+        425,
+        444
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.3,
+    "server_ms": 32.53,
+    "red_pixels": 2187,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00062",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        188,
+        1809,
+        595,
+        1912
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.8,
+    "server_ms": 33.23,
+    "red_pixels": 6038,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00063",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        975,
+        443,
+        1462,
+        516
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.3,
+    "server_ms": 40.35,
+    "red_pixels": 7298,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00064",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1047,
+        745,
+        1488,
+        807
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.2,
+    "server_ms": 40.69,
+    "red_pixels": 21297,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00065",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1109,
+        728,
+        1515,
+        949
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.8,
+    "server_ms": 32.92,
+    "red_pixels": 5398,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00066",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        151,
+        640,
+        361,
+        703
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.6,
+    "server_ms": 32.75,
+    "red_pixels": 10783,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00067",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        158,
+        646,
+        360,
+        703
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.3,
+    "server_ms": 31.91,
+    "red_pixels": 4352,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00068",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        149,
+        645,
+        360,
+        696
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.1,
+    "server_ms": 31.95,
+    "red_pixels": 12086,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00069",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.9,
+    "server_ms": 33.14,
+    "red_pixels": 10098,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00070",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        487,
+        219,
+        1000,
+        355
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.6,
+    "server_ms": 33.31,
+    "red_pixels": 6544,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00071",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        619,
+        122,
+        1102,
+        249
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 163.7,
+    "server_ms": 31.77,
+    "red_pixels": 2926,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00072",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        487,
+        196,
+        1010,
+        339
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.3,
+    "server_ms": 39.98,
+    "red_pixels": 23961,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00073",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.9,
+    "server_ms": 40.49,
+    "red_pixels": 30310,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00074",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1052,
+        85,
+        1562,
+        225
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.6,
+    "server_ms": 32.97,
+    "red_pixels": 3450,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00075",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        180,
+        1798,
+        643,
+        1888
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.7,
+    "server_ms": 41.32,
+    "red_pixels": 14251,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00076",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        157,
+        1870,
+        616,
+        1965
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.9,
+    "server_ms": 40.53,
+    "red_pixels": 7910,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00077",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        246,
+        1673,
+        674,
+        1737
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 32.1,
+    "red_pixels": 4754,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00078",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        613,
+        1687,
+        1031,
+        1886
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.1,
+    "server_ms": 32.18,
+    "red_pixels": 6179,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00079",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        302,
+        1709,
+        774,
+        1988
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.7,
+    "server_ms": 41.46,
+    "red_pixels": 8938,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00080",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.2,
+    "server_ms": 40.97,
+    "red_pixels": 10527,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00081",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        305,
+        785,
+        729,
+        1035
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.2,
+    "server_ms": 32.59,
+    "red_pixels": 3387,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00082",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        711,
+        180,
+        872,
+        347
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.3,
+    "server_ms": 39.73,
+    "red_pixels": 12332,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00083",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        640,
+        671,
+        859,
+        888
+      ],
+      [
+        860,
+        671,
+        1078,
+        888
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.2,
+    "server_ms": 32.7,
+    "red_pixels": 1932,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00084",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        656,
+        600,
+        1411,
+        685
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.8,
+    "server_ms": 33.89,
+    "red_pixels": 5179,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00085",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        605,
+        564,
+        1345,
+        646
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.8,
+    "server_ms": 40.43,
+    "red_pixels": 25603,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00086",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        672,
+        935,
+        1408,
+        994
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.5,
+    "server_ms": 33.48,
+    "red_pixels": 5903,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00087",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        694,
+        1859,
+        1437,
+        1914
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.2,
+    "server_ms": 32.78,
+    "red_pixels": 5827,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00088",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        591,
+        1611,
+        1313,
+        1803
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.2,
+    "server_ms": 39.98,
+    "red_pixels": 6191,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00089",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        678,
+        892,
+        1417,
+        1068
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.8,
+    "server_ms": 38.85,
+    "red_pixels": 7786,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00090",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 185.2,
+    "server_ms": 40.4,
+    "red_pixels": 9942,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00091",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        590,
+        615,
+        1225,
+        680
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.1,
+    "server_ms": 33.33,
+    "red_pixels": 1963,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00092",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        634,
+        1826,
+        1266,
+        1937
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.0,
+    "server_ms": 40.88,
+    "red_pixels": 14071,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00093",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        644,
+        1786,
+        1294,
+        1874
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.5,
+    "server_ms": 35.74,
+    "red_pixels": 5894,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00094",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        748,
+        508,
+        1360,
+        711
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.3,
+    "server_ms": 38.38,
+    "red_pixels": 16568,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00095",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        572,
+        1815,
+        1219,
+        1873
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.0,
+    "server_ms": 39.66,
+    "red_pixels": 17023,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00096",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        645,
+        1691,
+        1278,
+        1750
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.1,
+    "server_ms": 39.66,
+    "red_pixels": 16306,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00097",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        80,
+        113,
+        731,
+        182
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.0,
+    "server_ms": 39.15,
+    "red_pixels": 4760,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00098",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.7,
+    "server_ms": 31.04,
+    "red_pixels": 13683,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00099",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        450,
+        716,
+        658,
+        906
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.6,
+    "server_ms": 32.22,
+    "red_pixels": 2858,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00100",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.2,
+    "server_ms": 39.5,
+    "red_pixels": 13845,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00101",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        271,
+        743,
+        417,
+        867
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.5,
+    "server_ms": 31.93,
+    "red_pixels": 2941,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00102",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        538,
+        1661,
+        748,
+        1853
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.1,
+    "server_ms": 39.35,
+    "red_pixels": 8052,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00103",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        273,
+        1811,
+        480,
+        2073
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.5,
+    "server_ms": 32.43,
+    "red_pixels": 8097,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00104",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        563,
+        1775,
+        812,
+        2062
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.2,
+    "server_ms": 39.83,
+    "red_pixels": 28191,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00105",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        669,
+        1714,
+        917,
+        2020
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.4,
+    "server_ms": 40.67,
+    "red_pixels": 12118,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00106",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        259,
+        1760,
+        484,
+        2002
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.8,
+    "server_ms": 39.63,
+    "red_pixels": 14589,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00107",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        283,
+        1775,
+        526,
+        2039
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.4,
+    "server_ms": 32.65,
+    "red_pixels": 6868,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00108",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        677,
+        1730,
+        933,
+        2076
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.2,
+    "server_ms": 32.54,
+    "red_pixels": 5043,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00109",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.8,
+    "server_ms": 33.07,
+    "red_pixels": 8334,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00110",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        518,
+        703,
+        751,
+        1014
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.7,
+    "server_ms": 32.66,
+    "red_pixels": 2772,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00111",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        429,
+        1798,
+        650,
+        2017
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.6,
+    "server_ms": 40.37,
+    "red_pixels": 21458,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00112",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        788,
+        1809,
+        1016,
+        2049
+      ],
+      [
+        1017,
+        1809,
+        1245,
+        2049
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.9,
+    "server_ms": 40.41,
+    "red_pixels": 18237,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00113",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        492,
+        1612,
+        721,
+        1828
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.6,
+    "server_ms": 41.66,
+    "red_pixels": 9455,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00114",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        500,
+        1759,
+        764,
+        2020
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.6,
+    "server_ms": 35.3,
+    "red_pixels": 6424,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00115",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        318,
+        1730,
+        561,
+        1952
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.9,
+    "server_ms": 31.97,
+    "red_pixels": 11796,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00116",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1147,
+        1785,
+        1382,
+        2010
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.7,
+    "server_ms": 32.05,
+    "red_pixels": 4582,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00117",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        183,
+        1679,
+        394,
+        1878
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.9,
+    "server_ms": 40.7,
+    "red_pixels": 9092,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00118",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.9,
+    "server_ms": 32.56,
+    "red_pixels": 5126,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00119",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        529,
+        856,
+        761,
+        1120
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.9,
+    "server_ms": 32.3,
+    "red_pixels": 2191,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00120",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        363,
+        1632,
+        587,
+        1859
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.3,
+    "server_ms": 33.01,
+    "red_pixels": 3401,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00121",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        579,
+        1833,
+        724,
+        1983
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.0,
+    "server_ms": 39.59,
+    "red_pixels": 5513,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00122",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.7,
+    "server_ms": 32.97,
+    "red_pixels": 6396,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00123",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1142,
+        743,
+        1334,
+        919
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.0,
+    "server_ms": 33.38,
+    "red_pixels": 2340,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00124",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        305,
+        1819,
+        468,
+        1986
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.9,
+    "server_ms": 32.92,
+    "red_pixels": 9496,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00125",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        346,
+        1797,
+        518,
+        1959
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.6,
+    "server_ms": 32.59,
+    "red_pixels": 7053,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00126",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        479,
+        1661,
+        656,
+        1841
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 31.4,
+    "red_pixels": 4041,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00127",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.3,
+    "server_ms": 32.84,
+    "red_pixels": 5279,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00128",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1194,
+        1771,
+        1393,
+        1970
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.6,
+    "server_ms": 32.12,
+    "red_pixels": 6009,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00129",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        653,
+        1767,
+        888,
+        2044
+      ],
+      [
+        889,
+        1767,
+        1123,
+        2044
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.8,
+    "server_ms": 40.42,
+    "red_pixels": 30865,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00130",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        976,
+        1630,
+        1240,
+        1861
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.3,
+    "server_ms": 40.71,
+    "red_pixels": 8612,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00131",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        657,
+        1775,
+        915,
+        2023
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.4,
+    "server_ms": 32.36,
+    "red_pixels": 11775,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00132",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        697,
+        1692,
+        980,
+        1975
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.6,
+    "server_ms": 32.31,
+    "red_pixels": 7469,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00133",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        996,
+        1833,
+        1145,
+        1972
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.7,
+    "server_ms": 32.78,
+    "red_pixels": 4907,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00134",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        966,
+        1731,
+        1201,
+        2014
+      ],
+      [
+        729,
+        1747,
+        965,
+        2011
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.2,
+    "server_ms": 39.15,
+    "red_pixels": 7262,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00135",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 191.6,
+    "server_ms": 45.71,
+    "red_pixels": 24878,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00136",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1026,
+        1723,
+        1287,
+        1991
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.2,
+    "server_ms": 32.73,
+    "red_pixels": 2932,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00137",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.4,
+    "server_ms": 40.03,
+    "red_pixels": 14219,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00138",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1115,
+        706,
+        1247,
+        850
+      ],
+      [
+        277,
+        1668,
+        568,
+        1938
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.4,
+    "server_ms": 33.43,
+    "red_pixels": 5509,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00139",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.7,
+    "server_ms": 32.37,
+    "red_pixels": 12646,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00140",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        687,
+        909,
+        1031,
+        1342
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.5,
+    "server_ms": 31.31,
+    "red_pixels": 4254,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00141",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        573,
+        1759,
+        866,
+        2000
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.9,
+    "server_ms": 40.21,
+    "red_pixels": 14022,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00142",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.9,
+    "server_ms": 39.71,
+    "red_pixels": 6648,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00143",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        769,
+        830,
+        1041,
+        1197
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.0,
+    "server_ms": 31.81,
+    "red_pixels": 3435,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00144",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.6,
+    "server_ms": 33.12,
+    "red_pixels": 7817,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00145",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        648,
+        719,
+        988,
+        1051
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.3,
+    "server_ms": 33.13,
+    "red_pixels": 1129,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00146",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        732,
+        1685,
+        973,
+        1973
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.5,
+    "server_ms": 40.42,
+    "red_pixels": 7893,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00147",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        550,
+        1695,
+        891,
+        1925
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.1,
+    "server_ms": 39.94,
+    "red_pixels": 12158,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00148",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        674,
+        1616,
+        946,
+        1957
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.9,
+    "server_ms": 32.59,
+    "red_pixels": 3852,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00149",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        553,
+        1745,
+        801,
+        2068
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.4,
+    "server_ms": 32.8,
+    "red_pixels": 7044,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00150",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        716,
+        1606,
+        988,
+        1933
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.6,
+    "server_ms": 32.71,
+    "red_pixels": 9760,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00151",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.7,
+    "server_ms": 39.68,
+    "red_pixels": 10227,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00152",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        640,
+        626,
+        932,
+        999
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.4,
+    "server_ms": 31.91,
+    "red_pixels": 2926,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00153",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.9,
+    "server_ms": 39.37,
+    "red_pixels": 15950,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00154",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        722,
+        756,
+        1002,
+        1094
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.9,
+    "server_ms": 33.3,
+    "red_pixels": 2440,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00155",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        819,
+        1650,
+        1066,
+        1989
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.3,
+    "server_ms": 40.31,
+    "red_pixels": 10522,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00156",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        661,
+        1590,
+        928,
+        1952
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.1,
+    "server_ms": 39.84,
+    "red_pixels": 15007,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00157",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        804,
+        1732,
+        1049,
+        2054
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 186.8,
+    "server_ms": 38.89,
+    "red_pixels": 14960,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00158",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2297
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 148.0,
+    "server_ms": 32.9,
+    "red_pixels": 10704,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00159",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        695,
+        735,
+        941,
+        1067
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.7,
+    "server_ms": 33.52,
+    "red_pixels": 2460,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00160",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        724,
+        1627,
+        959,
+        1941
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.4,
+    "server_ms": 31.97,
+    "red_pixels": 6090,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00161",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        674,
+        1695,
+        970,
+        2018
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.1,
+    "server_ms": 38.89,
+    "red_pixels": 21657,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00162",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        680,
+        1751,
+        946,
+        2057
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.7,
+    "server_ms": 39.54,
+    "red_pixels": 12967,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00163",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.9,
+    "server_ms": 32.05,
+    "red_pixels": 7625,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00164",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        790,
+        706,
+        1041,
+        1014
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.4,
+    "server_ms": 31.65,
+    "red_pixels": 3297,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00165",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        709,
+        1677,
+        946,
+        1991
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.6,
+    "server_ms": 33.26,
+    "red_pixels": 6438,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00166",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.6,
+    "server_ms": 32.46,
+    "red_pixels": 8488,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00167",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        627,
+        766,
+        862,
+        1041
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.2,
+    "server_ms": 32.99,
+    "red_pixels": 6805,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00168",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        690,
+        1542,
+        1023,
+        1915
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.7,
+    "server_ms": 39.6,
+    "red_pixels": 7600,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00169",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        616,
+        555,
+        817,
+        766
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.0,
+    "server_ms": 40.76,
+    "red_pixels": 23119,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00170",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        706,
+        629,
+        1041,
+        999
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.8,
+    "server_ms": 31.49,
+    "red_pixels": 3985,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00171",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        600,
+        497,
+        767,
+        756
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.4,
+    "server_ms": 33.12,
+    "red_pixels": 6468,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00172",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        558,
+        473,
+        922,
+        840
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.6,
+    "server_ms": 40.17,
+    "red_pixels": 26768,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00173",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1009,
+        478,
+        1324,
+        743
+      ],
+      [
+        693,
+        479,
+        1008,
+        743
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.6,
+    "server_ms": 40.89,
+    "red_pixels": 17773,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00174",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.1,
+    "server_ms": 32.41,
+    "red_pixels": 2371,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00175",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        727,
+        558,
+        988,
+        793
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.7,
+    "server_ms": 32.68,
+    "red_pixels": 7183,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00176",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.7,
+    "server_ms": 33.32,
+    "red_pixels": 2466,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00177",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        492,
+        518,
+        702,
+        904
+      ],
+      [
+        703,
+        518,
+        912,
+        904
+      ]
+    ],
+    "det_bboxes": [
+      [
+        1046,
+        136,
+        1240,
+        330
+      ]
+    ],
+    "best_iou": 0.0,
+    "wall_ms": 184.3,
+    "server_ms": 42.31,
+    "red_pixels": 26419,
+    "circles": [
+      {
+        "x": 1143.5,
+        "y": 232.5,
+        "radius": 97.0
+      }
+    ]
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00178",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.7,
+    "server_ms": 32.05,
+    "red_pixels": 2929,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00179",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        734,
+        1598,
+        1055,
+        1994
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.7,
+    "server_ms": 41.68,
+    "red_pixels": 20276,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00180",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        806,
+        513,
+        1028,
+        753
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 185.3,
+    "server_ms": 40.73,
+    "red_pixels": 9207,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00181",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.2,
+    "server_ms": 31.88,
+    "red_pixels": 3480,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00182",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        489,
+        558,
+        771,
+        782
+      ],
+      [
+        772,
+        558,
+        1054,
+        782
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.4,
+    "server_ms": 41.29,
+    "red_pixels": 41934,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00183",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        809,
+        531,
+        991,
+        756
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.4,
+    "server_ms": 39.72,
+    "red_pixels": 24536,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00184",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        864,
+        1693,
+        1110,
+        2025
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.6,
+    "server_ms": 32.2,
+    "red_pixels": 5229,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00185",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        656,
+        531,
+        941,
+        867
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.8,
+    "server_ms": 40.05,
+    "red_pixels": 8353,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00186",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        782,
+        492,
+        965,
+        637
+      ],
+      [
+        782,
+        638,
+        965,
+        782
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.8,
+    "server_ms": 40.57,
+    "red_pixels": 17626,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00187",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        701,
+        492,
+        921,
+        745
+      ],
+      [
+        922,
+        492,
+        1142,
+        745
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.9,
+    "server_ms": 39.75,
+    "red_pixels": 18779,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00188",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        724,
+        468,
+        909,
+        787
+      ],
+      [
+        910,
+        468,
+        1094,
+        787
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.2,
+    "server_ms": 40.53,
+    "red_pixels": 19624,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00189",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        769,
+        407,
+        959,
+        698
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.9,
+    "server_ms": 33.76,
+    "red_pixels": 5584,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00190",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        933,
+        518,
+        1134,
+        737
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.0,
+    "server_ms": 32.46,
+    "red_pixels": 10992,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00191",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1311,
+        764,
+        1527,
+        1036
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.6,
+    "server_ms": 40.29,
+    "red_pixels": 9149,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00192",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        904,
+        460,
+        1118,
+        719
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.6,
+    "server_ms": 37.62,
+    "red_pixels": 8937,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00193",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        814,
+        465,
+        1085,
+        698
+      ],
+      [
+        1086,
+        465,
+        1356,
+        698
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.5,
+    "server_ms": 40.24,
+    "red_pixels": 18822,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00194",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        682,
+        473,
+        907,
+        714
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.9,
+    "server_ms": 32.91,
+    "red_pixels": 5336,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00195",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        711,
+        531,
+        954,
+        803
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.5,
+    "server_ms": 33.08,
+    "red_pixels": 8348,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00196",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.1,
+    "server_ms": 32.38,
+    "red_pixels": 4907,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00197",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.5,
+    "server_ms": 38.85,
+    "red_pixels": 9960,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00198",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        925,
+        843,
+        1218,
+        1141
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.7,
+    "server_ms": 32.19,
+    "red_pixels": 2919,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00199",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1184,
+        1716,
+        1393,
+        1957
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.9,
+    "server_ms": 39.69,
+    "red_pixels": 5892,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00200",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1221,
+        1745,
+        1456,
+        1959
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.7,
+    "server_ms": 40.59,
+    "red_pixels": 14696,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00201",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        658,
+        209,
+        843,
+        521
+      ],
+      [
+        844,
+        209,
+        1028,
+        521
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.6,
+    "server_ms": 32.96,
+    "red_pixels": 8496,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00202",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.5,
+    "server_ms": 32.6,
+    "red_pixels": 2300,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00203",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        695,
+        360,
+        904,
+        597
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.7,
+    "server_ms": 39.37,
+    "red_pixels": 14109,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00204",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1276,
+        1722,
+        1493,
+        1981
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.6,
+    "server_ms": 39.76,
+    "red_pixels": 7292,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00205",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        790,
+        183,
+        1073,
+        418
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.7,
+    "server_ms": 40.04,
+    "red_pixels": 9087,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00206",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        746,
+        436,
+        944,
+        690
+      ],
+      [
+        945,
+        436,
+        1142,
+        690
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.4,
+    "server_ms": 41.39,
+    "red_pixels": 16988,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00207",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1065,
+        465,
+        1316,
+        782
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.2,
+    "server_ms": 38.81,
+    "red_pixels": 5493,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00208",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.9,
+    "server_ms": 40.1,
+    "red_pixels": 26855,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00209",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        636,
+        532,
+        944,
+        723
+      ],
+      [
+        636,
+        724,
+        944,
+        915
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.7,
+    "server_ms": 33.76,
+    "red_pixels": 2641,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00210",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        632,
+        93,
+        875,
+        537
+      ],
+      [
+        876,
+        93,
+        1118,
+        537
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.1,
+    "server_ms": 41.81,
+    "red_pixels": 23293,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00211",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        553,
+        502,
+        1049,
+        956
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.8,
+    "server_ms": 39.29,
+    "red_pixels": 11957,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00212",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.3,
+    "server_ms": 33.3,
+    "red_pixels": 2285,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00213",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        286,
+        146,
+        796,
+        291
+      ],
+      [
+        400,
+        502,
+        986,
+        809
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.9,
+    "server_ms": 32.28,
+    "red_pixels": 16793,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00214",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        376,
+        864,
+        996,
+        1194
+      ],
+      [
+        788,
+        1740,
+        1229,
+        1859
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.5,
+    "server_ms": 32.31,
+    "red_pixels": 6234,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00215",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        759,
+        898,
+        1179,
+        1028
+      ],
+      [
+        540,
+        1717,
+        1157,
+        2049
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.0,
+    "server_ms": 39.47,
+    "red_pixels": 8934,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00216",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        439,
+        478,
+        1036,
+        809
+      ],
+      [
+        577,
+        890,
+        978,
+        1020
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.4,
+    "server_ms": 33.33,
+    "red_pixels": 6471,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00217",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        265,
+        848,
+        685,
+        1059
+      ],
+      [
+        870,
+        869,
+        1485,
+        1207
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 33.38,
+    "red_pixels": 3015,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00218",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        524,
+        471,
+        840,
+        943
+      ],
+      [
+        841,
+        471,
+        1157,
+        943
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.8,
+    "server_ms": 40.09,
+    "red_pixels": 13043,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00219",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        922,
+        690,
+        1350,
+        798
+      ],
+      [
+        109,
+        766,
+        769,
+        1131
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.1,
+    "server_ms": 34.47,
+    "red_pixels": 2243,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00220",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        513,
+        465,
+        1118,
+        830
+      ],
+      [
+        764,
+        946,
+        1171,
+        1022
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.7,
+    "server_ms": 33.11,
+    "red_pixels": 5158,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00221",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        753,
+        925,
+        1173,
+        1009
+      ],
+      [
+        571,
+        1775,
+        1150,
+        2081
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.8,
+    "server_ms": 33.56,
+    "red_pixels": 7699,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00222",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        487,
+        531,
+        1091,
+        872
+      ],
+      [
+        727,
+        911,
+        1134,
+        983
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.9,
+    "server_ms": 41.07,
+    "red_pixels": 12185,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00223",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        756,
+        885,
+        1163,
+        970
+      ],
+      [
+        545,
+        1722,
+        1147,
+        2052
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.2,
+    "server_ms": 33.1,
+    "red_pixels": 9206,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00224",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        538,
+        570,
+        1120,
+        872
+      ],
+      [
+        752,
+        938,
+        1142,
+        993
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 184.1,
+    "server_ms": 41.11,
+    "red_pixels": 18057,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00225",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        957,
+        742,
+        1374,
+        827
+      ],
+      [
+        336,
+        843,
+        936,
+        1189
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.6,
+    "server_ms": 33.76,
+    "red_pixels": 3197,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00226",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        629,
+        666,
+        1039,
+        822
+      ],
+      [
+        608,
+        1613,
+        1200,
+        1928
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.7,
+    "server_ms": 32.31,
+    "red_pixels": 7653,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00227",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        418,
+        442,
+        1028,
+        801
+      ],
+      [
+        693,
+        872,
+        1091,
+        983
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.5,
+    "server_ms": 39.38,
+    "red_pixels": 9654,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00228",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        727,
+        674,
+        1200,
+        793
+      ],
+      [
+        611,
+        830,
+        1266,
+        1186
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.2,
+    "server_ms": 33.29,
+    "red_pixels": 3099,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00229",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        421,
+        48,
+        1028,
+        381
+      ],
+      [
+        582,
+        690,
+        1002,
+        853
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.9,
+    "server_ms": 33.18,
+    "red_pixels": 7318,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00230",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        380,
+        110,
+        549,
+        339
+      ],
+      [
+        550,
+        110,
+        718,
+        339
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.7,
+    "server_ms": 41.64,
+    "red_pixels": 18141,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00231",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        381,
+        133,
+        556,
+        344
+      ],
+      [
+        557,
+        133,
+        732,
+        344
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.3,
+    "server_ms": 39.15,
+    "red_pixels": 8142,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00232",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        542,
+        73,
+        887,
+        301
+      ],
+      [
+        642,
+        543,
+        790,
+        726
+      ],
+      [
+        791,
+        543,
+        938,
+        726
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.9,
+    "server_ms": 40.06,
+    "red_pixels": 10566,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00233",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        697,
+        181,
+        1130,
+        403
+      ],
+      [
+        701,
+        534,
+        918,
+        809
+      ],
+      [
+        919,
+        534,
+        1136,
+        809
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.8,
+    "server_ms": 40.64,
+    "red_pixels": 13185,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00234",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        439,
+        70,
+        753,
+        265
+      ],
+      [
+        796,
+        569,
+        969,
+        775
+      ],
+      [
+        970,
+        569,
+        1142,
+        775
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.3,
+    "server_ms": 40.71,
+    "red_pixels": 8702,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00235",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        681,
+        187,
+        968,
+        339
+      ],
+      [
+        845,
+        569,
+        1011,
+        768
+      ],
+      [
+        1012,
+        569,
+        1177,
+        768
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.3,
+    "server_ms": 40.19,
+    "red_pixels": 5150,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00236",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        648,
+        201,
+        951,
+        370
+      ],
+      [
+        849,
+        542,
+        1018,
+        764
+      ],
+      [
+        1019,
+        542,
+        1187,
+        764
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.9,
+    "server_ms": 41.4,
+    "red_pixels": 26542,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00237",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        875,
+        192,
+        1157,
+        347
+      ],
+      [
+        784,
+        555,
+        941,
+        762
+      ],
+      [
+        942,
+        555,
+        1098,
+        762
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.5,
+    "server_ms": 41.03,
+    "red_pixels": 9665,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00238",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        228,
+        113,
+        628,
+        410
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.3,
+    "server_ms": 33.29,
+    "red_pixels": 11746,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00239",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        650,
+        457,
+        1060,
+        764
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.7,
+    "server_ms": 41.63,
+    "red_pixels": 21727,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00240",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        678,
+        45,
+        1091,
+        362
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.5,
+    "server_ms": 32.51,
+    "red_pixels": 5105,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00241",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        423,
+        165,
+        629,
+        286
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.2,
+    "server_ms": 40.65,
+    "red_pixels": 13687,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00242",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        103,
+        70,
+        307,
+        179
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 33.56,
+    "red_pixels": 3372,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00243",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        756,
+        381,
+        983,
+        510
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.6,
+    "server_ms": 39.16,
+    "red_pixels": 7033,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00244",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1154,
+        1797,
+        1377,
+        1962
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.8,
+    "server_ms": 32.72,
+    "red_pixels": 5112,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00245",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        67,
+        1846,
+        466,
+        2031
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.1,
+    "server_ms": 32.1,
+    "red_pixels": 4803,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00246",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        122,
+        1716,
+        518,
+        1962
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.7,
+    "server_ms": 39.27,
+    "red_pixels": 5419,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00247",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        629,
+        183,
+        1039,
+        352
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.3,
+    "server_ms": 32.67,
+    "red_pixels": 5818,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00248",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        598,
+        1701,
+        1218,
+        2052
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.7,
+    "server_ms": 39.86,
+    "red_pixels": 12666,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00249",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        909,
+        1743,
+        1498,
+        2062
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.7,
+    "server_ms": 40.91,
+    "red_pixels": 11234,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00250",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        521,
+        663,
+        1123,
+        991
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.8,
+    "server_ms": 32.55,
+    "red_pixels": 7555,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00251",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        756,
+        431,
+        1253,
+        632
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.8,
+    "server_ms": 33.33,
+    "red_pixels": 4265,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00252",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        661,
+        175,
+        1168,
+        392
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.0,
+    "server_ms": 39.07,
+    "red_pixels": 5700,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00253",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        212,
+        1447,
+        703,
+        1682
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.3,
+    "server_ms": 32.09,
+    "red_pixels": 2004,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00254",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        220,
+        141,
+        471,
+        225
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 185.8,
+    "server_ms": 38.91,
+    "red_pixels": 10470,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00255",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        40,
+        101,
+        270,
+        204
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.4,
+    "server_ms": 30.88,
+    "red_pixels": 3539,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00256",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1197,
+        616,
+        1432,
+        758
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.4,
+    "server_ms": 31.31,
+    "red_pixels": 5217,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00257",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1226,
+        101,
+        1461,
+        209
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.7,
+    "server_ms": 31.2,
+    "red_pixels": 2549,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00258",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        117,
+        77,
+        616,
+        328
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.3,
+    "server_ms": 38.47,
+    "red_pixels": 7022,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00259",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.2,
+    "server_ms": 31.85,
+    "red_pixels": 1257,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00260",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        130,
+        178,
+        558,
+        304
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.8,
+    "server_ms": 38.97,
+    "red_pixels": 17152,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00261",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.7,
+    "server_ms": 32.74,
+    "red_pixels": 1815,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00262",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        281,
+        164,
+        732,
+        223
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.5,
+    "server_ms": 31.84,
+    "red_pixels": 6390,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00263",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.5,
+    "server_ms": 30.24,
+    "red_pixels": 3483,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00264",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        254,
+        201,
+        698,
+        275
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.2,
+    "server_ms": 39.3,
+    "red_pixels": 39920,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00265",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        252,
+        191,
+        674,
+        273
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.4,
+    "server_ms": 32.2,
+    "red_pixels": 7182,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00266",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        191,
+        85,
+        640,
+        157
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.7,
+    "server_ms": 31.39,
+    "red_pixels": 2063,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00267",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        159,
+        133,
+        606,
+        209
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.6,
+    "server_ms": 30.01,
+    "red_pixels": 5418,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00268",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.5,
+    "server_ms": 31.77,
+    "red_pixels": 6623,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00269",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        544,
+        621,
+        1010,
+        732
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.3,
+    "server_ms": 31.23,
+    "red_pixels": 3168,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00270",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        77,
+        114,
+        579,
+        273
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 30.77,
+    "red_pixels": 3720,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00271",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        125,
+        149,
+        611,
+        294
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.0,
+    "server_ms": 31.2,
+    "red_pixels": 7163,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00272",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        93,
+        88,
+        606,
+        199
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.5,
+    "server_ms": 30.89,
+    "red_pixels": 4464,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00273",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        186,
+        180,
+        658,
+        278
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.1,
+    "server_ms": 39.03,
+    "red_pixels": 13441,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00274",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        0,
+        96,
+        487,
+        310
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.3,
+    "server_ms": 39.4,
+    "red_pixels": 5129,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00275",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        54,
+        85,
+        555,
+        320
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.5,
+    "server_ms": 38.85,
+    "red_pixels": 33722,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00276",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        59,
+        106,
+        587,
+        299
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.0,
+    "server_ms": 38.9,
+    "red_pixels": 9433,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00277",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        706,
+        339,
+        970,
+        513
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.5,
+    "server_ms": 31.25,
+    "red_pixels": 6159,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00278",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        114,
+        164,
+        386,
+        291
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.0,
+    "server_ms": 39.35,
+    "red_pixels": 9323,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00279",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        885,
+        761,
+        1126,
+        975
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.6,
+    "server_ms": 31.59,
+    "red_pixels": 6238,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00280",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.7,
+    "server_ms": 31.3,
+    "red_pixels": 2114,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00281",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        228,
+        154,
+        653,
+        294
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.2,
+    "server_ms": 31.0,
+    "red_pixels": 5029,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00282",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        207,
+        178,
+        587,
+        384
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.2,
+    "server_ms": 37.97,
+    "red_pixels": 6548,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00283",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        157,
+        244,
+        561,
+        331
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.2,
+    "server_ms": 31.18,
+    "red_pixels": 6683,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00284",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        175,
+        199,
+        410,
+        323
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.6,
+    "server_ms": 37.76,
+    "red_pixels": 7314,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00285",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        682,
+        661,
+        888,
+        846
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.5,
+    "server_ms": 39.58,
+    "red_pixels": 13667,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00286",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        83,
+        120,
+        347,
+        270
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.9,
+    "server_ms": 37.09,
+    "red_pixels": 11246,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00287",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        368,
+        312,
+        560,
+        414
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.9,
+    "server_ms": 37.75,
+    "red_pixels": 11877,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00288",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        315,
+        286,
+        555,
+        376
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.0,
+    "server_ms": 38.88,
+    "red_pixels": 7841,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00289",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        917,
+        246,
+        1142,
+        360
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.0,
+    "server_ms": 31.55,
+    "red_pixels": 6217,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00290",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        664,
+        1062,
+        1208,
+        1339
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.4,
+    "server_ms": 30.04,
+    "red_pixels": 3695,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00291",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        694,
+        1761,
+        1290,
+        2082
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.4,
+    "server_ms": 38.1,
+    "red_pixels": 20215,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00292",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        625,
+        1746,
+        1236,
+        2076
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.1,
+    "server_ms": 31.32,
+    "red_pixels": 9850,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00293",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1018,
+        579,
+        1348,
+        745
+      ]
+    ],
+    "det_bboxes": [
+      [
+        1313,
+        162,
+        1446,
+        295
+      ]
+    ],
+    "best_iou": 0.0,
+    "wall_ms": 181.9,
+    "server_ms": 40.36,
+    "red_pixels": 13410,
+    "circles": [
+      {
+        "x": 1379.5,
+        "y": 228.5,
+        "radius": 66.30000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00294",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        648,
+        618,
+        1052,
+        727
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.9,
+    "server_ms": 30.28,
+    "red_pixels": 3751,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00295",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        709,
+        328,
+        1060,
+        468
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.1,
+    "server_ms": 29.88,
+    "red_pixels": 5273,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00296",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.8,
+    "server_ms": 31.27,
+    "red_pixels": 3401,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00297",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        336,
+        117,
+        698,
+        275
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.9,
+    "server_ms": 38.24,
+    "red_pixels": 11247,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00298",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        566,
+        463,
+        891,
+        553
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.2,
+    "server_ms": 31.43,
+    "red_pixels": 8514,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00299",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        584,
+        647,
+        962,
+        816
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.2,
+    "server_ms": 31.29,
+    "red_pixels": 2133,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00300",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        308,
+        155,
+        620,
+        250
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.0,
+    "server_ms": 31.51,
+    "red_pixels": 3665,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00301",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1163,
+        226,
+        1492,
+        328
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.0,
+    "server_ms": 31.08,
+    "red_pixels": 7619,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00302",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        682,
+        835,
+        1028,
+        948
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.2,
+    "server_ms": 31.71,
+    "red_pixels": 3005,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00303",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        220,
+        138,
+        550,
+        265
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.8,
+    "server_ms": 32.25,
+    "red_pixels": 6174,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00304",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        510,
+        682,
+        864,
+        774
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.6,
+    "server_ms": 29.91,
+    "red_pixels": 1868,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00305",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        666,
+        1839,
+        1006,
+        1953
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.4,
+    "server_ms": 32.43,
+    "red_pixels": 7271,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00306",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.0,
+    "server_ms": 38.19,
+    "red_pixels": 11156,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00307",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        616,
+        568,
+        933,
+        690
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.9,
+    "server_ms": 31.22,
+    "red_pixels": 1678,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00308",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        730,
+        1602,
+        1078,
+        1699
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.7,
+    "server_ms": 37.69,
+    "red_pixels": 7302,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00309",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        740,
+        230,
+        1023,
+        352
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.5,
+    "server_ms": 37.92,
+    "red_pixels": 22472,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00310",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        188,
+        149,
+        468,
+        289
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.6,
+    "server_ms": 37.15,
+    "red_pixels": 7495,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00311",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1271,
+        35,
+        1546,
+        201
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.6,
+    "server_ms": 30.29,
+    "red_pixels": 1793,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00312",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        444,
+        178,
+        748,
+        307
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.8,
+    "server_ms": 32.32,
+    "red_pixels": 13656,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00313",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        215,
+        120,
+        503,
+        199
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.9,
+    "server_ms": 30.41,
+    "red_pixels": 3569,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00314",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1131,
+        669,
+        1464,
+        745
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.2,
+    "server_ms": 37.36,
+    "red_pixels": 5913,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00315",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        217,
+        162,
+        487,
+        299
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.6,
+    "server_ms": 30.99,
+    "red_pixels": 6899,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00316",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        146,
+        61,
+        405,
+        223
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.1,
+    "server_ms": 37.22,
+    "red_pixels": 10166,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00317",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        323,
+        164,
+        606,
+        315
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.9,
+    "server_ms": 31.99,
+    "red_pixels": 7432,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00318",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        101,
+        75,
+        389,
+        228
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.5,
+    "server_ms": 29.77,
+    "red_pixels": 5258,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00319",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        101,
+        56,
+        402,
+        180
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.7,
+    "server_ms": 37.05,
+    "red_pixels": 9865,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00320",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        674,
+        141,
+        986,
+        328
+      ],
+      [
+        143,
+        149,
+        429,
+        352
+      ],
+      [
+        621,
+        568,
+        994,
+        777
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.9,
+    "server_ms": 30.09,
+    "red_pixels": 8052,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00321",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        458,
+        85,
+        756,
+        246
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.5,
+    "server_ms": 30.09,
+    "red_pixels": 4352,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00322",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        159,
+        149,
+        447,
+        289
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.6,
+    "server_ms": 32.17,
+    "red_pixels": 9503,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00323",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        598,
+        109,
+        859,
+        267
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.7,
+    "server_ms": 39.78,
+    "red_pixels": 16365,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00324",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        447,
+        124,
+        719,
+        232
+      ],
+      [
+        727,
+        663,
+        1062,
+        818
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.4,
+    "server_ms": 32.17,
+    "red_pixels": 2699,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00325",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        172,
+        294,
+        444,
+        376
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 31.13,
+    "red_pixels": 9413,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00326",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        487,
+        1585,
+        1086,
+        1893
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.1,
+    "server_ms": 36.98,
+    "red_pixels": 10500,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00327",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        170,
+        265,
+        484,
+        360
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.6,
+    "server_ms": 36.84,
+    "red_pixels": 8747,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00328",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.6,
+    "server_ms": 32.29,
+    "red_pixels": 4608,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00329",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        170,
+        281,
+        463,
+        386
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.5,
+    "server_ms": 37.67,
+    "red_pixels": 4938,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00330",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        167,
+        452,
+        442,
+        521
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.9,
+    "server_ms": 31.66,
+    "red_pixels": 6513,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00331",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.3,
+    "server_ms": 31.88,
+    "red_pixels": 2790,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00332",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        643,
+        1645,
+        1237,
+        1952
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.4,
+    "server_ms": 30.34,
+    "red_pixels": 4437,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00333",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        722,
+        241,
+        1036,
+        373
+      ],
+      [
+        154,
+        281,
+        455,
+        373
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.3,
+    "server_ms": 33.0,
+    "red_pixels": 8484,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00334",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 181.8,
+    "server_ms": 38.81,
+    "red_pixels": 21206,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00335",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1023,
+        795,
+        1321,
+        917
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.4,
+    "server_ms": 33.12,
+    "red_pixels": 3901,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00336",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1102,
+        1698,
+        1395,
+        1817
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.9,
+    "server_ms": 32.89,
+    "red_pixels": 6651,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00337",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        985,
+        1633,
+        1330,
+        1790
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.0,
+    "server_ms": 39.77,
+    "red_pixels": 19802,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00338",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        915,
+        1587,
+        1250,
+        1738
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.9,
+    "server_ms": 40.25,
+    "red_pixels": 27791,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00339",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 176.0,
+    "server_ms": 33.44,
+    "red_pixels": 9599,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00340",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        685,
+        863,
+        1098,
+        1160
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.2,
+    "server_ms": 32.29,
+    "red_pixels": 3676,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00341",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        577,
+        1654,
+        1010,
+        1958
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 185.1,
+    "server_ms": 41.02,
+    "red_pixels": 14048,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00342",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        693,
+        1555,
+        1126,
+        1878
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.8,
+    "server_ms": 40.42,
+    "red_pixels": 19345,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00343",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1210,
+        872,
+        1395,
+        930
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.0,
+    "server_ms": 33.26,
+    "red_pixels": 7413,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00344",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        809,
+        977,
+        1250,
+        1218
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.9,
+    "server_ms": 32.96,
+    "red_pixels": 5442,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00345",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1250,
+        1875,
+        1448,
+        1946
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 178.9,
+    "server_ms": 39.83,
+    "red_pixels": 12815,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00346",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 180.2,
+    "server_ms": 39.94,
+    "red_pixels": 12410,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00347",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        790,
+        676,
+        1260,
+        943
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.2,
+    "server_ms": 31.84,
+    "red_pixels": 2596,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00348",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.5,
+    "server_ms": 33.71,
+    "red_pixels": 7805,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00349",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        928,
+        698,
+        1498,
+        875
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.2,
+    "server_ms": 32.74,
+    "red_pixels": 3301,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00350",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        901,
+        1788,
+        1474,
+        2062
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 183.7,
+    "server_ms": 41.13,
+    "red_pixels": 14853,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00351",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        798,
+        796,
+        942,
+        908
+      ],
+      [
+        943,
+        796,
+        1087,
+        907
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.1,
+    "server_ms": 31.85,
+    "red_pixels": 5092,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00352",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1065,
+        919,
+        1345,
+        1044
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.8,
+    "server_ms": 32.55,
+    "red_pixels": 5438,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00353",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1139,
+        943,
+        1466,
+        1083
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 182.0,
+    "server_ms": 40.74,
+    "red_pixels": 18973,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00354",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        1070,
+        917,
+        1395,
+        1051
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.8,
+    "server_ms": 33.53,
+    "red_pixels": 8699,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00355",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        653,
+        927,
+        1089,
+        1062
+      ],
+      [
+        709,
+        1722,
+        1342,
+        1893
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 179.6,
+    "server_ms": 39.46,
+    "red_pixels": 9131,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00356",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.2,
+    "server_ms": 32.71,
+    "red_pixels": 8220,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00357",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        627,
+        750,
+        1295,
+        954
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 170.0,
+    "server_ms": 32.7,
+    "red_pixels": 2753,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00358",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        674,
+        793,
+        1054,
+        1054
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.1,
+    "server_ms": 32.78,
+    "red_pixels": 13880,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00359",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        925,
+        713,
+        1292,
+        972
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.8,
+    "server_ms": 32.27,
+    "red_pixels": 3823,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00360",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        598,
+        819,
+        981,
+        1043
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.8,
+    "server_ms": 32.58,
+    "red_pixels": 8245,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00361",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.1,
+    "server_ms": 32.22,
+    "red_pixels": 2496,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00362",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        740,
+        925,
+        1033,
+        1083
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.8,
+    "server_ms": 32.99,
+    "red_pixels": 5208,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00363",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1632,
+      2302
+    ],
+    "gt_bboxes": [
+      [
+        772,
+        888,
+        1078,
+        1054
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.5,
+    "server_ms": 33.92,
+    "red_pixels": 7042,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00364",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        956,
+        698,
+        1115,
+        869
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.4,
+    "server_ms": 39.52,
+    "red_pixels": 13681,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00365",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1162,
+        1608,
+        1310,
+        1759
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.9,
+    "server_ms": 39.37,
+    "red_pixels": 14099,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00366",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1181,
+        1109,
+        1298,
+        1225
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.5,
+    "server_ms": 40.54,
+    "red_pixels": 17210,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00367",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1392,
+        1484,
+        1553,
+        1632
+      ],
+      [
+        642,
+        1526,
+        795,
+        1688
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 172.7,
+    "server_ms": 39.71,
+    "red_pixels": 10966,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00368",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1269,
+        447,
+        1384,
+        564
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.0,
+    "server_ms": 31.39,
+    "red_pixels": 11071,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00369",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        833,
+        1634,
+        950,
+        1752
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.1,
+    "server_ms": 31.99,
+    "red_pixels": 13541,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00370",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        619,
+        729,
+        988,
+        993
+      ],
+      [
+        1080,
+        1660,
+        1195,
+        1775
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.6,
+    "server_ms": 38.81,
+    "red_pixels": 11162,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00371",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        983,
+        1558,
+        1292,
+        1861
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.0,
+    "server_ms": 39.32,
+    "red_pixels": 14629,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00372",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        942,
+        386,
+        1163,
+        660
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 164.4,
+    "server_ms": 32.01,
+    "red_pixels": 7462,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00373",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        198,
+        870,
+        374,
+        1038
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.6,
+    "server_ms": 39.98,
+    "red_pixels": 23110,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00374",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1155,
+        658,
+        1394,
+        911
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 162.4,
+    "server_ms": 31.66,
+    "red_pixels": 8320,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00375",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1392,
+        1037,
+        1508,
+        1156
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.4,
+    "server_ms": 32.08,
+    "red_pixels": 14333,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00376",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1220,
+        531,
+        1402,
+        759
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 162.0,
+    "server_ms": 31.65,
+    "red_pixels": 6885,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00377",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        798,
+        34,
+        1155,
+        325
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 175.3,
+    "server_ms": 38.73,
+    "red_pixels": 18518,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00378",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 159.9,
+    "server_ms": 31.33,
+    "red_pixels": 7081,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00379",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        350,
+        1233,
+        601,
+        1425
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.6,
+    "server_ms": 32.86,
+    "red_pixels": 18357,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00380",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 161.9,
+    "server_ms": 32.97,
+    "red_pixels": 6034,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00381",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1159,
+        1429,
+        1412,
+        1665
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.3,
+    "server_ms": 31.9,
+    "red_pixels": 11195,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00382",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        461,
+        1293,
+        715,
+        1542
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.3,
+    "server_ms": 32.7,
+    "red_pixels": 18220,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00383",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 159.9,
+    "server_ms": 32.81,
+    "red_pixels": 4488,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00384",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        900,
+        936,
+        1233,
+        1133
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 166.5,
+    "server_ms": 32.57,
+    "red_pixels": 8193,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00385",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        831,
+        1800,
+        1152,
+        2116
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.7,
+    "server_ms": 32.6,
+    "red_pixels": 14507,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00386",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 159.9,
+    "server_ms": 32.3,
+    "red_pixels": 3748,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00387",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        446,
+        741,
+        709,
+        989
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 174.3,
+    "server_ms": 40.41,
+    "red_pixels": 16404,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00388",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.2,
+    "server_ms": 31.94,
+    "red_pixels": 18286,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00389",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        59,
+        1424,
+        473,
+        1822
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 160.8,
+    "server_ms": 33.01,
+    "red_pixels": 4254,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00390",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        616,
+        595,
+        930,
+        885
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 169.0,
+    "server_ms": 30.6,
+    "red_pixels": 16384,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00391",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 158.9,
+    "server_ms": 31.11,
+    "red_pixels": 3682,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00392",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        986,
+        134,
+        1254,
+        348
+      ],
+      [
+        394,
+        752,
+        511,
+        869
+      ],
+      [
+        277,
+        1232,
+        554,
+        1454
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 168.9,
+    "server_ms": 32.17,
+    "red_pixels": 16874,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00393",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1020,
+        1540,
+        1225,
+        1797
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.7,
+    "server_ms": 31.33,
+    "red_pixels": 10643,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00394",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1283,
+        921,
+        1481,
+        1224
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 173.6,
+    "server_ms": 38.91,
+    "red_pixels": 21465,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00395",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1194,
+        1492,
+        1432,
+        1857
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 171.6,
+    "server_ms": 38.34,
+    "red_pixels": 14934,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00396",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1294,
+        1459,
+        1411,
+        1575
+      ],
+      [
+        968,
+        1490,
+        1239,
+        1758
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 165.2,
+    "server_ms": 31.66,
+    "red_pixels": 8707,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00397",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1418,
+        933,
+        1572,
+        1099
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 177.8,
+    "server_ms": 40.01,
+    "red_pixels": 16857,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00398",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        1228,
+        237,
+        1344,
+        355
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 157.3,
+    "server_ms": 32.45,
+    "red_pixels": 4281,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00399",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        508,
+        695,
+        616,
+        880
+      ],
+      [
+        617,
+        695,
+        724,
+        880
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 167.9,
+    "server_ms": 31.35,
+    "red_pixels": 13594,
+    "circles": []
+  },
+  {
+    "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+    "sample": "stampDS-00400",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1605,
+      2280
+    ],
+    "gt_bboxes": [
+      [
+        375,
+        503,
+        539,
+        762
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 162.4,
+    "server_ms": 33.0,
+    "red_pixels": 10247,
+    "circles": []
+  }
+]

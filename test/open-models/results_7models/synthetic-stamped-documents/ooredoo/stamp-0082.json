@@ -1,0 +1,69 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "model": "ooredoo",
+  "model_title": "Ooredoo Stamp Detection",
+  "sample": "stamp-0082",
+  "source_file": "stamp-0082.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      180,
+      1107,
+      400,
+      1227
+    ],
+    [
+      553,
+      992,
+      900,
+      1126
+    ],
+    [
+      230,
+      1066,
+      497,
+      1175
+    ]
+  ],
+  "det_bboxes": [
+    [
+      551,
+      1013,
+      925,
+      1149
+    ],
+    [
+      185,
+      1100,
+      496,
+      1298
+    ]
+  ],
+  "detections": [
+    {
+      "label": "stamp",
+      "score": 0.9858,
+      "bbox": [
+        551,
+        1013,
+        925,
+        1149
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.7684,
+      "bbox": [
+        185,
+        1100,
+        496,
+        1298
+      ]
+    }
+  ],
+  "best_iou": 0.6743,
+  "elapsed_ms": 1248.91
+}

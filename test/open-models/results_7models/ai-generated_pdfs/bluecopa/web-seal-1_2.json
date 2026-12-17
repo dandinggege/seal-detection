@@ -1,0 +1,23 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "bluecopa",
+  "model_title": "BlueCopa RF-DETR",
+  "sample": "web-seal-1_2",
+  "source_file": "web-seal-1_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      238,
+      936,
+      567,
+      1258
+    ]
+  ],
+  "det_bboxes": [],
+  "detections": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 385.04
+}

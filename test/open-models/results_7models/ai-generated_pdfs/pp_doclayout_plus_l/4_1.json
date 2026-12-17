@@ -1,0 +1,23 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_doclayout_plus_l",
+  "model_title": "PP-DocLayout_plus-L",
+  "sample": "4_1",
+  "source_file": "4_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      335,
+      293,
+      617,
+      574
+    ]
+  ],
+  "det_bboxes": [],
+  "detections": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 848.2
+}

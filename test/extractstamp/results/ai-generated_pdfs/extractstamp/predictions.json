@@ -1,0 +1,3139 @@
+[
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "0_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        207,
+        589,
+        523,
+        905
+      ]
+    ],
+    "det_bboxes": [
+      [
+        189,
+        571,
+        540,
+        922
+      ]
+    ],
+    "best_iou": 0.8105,
+    "wall_ms": 55.8,
+    "server_ms": 25.33,
+    "red_pixels": 28354,
+    "circles": [
+      {
+        "x": 364.5,
+        "y": 746.5,
+        "radius": 146.1999969482422
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "0_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        597,
+        1136,
+        863,
+        1401
+      ]
+    ],
+    "det_bboxes": [
+      [
+        583,
+        1122,
+        877,
+        1416
+      ]
+    ],
+    "best_iou": 0.8155,
+    "wall_ms": 48.6,
+    "server_ms": 23.1,
+    "red_pixels": 19875,
+    "circles": [
+      {
+        "x": 730.5,
+        "y": 1269.5,
+        "radius": 122.69999694824219
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "10_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        624,
+        1002,
+        979,
+        1356
+      ]
+    ],
+    "det_bboxes": [
+      [
+        592,
+        969,
+        1013,
+        1390
+      ]
+    ],
+    "best_iou": 0.709,
+    "wall_ms": 46.7,
+    "server_ms": 21.71,
+    "red_pixels": 22084,
+    "circles": [
+      {
+        "x": 802.5,
+        "y": 1179.5,
+        "radius": 175.39999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "10_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        621,
+        981,
+        878,
+        1237
+      ]
+    ],
+    "det_bboxes": [
+      [
+        607,
+        966,
+        892,
+        1251
+      ]
+    ],
+    "best_iou": 0.81,
+    "wall_ms": 44.2,
+    "server_ms": 21.18,
+    "red_pixels": 11518,
+    "circles": [
+      {
+        "x": 749.5,
+        "y": 1108.5,
+        "radius": 118.5999984741211
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "11_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        657,
+        971,
+        990,
+        1303
+      ]
+    ],
+    "det_bboxes": [
+      [
+        626,
+        941,
+        1018,
+        1333
+      ]
+    ],
+    "best_iou": 0.7195,
+    "wall_ms": 52.1,
+    "server_ms": 23.21,
+    "red_pixels": 23531,
+    "circles": [
+      {
+        "x": 822.5,
+        "y": 1137.5,
+        "radius": 163.39999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "11_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        610,
+        332,
+        992,
+        713
+      ]
+    ],
+    "det_bboxes": [
+      [
+        575,
+        296,
+        1027,
+        748
+      ]
+    ],
+    "best_iou": 0.7124,
+    "wall_ms": 54.5,
+    "server_ms": 23.83,
+    "red_pixels": 31092,
+    "circles": [
+      {
+        "x": 801.5,
+        "y": 522.5,
+        "radius": 188.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "12_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        295,
+        218,
+        549,
+        473
+      ]
+    ],
+    "det_bboxes": [
+      [
+        278,
+        203,
+        562,
+        487
+      ]
+    ],
+    "best_iou": 0.803,
+    "wall_ms": 50.8,
+    "server_ms": 22.7,
+    "red_pixels": 16339,
+    "circles": [
+      {
+        "x": 420.5,
+        "y": 345.5,
+        "radius": 118.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "12_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        431,
+        755,
+        753,
+        1077
+      ]
+    ],
+    "det_bboxes": [
+      [
+        407,
+        737,
+        777,
+        1107
+      ]
+    ],
+    "best_iou": 0.7574,
+    "wall_ms": 54.5,
+    "server_ms": 25.36,
+    "red_pixels": 26186,
+    "circles": [
+      {
+        "x": 591.5,
+        "y": 921.5,
+        "radius": 154.0
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "13_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        681,
+        1176,
+        987,
+        1482
+      ]
+    ],
+    "det_bboxes": [
+      [
+        665,
+        1160,
+        1005,
+        1500
+      ]
+    ],
+    "best_iou": 0.81,
+    "wall_ms": 48.2,
+    "server_ms": 24.73,
+    "red_pixels": 27022,
+    "circles": [
+      {
+        "x": 834.5,
+        "y": 1329.5,
+        "radius": 141.60000610351562
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "13_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        607,
+        1038,
+        869,
+        1299
+      ]
+    ],
+    "det_bboxes": [
+      [
+        588,
+        1014,
+        889,
+        1315
+      ]
+    ],
+    "best_iou": 0.7548,
+    "wall_ms": 45.7,
+    "server_ms": 22.63,
+    "red_pixels": 19688,
+    "circles": [
+      {
+        "x": 738.5,
+        "y": 1164.5,
+        "radius": 125.30000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "14_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        235,
+        1145,
+        598,
+        1508
+      ]
+    ],
+    "det_bboxes": [
+      [
+        215,
+        1125,
+        620,
+        1530
+      ]
+    ],
+    "best_iou": 0.8033,
+    "wall_ms": 52.0,
+    "server_ms": 23.99,
+    "red_pixels": 32363,
+    "circles": [
+      {
+        "x": 417.5,
+        "y": 1327.5,
+        "radius": 168.8000030517578
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "14_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        328,
+        310,
+        625,
+        606
+      ]
+    ],
+    "det_bboxes": [
+      [
+        310,
+        292,
+        640,
+        622
+      ]
+    ],
+    "best_iou": 0.8073,
+    "wall_ms": 53.3,
+    "server_ms": 23.23,
+    "red_pixels": 21568,
+    "circles": [
+      {
+        "x": 475.5,
+        "y": 457.5,
+        "radius": 137.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "15_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        586,
+        1078,
+        876,
+        1367
+      ]
+    ],
+    "det_bboxes": [
+      [
+        557,
+        1050,
+        902,
+        1395
+      ]
+    ],
+    "best_iou": 0.7041,
+    "wall_ms": 47.4,
+    "server_ms": 23.83,
+    "red_pixels": 20196,
+    "circles": [
+      {
+        "x": 729.5,
+        "y": 1222.5,
+        "radius": 143.89999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "15_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        718,
+        1195,
+        1094,
+        1570
+      ]
+    ],
+    "det_bboxes": [
+      [
+        683,
+        1160,
+        1128,
+        1605
+      ]
+    ],
+    "best_iou": 0.712,
+    "wall_ms": 53.0,
+    "server_ms": 24.83,
+    "red_pixels": 33982,
+    "circles": [
+      {
+        "x": 905.5,
+        "y": 1382.5,
+        "radius": 185.60000610351562
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "16_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        733,
+        944,
+        1033,
+        1245
+      ]
+    ],
+    "det_bboxes": [
+      [
+        705,
+        917,
+        1061,
+        1273
+      ]
+    ],
+    "best_iou": 0.7125,
+    "wall_ms": 44.9,
+    "server_ms": 21.84,
+    "red_pixels": 17145,
+    "circles": [
+      {
+        "x": 882.5,
+        "y": 1094.5,
+        "radius": 148.3000030517578
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "16_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        388,
+        865,
+        747,
+        1223
+      ]
+    ],
+    "det_bboxes": [
+      [
+        369,
+        846,
+        766,
+        1243
+      ]
+    ],
+    "best_iou": 0.8154,
+    "wall_ms": 52.9,
+    "server_ms": 23.22,
+    "red_pixels": 24473,
+    "circles": [
+      {
+        "x": 567.5,
+        "y": 1044.5,
+        "radius": 165.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "17_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        710,
+        1295,
+        971,
+        1555
+      ]
+    ],
+    "det_bboxes": [
+      [
+        686,
+        1275,
+        985,
+        1574
+      ]
+    ],
+    "best_iou": 0.7591,
+    "wall_ms": 47.6,
+    "server_ms": 19.37,
+    "red_pixels": 13655,
+    "circles": [
+      {
+        "x": 835.5,
+        "y": 1424.5,
+        "radius": 124.69999694824219
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "17_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        601,
+        1009,
+        991,
+        1399
+      ]
+    ],
+    "det_bboxes": [
+      [
+        565,
+        973,
+        1027,
+        1435
+      ]
+    ],
+    "best_iou": 0.7126,
+    "wall_ms": 46.7,
+    "server_ms": 22.44,
+    "red_pixels": 30634,
+    "circles": [
+      {
+        "x": 796.5,
+        "y": 1204.5,
+        "radius": 192.6999969482422
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "18_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        428,
+        546,
+        774,
+        892
+      ]
+    ],
+    "det_bboxes": [
+      [
+        408,
+        528,
+        794,
+        914
+      ]
+    ],
+    "best_iou": 0.8035,
+    "wall_ms": 53.5,
+    "server_ms": 25.21,
+    "red_pixels": 26235,
+    "circles": [
+      {
+        "x": 600.5,
+        "y": 720.5,
+        "radius": 160.8000030517578
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "18_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        630,
+        1188,
+        1020,
+        1578
+      ]
+    ],
+    "det_bboxes": [
+      [
+        610,
+        1168,
+        1042,
+        1600
+      ]
+    ],
+    "best_iou": 0.815,
+    "wall_ms": 50.8,
+    "server_ms": 22.67,
+    "red_pixels": 33105,
+    "circles": [
+      {
+        "x": 825.5,
+        "y": 1383.5,
+        "radius": 180.0
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "19_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        818,
+        1083,
+        1090,
+        1354
+      ]
+    ],
+    "det_bboxes": [
+      [
+        803,
+        1068,
+        1103,
+        1368
+      ]
+    ],
+    "best_iou": 0.819,
+    "wall_ms": 47.3,
+    "server_ms": 23.01,
+    "red_pixels": 16246,
+    "circles": [
+      {
+        "x": 953.5,
+        "y": 1218.5,
+        "radius": 125.19999694824219
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "19_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        742,
+        1099,
+        1009,
+        1366
+      ]
+    ],
+    "det_bboxes": [
+      [
+        717,
+        1076,
+        1032,
+        1391
+      ]
+    ],
+    "best_iou": 0.7185,
+    "wall_ms": 47.3,
+    "server_ms": 21.54,
+    "red_pixels": 15708,
+    "circles": [
+      {
+        "x": 874.5,
+        "y": 1233.5,
+        "radius": 131.39999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "1_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        591,
+        1241,
+        915,
+        1565
+      ]
+    ],
+    "det_bboxes": [
+      [
+        562,
+        1211,
+        947,
+        1596
+      ]
+    ],
+    "best_iou": 0.7082,
+    "wall_ms": 45.6,
+    "server_ms": 23.46,
+    "red_pixels": 22524,
+    "circles": [
+      {
+        "x": 754.5,
+        "y": 1403.5,
+        "radius": 160.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "1_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        329,
+        1108,
+        609,
+        1388
+      ]
+    ],
+    "det_bboxes": [
+      [
+        303,
+        1083,
+        634,
+        1414
+      ]
+    ],
+    "best_iou": 0.7156,
+    "wall_ms": 52.7,
+    "server_ms": 23.08,
+    "red_pixels": 16857,
+    "circles": [
+      {
+        "x": 468.5,
+        "y": 1248.5,
+        "radius": 138.0
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "20_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        270,
+        212,
+        655,
+        597
+      ]
+    ],
+    "det_bboxes": [
+      [
+        240,
+        177,
+        682,
+        619
+      ]
+    ],
+    "best_iou": 0.7587,
+    "wall_ms": 53.9,
+    "server_ms": 24.01,
+    "red_pixels": 26534,
+    "circles": [
+      {
+        "x": 461.5,
+        "y": 398.5,
+        "radius": 184.1999969482422
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "20_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        752,
+        1272,
+        1048,
+        1568
+      ]
+    ],
+    "det_bboxes": [
+      [
+        735,
+        1255,
+        1064,
+        1584
+      ]
+    ],
+    "best_iou": 0.8095,
+    "wall_ms": 47.8,
+    "server_ms": 22.24,
+    "red_pixels": 15603,
+    "circles": [
+      {
+        "x": 899.5,
+        "y": 1419.5,
+        "radius": 137.0
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "2_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        152,
+        1017,
+        546,
+        1411
+      ]
+    ],
+    "det_bboxes": [
+      [
+        115,
+        981,
+        583,
+        1449
+      ]
+    ],
+    "best_iou": 0.7088,
+    "wall_ms": 45.1,
+    "server_ms": 23.65,
+    "red_pixels": 29741,
+    "circles": [
+      {
+        "x": 348.5,
+        "y": 1214.5,
+        "radius": 194.89999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "2_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        693,
+        896,
+        1070,
+        1273
+      ]
+    ],
+    "det_bboxes": [
+      [
+        658,
+        862,
+        1104,
+        1308
+      ]
+    ],
+    "best_iou": 0.7145,
+    "wall_ms": 54.6,
+    "server_ms": 24.29,
+    "red_pixels": 27116,
+    "circles": [
+      {
+        "x": 881.5,
+        "y": 1085.5,
+        "radius": 185.89999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "3_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        768,
+        1273,
+        1038,
+        1543
+      ]
+    ],
+    "det_bboxes": [
+      [
+        753,
+        1259,
+        1053,
+        1559
+      ]
+    ],
+    "best_iou": 0.81,
+    "wall_ms": 50.7,
+    "server_ms": 23.15,
+    "red_pixels": 19942,
+    "circles": [
+      {
+        "x": 902.5,
+        "y": 1408.5,
+        "radius": 124.80000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "3_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        400,
+        712,
+        727,
+        1039
+      ]
+    ],
+    "det_bboxes": [
+      [
+        382,
+        695,
+        746,
+        1059
+      ]
+    ],
+    "best_iou": 0.807,
+    "wall_ms": 53.7,
+    "server_ms": 24.42,
+    "red_pixels": 29276,
+    "circles": [
+      {
+        "x": 563.5,
+        "y": 876.5,
+        "radius": 151.60000610351562
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "4_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        335,
+        293,
+        617,
+        574
+      ]
+    ],
+    "det_bboxes": [
+      [
+        310,
+        268,
+        644,
+        602
+      ]
+    ],
+    "best_iou": 0.7103,
+    "wall_ms": 53.4,
+    "server_ms": 24.39,
+    "red_pixels": 15915,
+    "circles": [
+      {
+        "x": 476.5,
+        "y": 434.5,
+        "radius": 139.10000610351562
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "4_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        460,
+        1009,
+        737,
+        1285
+      ]
+    ],
+    "det_bboxes": [
+      [
+        433,
+        983,
+        761,
+        1311
+      ]
+    ],
+    "best_iou": 0.7106,
+    "wall_ms": 45.1,
+    "server_ms": 21.88,
+    "red_pixels": 15303,
+    "circles": [
+      {
+        "x": 597.5,
+        "y": 1147.5,
+        "radius": 136.6999969482422
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "5_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        586,
+        902,
+        944,
+        1261
+      ]
+    ],
+    "det_bboxes": [
+      [
+        566,
+        883,
+        963,
+        1280
+      ]
+    ],
+    "best_iou": 0.8154,
+    "wall_ms": 49.7,
+    "server_ms": 24.54,
+    "red_pixels": 35404,
+    "circles": [
+      {
+        "x": 764.5,
+        "y": 1081.5,
+        "radius": 165.60000610351562
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "5_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        669,
+        1101,
+        1014,
+        1446
+      ]
+    ],
+    "det_bboxes": [
+      [
+        637,
+        1071,
+        1044,
+        1478
+      ]
+    ],
+    "best_iou": 0.7185,
+    "wall_ms": 53.1,
+    "server_ms": 24.96,
+    "red_pixels": 32747,
+    "circles": [
+      {
+        "x": 840.5,
+        "y": 1274.5,
+        "radius": 169.6999969482422
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "6_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        483,
+        795,
+        753,
+        1064
+      ]
+    ],
+    "det_bboxes": [
+      [
+        469,
+        781,
+        769,
+        1081
+      ]
+    ],
+    "best_iou": 0.807,
+    "wall_ms": 52.9,
+    "server_ms": 22.58,
+    "red_pixels": 17393,
+    "circles": [
+      {
+        "x": 618.5,
+        "y": 930.5,
+        "radius": 124.80000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "6_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        721,
+        1128,
+        1010,
+        1417
+      ]
+    ],
+    "det_bboxes": [
+      [
+        695,
+        1101,
+        1038,
+        1444
+      ]
+    ],
+    "best_iou": 0.7099,
+    "wall_ms": 46.9,
+    "server_ms": 22.56,
+    "red_pixels": 19907,
+    "circles": [
+      {
+        "x": 866.5,
+        "y": 1272.5,
+        "radius": 143.10000610351562
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "7_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        636,
+        1221,
+        1011,
+        1596
+      ]
+    ],
+    "det_bboxes": [
+      [
+        614,
+        1200,
+        1030,
+        1616
+      ]
+    ],
+    "best_iou": 0.8126,
+    "wall_ms": 48.3,
+    "server_ms": 22.12,
+    "red_pixels": 38492,
+    "circles": [
+      {
+        "x": 822.5,
+        "y": 1408.5,
+        "radius": 173.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "7_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        830,
+        1123,
+        1082,
+        1376
+      ]
+    ],
+    "det_bboxes": [
+      [
+        816,
+        1109,
+        1097,
+        1390
+      ]
+    ],
+    "best_iou": 0.8074,
+    "wall_ms": 43.8,
+    "server_ms": 21.53,
+    "red_pixels": 17438,
+    "circles": [
+      {
+        "x": 956.5,
+        "y": 1249.5,
+        "radius": 116.9000015258789
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "8_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        581,
+        437,
+        929,
+        785
+      ]
+    ],
+    "det_bboxes": [
+      [
+        548,
+        404,
+        961,
+        817
+      ]
+    ],
+    "best_iou": 0.71,
+    "wall_ms": 52.1,
+    "server_ms": 23.57,
+    "red_pixels": 34463,
+    "circles": [
+      {
+        "x": 754.5,
+        "y": 610.5,
+        "radius": 172.1999969482422
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "8_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        620,
+        970,
+        1001,
+        1351
+      ]
+    ],
+    "det_bboxes": [
+      [
+        584,
+        934,
+        1036,
+        1386
+      ]
+    ],
+    "best_iou": 0.7105,
+    "wall_ms": 49.9,
+    "server_ms": 23.76,
+    "red_pixels": 41436,
+    "circles": [
+      {
+        "x": 810.5,
+        "y": 1160.5,
+        "radius": 188.39999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "9_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        598,
+        1011,
+        986,
+        1398
+      ]
+    ],
+    "det_bboxes": [
+      [
+        562,
+        975,
+        1022,
+        1435
+      ]
+    ],
+    "best_iou": 0.7096,
+    "wall_ms": 45.6,
+    "server_ms": 23.18,
+    "red_pixels": 32183,
+    "circles": [
+      {
+        "x": 791.5,
+        "y": 1204.5,
+        "radius": 191.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "9_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        430,
+        850,
+        808,
+        1227
+      ]
+    ],
+    "det_bboxes": [
+      [
+        395,
+        816,
+        843,
+        1264
+      ]
+    ],
+    "best_iou": 0.71,
+    "wall_ms": 54.5,
+    "server_ms": 25.18,
+    "red_pixels": 30608,
+    "circles": [
+      {
+        "x": 618.5,
+        "y": 1039.5,
+        "radius": 186.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00117_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        645,
+        335,
+        966,
+        640
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.8,
+    "server_ms": 16.36,
+    "red_pixels": 218,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00117_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        670,
+        1115,
+        932,
+        1365
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.7,
+    "server_ms": 16.79,
+    "red_pixels": 140,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00130_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        492,
+        1331,
+        755,
+        1586
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.5,
+    "server_ms": 16.68,
+    "red_pixels": 99,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00130_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        359,
+        603,
+        741,
+        972
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 50.6,
+    "server_ms": 20.03,
+    "red_pixels": 184,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00364_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        579,
+        1186,
+        930,
+        1539
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.9,
+    "server_ms": 13.93,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00364_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        709,
+        1147,
+        1042,
+        1482
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 32.0,
+    "server_ms": 12.7,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00365_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        789,
+        464,
+        1090,
+        755
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 40.4,
+    "server_ms": 12.12,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00365_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        617,
+        1085,
+        974,
+        1429
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 32.9,
+    "server_ms": 11.32,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00366_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        523,
+        531,
+        906,
+        910
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 43.0,
+    "server_ms": 16.07,
+    "red_pixels": 39,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00366_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        594,
+        1168,
+        960,
+        1531
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.3,
+    "server_ms": 16.24,
+    "red_pixels": 36,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00368_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        768,
+        1001,
+        1067,
+        1304
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.6,
+    "server_ms": 13.36,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00368_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        545,
+        616,
+        836,
+        912
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 40.5,
+    "server_ms": 12.33,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00369_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        646,
+        1208,
+        957,
+        1521
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 34.5,
+    "server_ms": 11.93,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00369_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        689,
+        362,
+        984,
+        659
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.9,
+    "server_ms": 12.65,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00375_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        689,
+        1131,
+        1006,
+        1456
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.2,
+    "server_ms": 11.42,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00375_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        380,
+        740,
+        759,
+        1128
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.6,
+    "server_ms": 11.14,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00398_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        708,
+        1202,
+        1090,
+        1591
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.9,
+    "server_ms": 16.34,
+    "red_pixels": 55,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00398_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        762,
+        1130,
+        1079,
+        1453
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 34.8,
+    "server_ms": 15.58,
+    "red_pixels": 33,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00399_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        611,
+        1229,
+        920,
+        1507
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.2,
+    "server_ms": 12.02,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "stampDS-00399_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        693,
+        1069,
+        1001,
+        1347
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.6,
+    "server_ms": 12.9,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-10_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        521,
+        882,
+        874,
+        1286
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 43.8,
+    "server_ms": 24.79,
+    "red_pixels": 38617,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-10_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        608,
+        1308,
+        859,
+        1595
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.0,
+    "server_ms": 20.46,
+    "red_pixels": 19621,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-11_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        189,
+        1079,
+        515,
+        1405
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.2,
+    "server_ms": 10.75,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-11_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        188,
+        470,
+        526,
+        808
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.9,
+    "server_ms": 11.54,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-12_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        685,
+        677,
+        1016,
+        1005
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.3,
+    "server_ms": 11.3,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-12_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        436,
+        1175,
+        711,
+        1448
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 42.1,
+    "server_ms": 12.61,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-13_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        690,
+        770,
+        959,
+        1266
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 32.1,
+    "server_ms": 11.55,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-13_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        611,
+        672,
+        965,
+        1325
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.3,
+    "server_ms": 12.45,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-14_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        646,
+        642,
+        1034,
+        1356
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.0,
+    "server_ms": 12.7,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-14_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        749,
+        820,
+        1046,
+        1368
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 34.1,
+    "server_ms": 10.45,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-15_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        591,
+        992,
+        974,
+        1379
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.0,
+    "server_ms": 22.6,
+    "red_pixels": 52608,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-15_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        475,
+        458,
+        839,
+        827
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 52.1,
+    "server_ms": 23.64,
+    "red_pixels": 47819,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-16_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        682,
+        1322,
+        965,
+        1556
+      ]
+    ],
+    "det_bboxes": [
+      [
+        729,
+        1311,
+        982,
+        1564
+      ]
+    ],
+    "best_iou": 0.7363,
+    "wall_ms": 45.3,
+    "server_ms": 23.49,
+    "red_pixels": 23350,
+    "circles": [
+      {
+        "x": 855.5,
+        "y": 1437.5,
+        "radius": 105.4000015258789
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-16_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        703,
+        1345,
+        988,
+        1581
+      ]
+    ],
+    "det_bboxes": [
+      [
+        748,
+        1339,
+        1006,
+        1597
+      ]
+    ],
+    "best_iou": 0.7338,
+    "wall_ms": 48.0,
+    "server_ms": 24.83,
+    "red_pixels": 23768,
+    "circles": [
+      {
+        "x": 876.5,
+        "y": 1467.5,
+        "radius": 107.30000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-17_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        658,
+        936,
+        997,
+        1273
+      ]
+    ],
+    "det_bboxes": [
+      [
+        662,
+        939,
+        994,
+        1271
+      ]
+    ],
+    "best_iou": 0.9648,
+    "wall_ms": 53.8,
+    "server_ms": 26.55,
+    "red_pixels": 44564,
+    "circles": [
+      {
+        "x": 828.5,
+        "y": 1105.5,
+        "radius": 138.39999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-17_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        616,
+        1034,
+        920,
+        1336
+      ]
+    ],
+    "det_bboxes": [
+      [
+        626,
+        1042,
+        922,
+        1338
+      ]
+    ],
+    "best_iou": 0.9295,
+    "wall_ms": 53.2,
+    "server_ms": 26.09,
+    "red_pixels": 35842,
+    "circles": [
+      {
+        "x": 774.5,
+        "y": 1190.5,
+        "radius": 123.4000015258789
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-18_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        397,
+        696,
+        767,
+        993
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.3,
+    "server_ms": 16.87,
+    "red_pixels": 95,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-18_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        631,
+        1178,
+        995,
+        1471
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.7,
+    "server_ms": 15.88,
+    "red_pixels": 96,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-19_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        225,
+        391,
+        501,
+        671
+      ]
+    ],
+    "det_bboxes": [
+      [
+        207,
+        421,
+        479,
+        693
+      ]
+    ],
+    "best_iou": 0.7235,
+    "wall_ms": 50.7,
+    "server_ms": 23.28,
+    "red_pixels": 40318,
+    "circles": [
+      {
+        "x": 342.5,
+        "y": 556.5,
+        "radius": 113.19999694824219
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-19_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        546,
+        1091,
+        818,
+        1367
+      ]
+    ],
+    "det_bboxes": [
+      [
+        530,
+        1085,
+        730,
+        1285
+      ]
+    ],
+    "best_iou": 0.4497,
+    "wall_ms": 45.6,
+    "server_ms": 24.39,
+    "red_pixels": 38979,
+    "circles": [
+      {
+        "x": 630.5,
+        "y": 1185.5,
+        "radius": 83.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-1_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        681,
+        992,
+        1034,
+        1339
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.7,
+    "server_ms": 21.34,
+    "red_pixels": 49001,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-1_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        238,
+        936,
+        567,
+        1258
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.5,
+    "server_ms": 21.26,
+    "red_pixels": 42416,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-20_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        628,
+        1118,
+        923,
+        1409
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 50.9,
+    "server_ms": 23.07,
+    "red_pixels": 45456,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-20_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        605,
+        491,
+        899,
+        781
+      ]
+    ],
+    "det_bboxes": [
+      [
+        742,
+        521,
+        876,
+        655
+      ]
+    ],
+    "best_iou": 0.2106,
+    "wall_ms": 48.2,
+    "server_ms": 25.15,
+    "red_pixels": 45487,
+    "circles": [
+      {
+        "x": 808.5,
+        "y": 587.5,
+        "radius": 55.70000076293945
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-2_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        457,
+        257,
+        833,
+        429
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 51.0,
+    "server_ms": 23.08,
+    "red_pixels": 10237,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-2_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        176,
+        378,
+        473,
+        514
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.0,
+    "server_ms": 21.88,
+    "red_pixels": 6440,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-3_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        270,
+        618,
+        640,
+        944
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 53.5,
+    "server_ms": 24.7,
+    "red_pixels": 22098,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-3_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        676,
+        1168,
+        991,
+        1445
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 42.0,
+    "server_ms": 21.25,
+    "red_pixels": 15958,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-4_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        679,
+        1175,
+        946,
+        1358
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 46.7,
+    "server_ms": 21.54,
+    "red_pixels": 10230,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-4_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        602,
+        1084,
+        994,
+        1351
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.4,
+    "server_ms": 25.17,
+    "red_pixels": 22054,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-5_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        610,
+        1153,
+        988,
+        1530
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.2,
+    "server_ms": 23.1,
+    "red_pixels": 52358,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-5_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        454,
+        905,
+        751,
+        1202
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 49.4,
+    "server_ms": 21.17,
+    "red_pixels": 32359,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-6_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        621,
+        1364,
+        885,
+        1454
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 43.7,
+    "server_ms": 20.83,
+    "red_pixels": 11862,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-6_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        744,
+        1128,
+        1053,
+        1234
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.2,
+    "server_ms": 23.21,
+    "red_pixels": 16345,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-7_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        521,
+        813,
+        795,
+        1087
+      ]
+    ],
+    "det_bboxes": [
+      [
+        505,
+        792,
+        811,
+        1098
+      ]
+    ],
+    "best_iou": 0.8018,
+    "wall_ms": 52.7,
+    "server_ms": 24.35,
+    "red_pixels": 31713,
+    "circles": [
+      {
+        "x": 657.5,
+        "y": 944.5,
+        "radius": 127.30000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-7_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        731,
+        1220,
+        1053,
+        1543
+      ]
+    ],
+    "det_bboxes": [
+      [
+        714,
+        1202,
+        1068,
+        1556
+      ]
+    ],
+    "best_iou": 0.8299,
+    "wall_ms": 47.1,
+    "server_ms": 24.61,
+    "red_pixels": 43771,
+    "circles": [
+      {
+        "x": 890.5,
+        "y": 1379.5,
+        "radius": 147.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-8_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        632,
+        1197,
+        1012,
+        1505
+      ]
+    ],
+    "det_bboxes": [
+      [
+        818,
+        1199,
+        963,
+        1344
+      ]
+    ],
+    "best_iou": 0.1796,
+    "wall_ms": 42.1,
+    "server_ms": 22.16,
+    "red_pixels": 73032,
+    "circles": [
+      {
+        "x": 890.5,
+        "y": 1271.5,
+        "radius": 60.5
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-8_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        711,
+        1128,
+        1083,
+        1430
+      ]
+    ],
+    "det_bboxes": [
+      [
+        817,
+        1121,
+        1066,
+        1370
+      ]
+    ],
+    "best_iou": 0.5282,
+    "wall_ms": 45.5,
+    "server_ms": 25.45,
+    "red_pixels": 70303,
+    "circles": [
+      {
+        "x": 941.5,
+        "y": 1245.5,
+        "radius": 103.69999694824219
+      }
+    ]
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-9_1",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        264,
+        1173,
+        574,
+        1389
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.8,
+    "server_ms": 11.18,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "ai-generated_pdfs",
+    "sample": "web-seal-9_2",
+    "model": "extractstamp",
+    "bbox_scale": 1.2,
+    "image_size": [
+      1241,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        680,
+        1286,
+        1055,
+        1547
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.7,
+    "server_ms": 12.53,
+    "red_pixels": 0,
+    "circles": []
+  }
+]

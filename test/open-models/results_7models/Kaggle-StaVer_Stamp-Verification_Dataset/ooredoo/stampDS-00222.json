@@ -1,0 +1,111 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "model": "ooredoo",
+  "model_title": "Ooredoo Stamp Detection",
+  "sample": "stampDS-00222",
+  "source_file": "stampDS-00222.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      487,
+      531,
+      1091,
+      872
+    ],
+    [
+      727,
+      911,
+      1134,
+      983
+    ]
+  ],
+  "det_bboxes": [
+    [
+      486,
+      515,
+      1098,
+      875
+    ],
+    [
+      724,
+      889,
+      1132,
+      965
+    ],
+    [
+      730,
+      894,
+      1129,
+      967
+    ],
+    [
+      737,
+      894,
+      1144,
+      963
+    ],
+    [
+      736,
+      916,
+      1135,
+      983
+    ]
+  ],
+  "detections": [
+    {
+      "label": "stamp",
+      "score": 0.9857,
+      "bbox": [
+        486,
+        515,
+        1098,
+        875
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.748,
+      "bbox": [
+        724,
+        889,
+        1132,
+        965
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.7243,
+      "bbox": [
+        730,
+        894,
+        1129,
+        967
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.6087,
+      "bbox": [
+        737,
+        894,
+        1144,
+        963
+      ]
+    },
+    {
+      "label": "stamp",
+      "score": 0.531,
+      "bbox": [
+        736,
+        916,
+        1135,
+        983
+      ]
+    }
+  ],
+  "best_iou": 0.9348,
+  "elapsed_ms": 694.69
+}

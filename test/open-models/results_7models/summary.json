@@ -1,0 +1,236 @@
+{
+  "datasets": {
+    "synthetic-stamped-documents": {
+      "models": {
+        "ooredoo": {
+          "title": "Ooredoo Stamp Detection",
+          "total": 100,
+          "detected": 99,
+          "mean_iou": 0.6123,
+          "mean_ms": 1045.09,
+          "median_ms": 1050.3,
+          "max_ms": 1495.84,
+          "errors": 0
+        },
+        "bluecopa": {
+          "title": "BlueCopa RF-DETR",
+          "total": 100,
+          "detected": 68,
+          "mean_iou": 0.3134,
+          "mean_ms": 299.16,
+          "median_ms": 280.5,
+          "max_ms": 1063.6,
+          "errors": 0
+        },
+        "pp_doclayout_s": {
+          "title": "PP-DocLayout-S",
+          "total": 100,
+          "detected": 11,
+          "mean_iou": 0.0823,
+          "mean_ms": 187.54,
+          "median_ms": 158.51,
+          "max_ms": 330.17,
+          "errors": 0
+        },
+        "pp_doclayout_m": {
+          "title": "PP-DocLayout-M",
+          "total": 100,
+          "detected": 10,
+          "mean_iou": 0.0711,
+          "mean_ms": 760.12,
+          "median_ms": 758.19,
+          "max_ms": 1050.76,
+          "errors": 0
+        },
+        "pp_doclayout_plus_l": {
+          "title": "PP-DocLayout_plus-L",
+          "total": 100,
+          "detected": 10,
+          "mean_iou": 0.0716,
+          "mean_ms": 1693.77,
+          "median_ms": 1671.8,
+          "max_ms": 2271.03,
+          "errors": 0
+        },
+        "pp_doclayout_v3": {
+          "title": "PP-DocLayoutV3",
+          "total": 100,
+          "detected": 23,
+          "mean_iou": 0.1708,
+          "mean_ms": 2399.3,
+          "median_ms": 2380.8,
+          "max_ms": 3872.23,
+          "errors": 0
+        },
+        "pp_ocrv4_seal_det": {
+          "title": "PP-OCRv4_server_seal_det",
+          "total": 100,
+          "detected": 100,
+          "mean_iou": 0.1275,
+          "mean_ms": 14386.56,
+          "median_ms": 12663.52,
+          "max_ms": 29291.79,
+          "errors": 0
+        }
+      }
+    },
+    "Kaggle-StaVer_Stamp-Verification_Dataset": {
+      "models": {
+        "ooredoo": {
+          "title": "Ooredoo Stamp Detection",
+          "total": 400,
+          "detected": 380,
+          "mean_iou": 0.6702,
+          "mean_ms": 892.65,
+          "median_ms": 806.78,
+          "max_ms": 2466.99,
+          "errors": 0
+        },
+        "bluecopa": {
+          "title": "BlueCopa RF-DETR",
+          "total": 400,
+          "detected": 43,
+          "mean_iou": 0.0603,
+          "mean_ms": 384.6,
+          "median_ms": 379.93,
+          "max_ms": 530.53,
+          "errors": 0
+        },
+        "pp_doclayout_s": {
+          "title": "PP-DocLayout-S",
+          "total": 400,
+          "detected": 1,
+          "mean_iou": 0.0,
+          "mean_ms": 306.1,
+          "median_ms": 303.25,
+          "max_ms": 491.75,
+          "errors": 0
+        },
+        "pp_doclayout_m": {
+          "title": "PP-DocLayout-M",
+          "total": 400,
+          "detected": 3,
+          "mean_iou": 0.0014,
+          "mean_ms": 696.91,
+          "median_ms": 586.22,
+          "max_ms": 1558.65,
+          "errors": 0
+        },
+        "pp_doclayout_plus_l": {
+          "title": "PP-DocLayout_plus-L",
+          "total": 400,
+          "detected": 9,
+          "mean_iou": 0.0163,
+          "mean_ms": 1096.77,
+          "median_ms": 1020.45,
+          "max_ms": 3105.27,
+          "errors": 0
+        },
+        "pp_doclayout_v3": {
+          "title": "PP-DocLayoutV3",
+          "total": 400,
+          "detected": 10,
+          "mean_iou": 0.0174,
+          "mean_ms": 1336.98,
+          "median_ms": 1261.6,
+          "max_ms": 1833.58,
+          "errors": 0
+        },
+        "pp_ocrv4_seal_det": {
+          "title": "PP-OCRv4_server_seal_det",
+          "total": 400,
+          "detected": 400,
+          "mean_iou": 0.0768,
+          "mean_ms": 17537.6,
+          "median_ms": 17508.35,
+          "max_ms": 20589.55,
+          "errors": 0
+        }
+      }
+    },
+    "ai-generated_pdfs": {
+      "models": {
+        "ooredoo": {
+          "title": "Ooredoo Stamp Detection",
+          "total": 102,
+          "detected": 101,
+          "mean_iou": 0.7134,
+          "mean_ms": 574.27,
+          "median_ms": 573.6,
+          "max_ms": 784.12,
+          "errors": 0
+        },
+        "bluecopa": {
+          "title": "BlueCopa RF-DETR",
+          "total": 102,
+          "detected": 38,
+          "mean_iou": 0.3347,
+          "mean_ms": 355.91,
+          "median_ms": 353.3,
+          "max_ms": 401.32,
+          "errors": 0
+        },
+        "pp_doclayout_s": {
+          "title": "PP-DocLayout-S",
+          "total": 102,
+          "detected": 54,
+          "mean_iou": 0.4937,
+          "mean_ms": 237.12,
+          "median_ms": 233.36,
+          "max_ms": 326.06,
+          "errors": 0
+        },
+        "pp_doclayout_m": {
+          "title": "PP-DocLayout-M",
+          "total": 102,
+          "detected": 64,
+          "mean_iou": 0.5803,
+          "mean_ms": 475.61,
+          "median_ms": 472.03,
+          "max_ms": 540.48,
+          "errors": 0
+        },
+        "pp_doclayout_plus_l": {
+          "title": "PP-DocLayout_plus-L",
+          "total": 102,
+          "detected": 55,
+          "mean_iou": 0.4798,
+          "mean_ms": 832.18,
+          "median_ms": 833.22,
+          "max_ms": 1041.53,
+          "errors": 0
+        },
+        "pp_doclayout_v3": {
+          "title": "PP-DocLayoutV3",
+          "total": 102,
+          "detected": 69,
+          "mean_iou": 0.6086,
+          "mean_ms": 1103.14,
+          "median_ms": 1098.45,
+          "max_ms": 1243.53,
+          "errors": 0
+        },
+        "pp_ocrv4_seal_det": {
+          "title": "PP-OCRv4_server_seal_det",
+          "total": 102,
+          "detected": 102,
+          "mean_iou": 0.2068,
+          "mean_ms": 9696.63,
+          "median_ms": 9679.2,
+          "max_ms": 10013.07,
+          "errors": 0
+        }
+      }
+    }
+  },
+  "models": [
+    "ooredoo",
+    "bluecopa",
+    "pp_doclayout_s",
+    "pp_doclayout_m",
+    "pp_doclayout_plus_l",
+    "pp_doclayout_v3",
+    "pp_ocrv4_seal_det"
+  ],
+  "generated_at": "2026-12-16 14:42:57"
+}

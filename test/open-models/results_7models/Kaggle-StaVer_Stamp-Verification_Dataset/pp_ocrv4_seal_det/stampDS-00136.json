@@ -1,0 +1,153 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "stampDS-00136",
+  "source_file": "stampDS-00136.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      1026,
+      1723,
+      1287,
+      1991
+    ]
+  ],
+  "det_bboxes": [
+    [
+      1070,
+      221,
+      1235,
+      340
+    ],
+    [
+      940,
+      197,
+      1487,
+      646
+    ],
+    [
+      584,
+      742,
+      710,
+      940
+    ],
+    [
+      205,
+      380,
+      605,
+      564
+    ],
+    [
+      1007,
+      827,
+      1215,
+      971
+    ],
+    [
+      1553,
+      111,
+      1630,
+      279
+    ],
+    [
+      332,
+      85,
+      679,
+      289
+    ],
+    [
+      989,
+      2004,
+      1127,
+      2150
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.9661,
+      "bbox": [
+        1070,
+        221,
+        1235,
+        340
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9651,
+      "bbox": [
+        940,
+        197,
+        1487,
+        646
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9562,
+      "bbox": [
+        584,
+        742,
+        710,
+        940
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9482,
+      "bbox": [
+        205,
+        380,
+        605,
+        564
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9362,
+      "bbox": [
+        1007,
+        827,
+        1215,
+        971
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9262,
+      "bbox": [
+        1553,
+        111,
+        1630,
+        279
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9241,
+      "bbox": [
+        332,
+        85,
+        679,
+        289
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9223,
+      "bbox": [
+        989,
+        2004,
+        1127,
+        2150
+      ]
+    }
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 17848.5
+}

@@ -1,0 +1,121 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "9_1",
+  "source_file": "9_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      598,
+      1011,
+      986,
+      1398
+    ]
+  ],
+  "det_bboxes": [
+    [
+      616,
+      1030,
+      972,
+      1317
+    ],
+    [
+      213,
+      61,
+      476,
+      1753
+    ],
+    [
+      1123,
+      1454,
+      1240,
+      1623
+    ],
+    [
+      437,
+      306,
+      592,
+      692
+    ],
+    [
+      781,
+      1586,
+      930,
+      1753
+    ],
+    [
+      776,
+      1292,
+      810,
+      1313
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.9762,
+      "bbox": [
+        616,
+        1030,
+        972,
+        1317
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9751,
+      "bbox": [
+        213,
+        61,
+        476,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9662,
+      "bbox": [
+        1123,
+        1454,
+        1240,
+        1623
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9658,
+      "bbox": [
+        437,
+        306,
+        592,
+        692
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9521,
+      "bbox": [
+        781,
+        1586,
+        930,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.8579,
+      "bbox": [
+        776,
+        1292,
+        810,
+        1313
+      ]
+    }
+  ],
+  "best_iou": 0.6804,
+  "elapsed_ms": 9885.14
+}

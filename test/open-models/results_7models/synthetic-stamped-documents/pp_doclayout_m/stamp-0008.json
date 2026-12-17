@@ -1,0 +1,23 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "model": "pp_doclayout_m",
+  "model_title": "PP-DocLayout-M",
+  "sample": "stamp-0008",
+  "source_file": "stamp-0008.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      593,
+      269,
+      793,
+      418
+    ]
+  ],
+  "det_bboxes": [],
+  "detections": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 515.9
+}

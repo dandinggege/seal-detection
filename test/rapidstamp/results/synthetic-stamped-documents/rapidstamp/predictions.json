@@ -1,0 +1,5617 @@
+[
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0001.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        147,
+        1236,
+        426,
+        1366
+      ],
+      [
+        625,
+        1254,
+        875,
+        1389
+      ]
+    ],
+    "det_bboxes": [
+      [
+        643,
+        1266,
+        863,
+        1379
+      ],
+      [
+        828,
+        397,
+        1141,
+        729
+      ]
+    ],
+    "det_scores": [
+      0.8157,
+      0.345
+    ],
+    "best_iou": 0.7366,
+    "elapsed_ms": 111.0,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8157,
+        "bbox": [
+          643.1,
+          1266.1,
+          862.6,
+          1378.7
+        ],
+        "text": "X",
+        "text_score": 0.0076
+      },
+      {
+        "label": "square_personal",
+        "score": 0.345,
+        "bbox": [
+          828.4,
+          397.4,
+          1141.3,
+          729.5
+        ],
+        "text": "",
+        "text_score": -0.2
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0002.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        319,
+        933,
+        728,
+        1165
+      ],
+      [
+        266,
+        555,
+        523,
+        812
+      ]
+    ],
+    "det_bboxes": [
+      [
+        279,
+        569,
+        514,
+        798
+      ],
+      [
+        349,
+        987,
+        694,
+        1131
+      ]
+    ],
+    "det_scores": [
+      0.9428,
+      0.7831
+    ],
+    "best_iou": 0.8148,
+    "elapsed_ms": 158.8,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.9428,
+        "bbox": [
+          278.6,
+          568.8,
+          513.9,
+          798.0
+        ],
+        "text": "理国民杨E厂合E冈人民有村",
+        "text_score": 0.7604
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.7831,
+        "bbox": [
+          348.8,
+          987.1,
+          693.7,
+          1130.9
+        ],
+        "text": "平国合赤C P",
+        "text_score": 0.6963
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0003.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        537,
+        256,
+        734,
+        378
+      ],
+      [
+        580,
+        897,
+        839,
+        1058
+      ]
+    ],
+    "det_bboxes": [
+      [
+        590,
+        902,
+        833,
+        1043
+      ],
+      [
+        540,
+        263,
+        734,
+        373
+      ]
+    ],
+    "det_scores": [
+      0.8558,
+      0.358
+    ],
+    "best_iou": 0.8879,
+    "elapsed_ms": 38.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8558,
+        "bbox": [
+          590.1,
+          901.8,
+          833.3,
+          1043.2
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.358,
+        "bbox": [
+          540.1,
+          263.0,
+          733.7,
+          372.9
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0004.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        788,
+        692,
+        1034,
+        850
+      ],
+      [
+        748,
+        1348,
+        937,
+        1411
+      ]
+    ],
+    "det_bboxes": [
+      [
+        804,
+        705,
+        1027,
+        829
+      ],
+      [
+        753,
+        1346,
+        933,
+        1414
+      ]
+    ],
+    "det_scores": [
+      0.8747,
+      0.8388
+    ],
+    "best_iou": 0.8855,
+    "elapsed_ms": 37.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8747,
+        "bbox": [
+          804.1,
+          705.1,
+          1027.3,
+          828.9
+        ],
+        "text": "华加",
+        "text_score": 0.9495
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8388,
+        "bbox": [
+          752.5,
+          1345.7,
+          932.7,
+          1413.7
+        ],
+        "text": "A",
+        "text_score": 0.0104
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0005.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        650,
+        1387,
+        891,
+        1549
+      ]
+    ],
+    "det_bboxes": [
+      [
+        664,
+        1404,
+        885,
+        1534
+      ]
+    ],
+    "det_scores": [
+      0.9474
+    ],
+    "best_iou": 0.7359,
+    "elapsed_ms": 27.8,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9474,
+        "bbox": [
+          664.2,
+          1403.9,
+          885.3,
+          1534.3
+        ],
+        "text": "双商",
+        "text_score": 0.5503
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0006.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        597,
+        767,
+        822,
+        959
+      ]
+    ],
+    "det_bboxes": [
+      [
+        608,
+        773,
+        817,
+        952
+      ],
+      [
+        607,
+        768,
+        815,
+        953
+      ]
+    ],
+    "det_scores": [
+      0.3422,
+      0.2935
+    ],
+    "best_iou": 0.8907,
+    "elapsed_ms": 231.1,
+    "all_detections": [
+      {
+        "label": "square_personal",
+        "score": 0.3422,
+        "bbox": [
+          607.6,
+          773.1,
+          816.9,
+          952.1
+        ],
+        "text": "PAIDC",
+        "text_score": -0.05
+      },
+      {
+        "label": "invoice",
+        "score": 0.2935,
+        "bbox": [
+          607.1,
+          768.0,
+          814.8,
+          952.9
+        ],
+        "text": "中国商玉装村",
+        "text_score": 0.8581
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0007.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        586,
+        543,
+        731,
+        648
+      ]
+    ],
+    "det_bboxes": [
+      [
+        589,
+        544,
+        718,
+        645
+      ]
+    ],
+    "det_scores": [
+      0.6611
+    ],
+    "best_iou": 0.8558,
+    "elapsed_ms": 25.6,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.6611,
+        "bbox": [
+          589.3,
+          544.1,
+          718.4,
+          645.5
+        ],
+        "text": "TP",
+        "text_score": 0.018
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0008.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        593,
+        269,
+        793,
+        418
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 12.7,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0009.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        513,
+        957,
+        845,
+        1117
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 13.0,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0010.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        562,
+        217,
+        763,
+        419
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.4,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0011.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        612,
+        486,
+        819,
+        617
+      ],
+      [
+        613,
+        357,
+        828,
+        529
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 13.2,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0012.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        332,
+        685,
+        528,
+        784
+      ]
+    ],
+    "det_bboxes": [
+      [
+        338,
+        686,
+        516,
+        778
+      ]
+    ],
+    "det_scores": [
+      0.9622
+    ],
+    "best_iou": 0.8439,
+    "elapsed_ms": 27.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9622,
+        "bbox": [
+          337.5,
+          685.8,
+          516.0,
+          778.5
+        ],
+        "text": "KCCPY",
+        "text_score": 0.0446
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0013.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        432,
+        1216,
+        820,
+        1329
+      ]
+    ],
+    "det_bboxes": [
+      [
+        436,
+        1220,
+        814,
+        1325
+      ],
+      [
+        764,
+        388,
+        1140,
+        688
+      ]
+    ],
+    "det_scores": [
+      0.8731,
+      0.468
+    ],
+    "best_iou": 0.9053,
+    "elapsed_ms": 163.7,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8731,
+        "bbox": [
+          435.7,
+          1220.4,
+          814.3,
+          1325.2
+        ],
+        "text": "C ONFIDENTIAL",
+        "text_score": 0.1317
+      },
+      {
+        "label": "oval",
+        "score": 0.468,
+        "bbox": [
+          764.1,
+          388.5,
+          1139.6,
+          688.0
+        ],
+        "text": "云管理",
+        "text_score": 0.8097
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0014.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        497,
+        863,
+        735,
+        922
+      ],
+      [
+        257,
+        1063,
+        567,
+        1247
+      ],
+      [
+        372,
+        1016,
+        531,
+        1137
+      ]
+    ],
+    "det_bboxes": [
+      [
+        278,
+        1067,
+        541,
+        1221
+      ],
+      [
+        370,
+        1018,
+        498,
+        1121
+      ]
+    ],
+    "det_scores": [
+      0.9207,
+      0.3221
+    ],
+    "best_iou": 0.7101,
+    "elapsed_ms": 37.2,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9207,
+        "bbox": [
+          277.8,
+          1067.1,
+          540.7,
+          1220.6
+        ],
+        "text": "定县",
+        "text_score": 0.6378
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.3221,
+        "bbox": [
+          370.0,
+          1018.0,
+          498.1,
+          1120.9
+        ],
+        "text": "国物告有限公司",
+        "text_score": 0.6876
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0015.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        174,
+        1035,
+        378,
+        1193
+      ]
+    ],
+    "det_bboxes": [
+      [
+        723,
+        428,
+        1142,
+        809
+      ]
+    ],
+    "det_scores": [
+      0.4087
+    ],
+    "best_iou": 0.0,
+    "elapsed_ms": 146.1,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.4087,
+        "bbox": [
+          723.4,
+          428.1,
+          1141.8,
+          809.1
+        ],
+        "text": "川县擂镇金龟村",
+        "text_score": 0.9846
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0016.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        254,
+        436,
+        412,
+        525
+      ],
+      [
+        433,
+        563,
+        756,
+        738
+      ]
+    ],
+    "det_bboxes": [
+      [
+        275,
+        524,
+        740,
+        726
+      ]
+    ],
+    "det_scores": [
+      0.6304
+    ],
+    "best_iou": 0.4983,
+    "elapsed_ms": 27.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.6304,
+        "bbox": [
+          275.2,
+          524.0,
+          739.9,
+          726.3
+        ],
+        "text": "东石省",
+        "text_score": 0.6393
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0017.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        255,
+        559,
+        519,
+        682
+      ],
+      [
+        290,
+        1272,
+        567,
+        1460
+      ]
+    ],
+    "det_bboxes": [
+      [
+        314,
+        1302,
+        545,
+        1423
+      ]
+    ],
+    "det_scores": [
+      0.9414
+    ],
+    "best_iou": 0.5367,
+    "elapsed_ms": 28.3,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9414,
+        "bbox": [
+          314.3,
+          1302.1,
+          545.1,
+          1423.5
+        ],
+        "text": "国",
+        "text_score": 0.9209
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0018.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        314,
+        638,
+        571,
+        734
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 13.7,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0019.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        286,
+        727,
+        510,
+        866
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 12.4,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0020.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        224,
+        926,
+        443,
+        1009
+      ],
+      [
+        547,
+        219,
+        733,
+        323
+      ],
+      [
+        204,
+        737,
+        541,
+        877
+      ]
+    ],
+    "det_bboxes": [
+      [
+        211,
+        749,
+        526,
+        873
+      ],
+      [
+        551,
+        207,
+        770,
+        317
+      ]
+    ],
+    "det_scores": [
+      0.7319,
+      0.5395
+    ],
+    "best_iou": 0.8279,
+    "elapsed_ms": 39.0,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.7319,
+        "bbox": [
+          211.4,
+          748.7,
+          525.7,
+          872.9
+        ],
+        "text": "AVCELCE",
+        "text_score": 0.0664
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.5395,
+        "bbox": [
+          551.1,
+          206.6,
+          769.9,
+          317.1
+        ],
+        "text": "CK",
+        "text_score": 0.0112
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0021.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        476,
+        953,
+        766,
+        1243
+      ],
+      [
+        285,
+        515,
+        474,
+        664
+      ]
+    ],
+    "det_bboxes": [
+      [
+        471,
+        947,
+        763,
+        1241
+      ]
+    ],
+    "det_scores": [
+      0.84
+    ],
+    "best_iou": 0.9469,
+    "elapsed_ms": 144.6,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.84,
+        "bbox": [
+          471.0,
+          947.3,
+          762.7,
+          1241.3
+        ],
+        "text": "中国六Y",
+        "text_score": 0.9368
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0022.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        716,
+        485,
+        923,
+        612
+      ]
+    ],
+    "det_bboxes": [
+      [
+        723,
+        484,
+        905,
+        590
+      ],
+      [
+        714,
+        475,
+        933,
+        599
+      ]
+    ],
+    "det_scores": [
+      0.8646,
+      0.2948
+    ],
+    "best_iou": 0.7906,
+    "elapsed_ms": 98.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8646,
+        "bbox": [
+          723.0,
+          483.7,
+          904.9,
+          590.2
+        ],
+        "text": "TC",
+        "text_score": 0.02
+      },
+      {
+        "label": "square_personal",
+        "score": 0.2948,
+        "bbox": [
+          713.6,
+          474.9,
+          933.0,
+          599.3
+        ],
+        "text": "HEOGGEMTOTIALOGAGHINVED",
+        "text_score": -0.95
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0023.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        208,
+        720,
+        466,
+        863
+      ],
+      [
+        503,
+        410,
+        674,
+        514
+      ]
+    ],
+    "det_bboxes": [
+      [
+        224,
+        738,
+        473,
+        854
+      ]
+    ],
+    "det_scores": [
+      0.9051
+    ],
+    "best_iou": 0.7445,
+    "elapsed_ms": 29.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9051,
+        "bbox": [
+          223.7,
+          737.9,
+          472.9,
+          853.6
+        ],
+        "text": "CP",
+        "text_score": 0.0203
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0024.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        287,
+        509,
+        400,
+        585
+      ],
+      [
+        151,
+        1120,
+        378,
+        1210
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 13.9,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0025.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        723,
+        722,
+        1170,
+        854
+      ],
+      [
+        621,
+        528,
+        783,
+        669
+      ]
+    ],
+    "det_bboxes": [
+      [
+        652,
+        740,
+        1156,
+        862
+      ]
+    ],
+    "det_scores": [
+      0.8766
+    ],
+    "best_iou": 0.694,
+    "elapsed_ms": 30.0,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8766,
+        "bbox": [
+          651.8,
+          740.3,
+          1156.3,
+          862.5
+        ],
+        "text": "国省大ENT1AL",
+        "text_score": 0.8636
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0026.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        41,
+        1051,
+        488,
+        1177
+      ]
+    ],
+    "det_bboxes": [
+      [
+        46,
+        1067,
+        482,
+        1176
+      ],
+      [
+        1013,
+        406,
+        1131,
+        634
+      ]
+    ],
+    "det_scores": [
+      0.9201,
+      0.4126
+    ],
+    "best_iou": 0.8438,
+    "elapsed_ms": 166.2,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9201,
+        "bbox": [
+          45.8,
+          1066.7,
+          481.9,
+          1175.8
+        ],
+        "text": "CO1DE",
+        "text_score": 0.0471
+      },
+      {
+        "label": "round_official",
+        "score": 0.4126,
+        "bbox": [
+          1013.2,
+          406.0,
+          1130.8,
+          634.4
+        ],
+        "text": "巴站十店",
+        "text_score": 0.8151
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0027.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        741,
+        749,
+        1077,
+        934
+      ]
+    ],
+    "det_bboxes": [
+      [
+        761,
+        773,
+        1061,
+        898
+      ]
+    ],
+    "det_scores": [
+      0.9731
+    ],
+    "best_iou": 0.6033,
+    "elapsed_ms": 28.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9731,
+        "bbox": [
+          761.0,
+          773.4,
+          1060.8,
+          898.4
+        ],
+        "text": "天川鑫广发经销",
+        "text_score": 0.6417
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0028.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        612,
+        692,
+        870,
+        857
+      ],
+      [
+        482,
+        876,
+        649,
+        986
+      ]
+    ],
+    "det_bboxes": [
+      [
+        493,
+        881,
+        637,
+        971
+      ]
+    ],
+    "det_scores": [
+      0.6218
+    ],
+    "best_iou": 0.7055,
+    "elapsed_ms": 29.2,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.6218,
+        "bbox": [
+          493.4,
+          881.1,
+          637.2,
+          970.7
+        ],
+        "text": "合",
+        "text_score": 0.8465
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0029.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        519,
+        318,
+        668,
+        410
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.8,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0030.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        502,
+        1194,
+        959,
+        1306
+      ]
+    ],
+    "det_bboxes": [
+      [
+        510,
+        1194,
+        955,
+        1306
+      ]
+    ],
+    "det_scores": [
+      0.9572
+    ],
+    "best_iou": 0.9737,
+    "elapsed_ms": 30.8,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9572,
+        "bbox": [
+          510.1,
+          1194.0,
+          954.8,
+          1306.2
+        ],
+        "text": "OC PASSED养殖",
+        "text_score": 0.9521
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0031.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        112,
+        865,
+        451,
+        1072
+      ]
+    ],
+    "det_bboxes": [
+      [
+        114,
+        884,
+        444,
+        1059
+      ]
+    ],
+    "det_scores": [
+      0.864
+    ],
+    "best_iou": 0.823,
+    "elapsed_ms": 28.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.864,
+        "bbox": [
+          113.7,
+          884.3,
+          443.6,
+          1059.2
+        ],
+        "text": "中国D合部",
+        "text_score": 0.9732
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0032.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        346,
+        917,
+        585,
+        1016
+      ]
+    ],
+    "det_bboxes": [
+      [
+        869,
+        507,
+        1141,
+        809
+      ]
+    ],
+    "det_scores": [
+      0.3739
+    ],
+    "best_iou": 0.0,
+    "elapsed_ms": 86.4,
+    "all_detections": [
+      {
+        "label": "square_personal",
+        "score": 0.3739,
+        "bbox": [
+          868.8,
+          507.2,
+          1140.7,
+          809.3
+        ],
+        "text": "三",
+        "text_score": -0.1499
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0033.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        390,
+        319,
+        690,
+        538
+      ]
+    ],
+    "det_bboxes": [
+      [
+        349,
+        306,
+        683,
+        509
+      ]
+    ],
+    "det_scores": [
+      0.4923
+    ],
+    "best_iou": 0.7153,
+    "elapsed_ms": 151.5,
+    "all_detections": [
+      {
+        "label": "oval",
+        "score": 0.4923,
+        "bbox": [
+          349.4,
+          306.5,
+          682.5,
+          509.1
+        ],
+        "text": "江乌金商店厂",
+        "text_score": 0.6965
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0034.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        258,
+        1296,
+        462,
+        1406
+      ]
+    ],
+    "det_bboxes": [
+      [
+        268,
+        1296,
+        457,
+        1399
+      ],
+      [
+        754,
+        386,
+        1152,
+        648
+      ]
+    ],
+    "det_scores": [
+      0.936,
+      0.2722
+    ],
+    "best_iou": 0.8675,
+    "elapsed_ms": 164.0,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.936,
+        "bbox": [
+          268.2,
+          1295.7,
+          457.5,
+          1398.9
+        ],
+        "text": "豪P",
+        "text_score": 0.7289
+      },
+      {
+        "label": "oval",
+        "score": 0.2722,
+        "bbox": [
+          754.3,
+          385.7,
+          1151.5,
+          648.3
+        ],
+        "text": "绵阳",
+        "text_score": 0.9617
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0035.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        509,
+        565,
+        745,
+        715
+      ],
+      [
+        196,
+        395,
+        457,
+        545
+      ]
+    ],
+    "det_bboxes": [
+      [
+        519,
+        571,
+        738,
+        706
+      ],
+      [
+        100,
+        395,
+        449,
+        565
+      ]
+    ],
+    "det_scores": [
+      0.7496,
+      0.338
+    ],
+    "best_iou": 0.8352,
+    "elapsed_ms": 40.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.7496,
+        "bbox": [
+          518.7,
+          570.8,
+          738.2,
+          706.0
+        ],
+        "text": "金",
+        "text_score": 0.6583
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.338,
+        "bbox": [
+          100.3,
+          395.0,
+          448.9,
+          564.5
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0036.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        518,
+        884,
+        905,
+        1013
+      ],
+      [
+        770,
+        1190,
+        1022,
+        1337
+      ]
+    ],
+    "det_bboxes": [
+      [
+        770,
+        1192,
+        1017,
+        1331
+      ],
+      [
+        521,
+        895,
+        906,
+        1011
+      ]
+    ],
+    "det_scores": [
+      0.9474,
+      0.942
+    ],
+    "best_iou": 0.9268,
+    "elapsed_ms": 39.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9474,
+        "bbox": [
+          769.6,
+          1192.0,
+          1017.5,
+          1331.1
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.942,
+        "bbox": [
+          521.0,
+          894.9,
+          905.7,
+          1011.1
+        ],
+        "text": "A",
+        "text_score": 0.0098
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0037.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        775,
+        495,
+        1140,
+        696
+      ],
+      [
+        870,
+        998,
+        1063,
+        1124
+      ]
+    ],
+    "det_bboxes": [
+      [
+        784,
+        522,
+        1126,
+        664
+      ],
+      [
+        876,
+        1006,
+        1051,
+        1111
+      ]
+    ],
+    "det_scores": [
+      0.9143,
+      0.9067
+    ],
+    "best_iou": 0.7556,
+    "elapsed_ms": 40.1,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9143,
+        "bbox": [
+          783.8,
+          521.6,
+          1125.7,
+          663.6
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.9067,
+        "bbox": [
+          876.5,
+          1006.2,
+          1050.6,
+          1110.6
+        ],
+        "text": "CCP工",
+        "text_score": 0.8851
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0038.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        800,
+        1281,
+        1010,
+        1343
+      ],
+      [
+        235,
+        1224,
+        505,
+        1374
+      ]
+    ],
+    "det_bboxes": [
+      [
+        256,
+        1249,
+        475,
+        1345
+      ]
+    ],
+    "det_scores": [
+      0.841
+    ],
+    "best_iou": 0.5191,
+    "elapsed_ms": 30.3,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.841,
+        "bbox": [
+          256.0,
+          1248.5,
+          475.4,
+          1345.0
+        ],
+        "text": "湖鑫沙A",
+        "text_score": 0.5112
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0039.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        189,
+        929,
+        534,
+        1017
+      ],
+      [
+        338,
+        1137,
+        778,
+        1577
+      ]
+    ],
+    "det_bboxes": [
+      [
+        383,
+        1183,
+        736,
+        1533
+      ],
+      [
+        194,
+        934,
+        532,
+        1015
+      ]
+    ],
+    "det_scores": [
+      0.9587,
+      0.9283
+    ],
+    "best_iou": 0.9018,
+    "elapsed_ms": 162.7,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.9587,
+        "bbox": [
+          383.4,
+          1183.0,
+          736.2,
+          1532.7
+        ],
+        "text": "1W787471麻",
+        "text_score": 0.8133
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.9283,
+        "bbox": [
+          194.4,
+          933.5,
+          532.0,
+          1014.7
+        ],
+        "text": "CONF1DENT1AL",
+        "text_score": 0.1176
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0040.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        471,
+        714,
+        692,
+        846
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.7,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0041.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        276,
+        764,
+        475,
+        888
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.4,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0042.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        527,
+        534,
+        777,
+        676
+      ],
+      [
+        518,
+        1088,
+        880,
+        1207
+      ]
+    ],
+    "det_bboxes": [
+      [
+        528,
+        1099,
+        870,
+        1204
+      ]
+    ],
+    "det_scores": [
+      0.948
+    ],
+    "best_iou": 0.8336,
+    "elapsed_ms": 28.1,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.948,
+        "bbox": [
+          527.8,
+          1099.1,
+          870.5,
+          1203.8
+        ],
+        "text": "BDD家专有限公司",
+        "text_score": 0.6714
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0043.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        651,
+        515,
+        857,
+        647
+      ]
+    ],
+    "det_bboxes": [
+      [
+        664,
+        525,
+        913,
+        643
+      ]
+    ],
+    "det_scores": [
+      0.5309
+    ],
+    "best_iou": 0.6738,
+    "elapsed_ms": 27.8,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.5309,
+        "bbox": [
+          664.2,
+          524.6,
+          912.6,
+          643.3
+        ],
+        "text": "S店",
+        "text_score": 0.8976
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0044.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        796,
+        1124,
+        1032,
+        1223
+      ],
+      [
+        716,
+        547,
+        972,
+        702
+      ],
+      [
+        276,
+        804,
+        663,
+        1044
+      ]
+    ],
+    "det_bboxes": [
+      [
+        277,
+        835,
+        651,
+        1037
+      ],
+      [
+        289,
+        846,
+        657,
+        1010
+      ],
+      [
+        277,
+        832,
+        655,
+        1032
+      ]
+    ],
+    "det_scores": [
+      0.7284,
+      0.6784,
+      0.5084
+    ],
+    "best_iou": 0.814,
+    "elapsed_ms": 295.9,
+    "all_detections": [
+      {
+        "label": "oval",
+        "score": 0.7284,
+        "bbox": [
+          276.5,
+          835.0,
+          651.5,
+          1036.9
+        ],
+        "text": "县白娜",
+        "text_score": 0.5873
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.6784,
+        "bbox": [
+          289.4,
+          846.1,
+          657.2,
+          1010.5
+        ],
+        "text": "大商贸有限公司",
+        "text_score": 0.8912
+      },
+      {
+        "label": "notary",
+        "score": 0.5084,
+        "bbox": [
+          277.0,
+          832.1,
+          655.0,
+          1032.2
+        ],
+        "text": "小",
+        "text_score": 0.7205
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0045.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        537,
+        576,
+        732,
+        712
+      ]
+    ],
+    "det_bboxes": [
+      [
+        541,
+        581,
+        718,
+        701
+      ]
+    ],
+    "det_scores": [
+      0.883
+    ],
+    "best_iou": 0.8009,
+    "elapsed_ms": 29.8,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.883,
+        "bbox": [
+          540.6,
+          580.7,
+          718.3,
+          700.7
+        ],
+        "text": "CCP加",
+        "text_score": 0.8428
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0046.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        273,
+        1328,
+        747,
+        1436
+      ],
+      [
+        399,
+        248,
+        617,
+        325
+      ]
+    ],
+    "det_bboxes": [
+      [
+        278,
+        1329,
+        747,
+        1428
+      ]
+    ],
+    "det_scores": [
+      0.9583
+    ],
+    "best_iou": 0.907,
+    "elapsed_ms": 30.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9583,
+        "bbox": [
+          277.8,
+          1328.9,
+          747.1,
+          1428.2
+        ],
+        "text": "CONFLDENT1AL",
+        "text_score": 0.1099
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0047.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        401,
+        1222,
+        576,
+        1349
+      ],
+      [
+        193,
+        1214,
+        393,
+        1300
+      ]
+    ],
+    "det_bboxes": [
+      [
+        183,
+        1211,
+        582,
+        1331
+      ]
+    ],
+    "det_scores": [
+      0.3433
+    ],
+    "best_iou": 0.3738,
+    "elapsed_ms": 30.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.3433,
+        "bbox": [
+          182.8,
+          1210.9,
+          582.1,
+          1331.4
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0048.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        695,
+        980,
+        965,
+        1153
+      ]
+    ],
+    "det_bboxes": [
+      [
+        710,
+        995,
+        962,
+        1142
+      ]
+    ],
+    "det_scores": [
+      0.9504
+    ],
+    "best_iou": 0.7931,
+    "elapsed_ms": 29.6,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9504,
+        "bbox": [
+          709.6,
+          995.2,
+          962.2,
+          1141.7
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0049.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        218,
+        789,
+        489,
+        895
+      ],
+      [
+        248,
+        576,
+        548,
+        876
+      ],
+      [
+        150,
+        1223,
+        357,
+        1313
+      ]
+    ],
+    "det_bboxes": [
+      [
+        216,
+        580,
+        526,
+        884
+      ],
+      [
+        213,
+        764,
+        497,
+        887
+      ],
+      [
+        240,
+        580,
+        538,
+        894
+      ]
+    ],
+    "det_scores": [
+      0.6513,
+      0.5997,
+      0.3273
+    ],
+    "best_iou": 0.8783,
+    "elapsed_ms": 298.1,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.6513,
+        "bbox": [
+          216.5,
+          579.6,
+          525.6,
+          884.4
+        ],
+        "text": "4工",
+        "text_score": 0.9742
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.5997,
+        "bbox": [
+          213.3,
+          764.2,
+          497.3,
+          887.1
+        ],
+        "text": "EI",
+        "text_score": 0.0135
+      },
+      {
+        "label": "oval",
+        "score": 0.3273,
+        "bbox": [
+          239.5,
+          580.0,
+          537.8,
+          893.8
+        ],
+        "text": "子58",
+        "text_score": 0.8569
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0050.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        589,
+        1354,
+        849,
+        1522
+      ],
+      [
+        425,
+        845,
+        805,
+        1068
+      ]
+    ],
+    "det_bboxes": [
+      [
+        607,
+        1382,
+        830,
+        1487
+      ],
+      [
+        448,
+        883,
+        775,
+        1030
+      ],
+      [
+        453,
+        896,
+        773,
+        1039
+      ]
+    ],
+    "det_scores": [
+      0.9101,
+      0.8085,
+      0.2591
+    ],
+    "best_iou": 0.5673,
+    "elapsed_ms": 177.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9101,
+        "bbox": [
+          607.3,
+          1382.3,
+          830.1,
+          1486.8
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8085,
+        "bbox": [
+          448.3,
+          883.0,
+          775.1,
+          1030.2
+        ],
+        "text": "羊部",
+        "text_score": 0.8097
+      },
+      {
+        "label": "oval",
+        "score": 0.2591,
+        "bbox": [
+          452.9,
+          896.3,
+          773.2,
+          1038.9
+        ],
+        "text": "贸云经品公",
+        "text_score": 0.6637
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0051.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        372,
+        1262,
+        550,
+        1396
+      ]
+    ],
+    "det_bboxes": [
+      [
+        379,
+        1272,
+        531,
+        1384
+      ],
+      [
+        384,
+        1274,
+        537,
+        1387
+      ]
+    ],
+    "det_scores": [
+      0.3141,
+      0.2711
+    ],
+    "best_iou": 0.7248,
+    "elapsed_ms": 159.2,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.3141,
+        "bbox": [
+          378.6,
+          1272.2,
+          531.1,
+          1384.0
+        ],
+        "text": "琳印经营部",
+        "text_score": 0.9121
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.2711,
+        "bbox": [
+          384.5,
+          1274.2,
+          537.4,
+          1386.7
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0052.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        600,
+        537,
+        982,
+        726
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.3,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0053.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        347,
+        907,
+        630,
+        1076
+      ],
+      [
+        397,
+        609,
+        757,
+        748
+      ]
+    ],
+    "det_bboxes": [
+      [
+        359,
+        916,
+        629,
+        1043
+      ]
+    ],
+    "det_scores": [
+      0.5326
+    ],
+    "best_iou": 0.717,
+    "elapsed_ms": 29.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.5326,
+        "bbox": [
+          359.3,
+          915.9,
+          629.1,
+          1043.5
+        ],
+        "text": "天潭市祥商",
+        "text_score": 0.5486
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0054.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        691,
+        196,
+        1021,
+        526
+      ],
+      [
+        581,
+        1382,
+        821,
+        1560
+      ]
+    ],
+    "det_bboxes": [
+      [
+        710,
+        206,
+        1009,
+        537
+      ],
+      [
+        593,
+        1394,
+        812,
+        1550
+      ]
+    ],
+    "det_scores": [
+      0.7875,
+      0.4996
+    ],
+    "best_iou": 0.8528,
+    "elapsed_ms": 158.5,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.7875,
+        "bbox": [
+          710.0,
+          206.4,
+          1008.6,
+          536.8
+        ],
+        "text": "中国石民7",
+        "text_score": 0.896
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.4996,
+        "bbox": [
+          593.0,
+          1393.6,
+          812.2,
+          1550.4
+        ],
+        "text": "义",
+        "text_score": 0.9254
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0055.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        468,
+        787,
+        709,
+        1028
+      ],
+      [
+        246,
+        889,
+        535,
+        1006
+      ]
+    ],
+    "det_bboxes": [
+      [
+        467,
+        831,
+        680,
+        995
+      ],
+      [
+        484,
+        810,
+        677,
+        1001
+      ]
+    ],
+    "det_scores": [
+      0.7025,
+      0.6742
+    ],
+    "best_iou": 0.6347,
+    "elapsed_ms": 279.7,
+    "all_detections": [
+      {
+        "label": "oval",
+        "score": 0.7025,
+        "bbox": [
+          466.9,
+          830.6,
+          680.5,
+          995.3
+        ],
+        "text": "l服A",
+        "text_score": 0.9198
+      },
+      {
+        "label": "round_official",
+        "score": 0.6742,
+        "bbox": [
+          484.1,
+          810.3,
+          677.1,
+          1001.4
+        ],
+        "text": "lY民业",
+        "text_score": 0.8683
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0056.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        676,
+        197,
+        955,
+        367
+      ],
+      [
+        410,
+        714,
+        773,
+        845
+      ],
+      [
+        448,
+        595,
+        743,
+        754
+      ]
+    ],
+    "det_bboxes": [
+      [
+        379,
+        600,
+        742,
+        790
+      ],
+      [
+        396,
+        605,
+        744,
+        805
+      ],
+      [
+        371,
+        608,
+        767,
+        761
+      ]
+    ],
+    "det_scores": [
+      0.3428,
+      0.3109,
+      0.2518
+    ],
+    "best_iou": 0.6686,
+    "elapsed_ms": 307.4,
+    "all_detections": [
+      {
+        "label": "notary",
+        "score": 0.3428,
+        "bbox": [
+          379.1,
+          600.3,
+          742.0,
+          790.3
+        ],
+        "text": "自",
+        "text_score": 0.9451
+      },
+      {
+        "label": "oval",
+        "score": 0.3109,
+        "bbox": [
+          396.1,
+          605.3,
+          743.6,
+          805.2
+        ],
+        "text": "镇",
+        "text_score": 0.9942
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.2518,
+        "bbox": [
+          370.9,
+          608.1,
+          767.3,
+          761.3
+        ],
+        "text": "A",
+        "text_score": 0.004
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0057.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        664,
+        1093,
+        994,
+        1290
+      ],
+      [
+        328,
+        996,
+        623,
+        1217
+      ]
+    ],
+    "det_bboxes": [
+      [
+        671,
+        1113,
+        994,
+        1278
+      ],
+      [
+        330,
+        997,
+        620,
+        1212
+      ]
+    ],
+    "det_scores": [
+      0.9608,
+      0.5793
+    ],
+    "best_iou": 0.9564,
+    "elapsed_ms": 164.3,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9608,
+        "bbox": [
+          670.9,
+          1112.7,
+          993.9,
+          1277.7
+        ],
+        "text": "企部",
+        "text_score": 0.7176
+      },
+      {
+        "label": "oval",
+        "score": 0.5793,
+        "bbox": [
+          329.6,
+          996.9,
+          619.7,
+          1212.5
+        ],
+        "text": "中国V",
+        "text_score": 0.904
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0058.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        497,
+        870,
+        736,
+        1023
+      ],
+      [
+        287,
+        333,
+        553,
+        599
+      ]
+    ],
+    "det_bboxes": [
+      [
+        516,
+        878,
+        732,
+        1006
+      ],
+      [
+        296,
+        355,
+        539,
+        575
+      ],
+      [
+        295,
+        362,
+        534,
+        574
+      ]
+    ],
+    "det_scores": [
+      0.9072,
+      0.7015,
+      0.4015
+    ],
+    "best_iou": 0.7561,
+    "elapsed_ms": 290.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9072,
+        "bbox": [
+          516.1,
+          878.1,
+          731.8,
+          1005.7
+        ],
+        "text": "A",
+        "text_score": 0.0104
+      },
+      {
+        "label": "round_official",
+        "score": 0.7015,
+        "bbox": [
+          296.1,
+          355.4,
+          539.1,
+          574.8
+        ],
+        "text": "中国治8）处2镇中心分局",
+        "text_score": 0.8102
+      },
+      {
+        "label": "oval",
+        "score": 0.4015,
+        "bbox": [
+          294.5,
+          362.3,
+          533.9,
+          573.6
+        ],
+        "text": "绵阳有限公司",
+        "text_score": 0.9997
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0059.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        542,
+        1190,
+        881,
+        1381
+      ],
+      [
+        720,
+        861,
+        1078,
+        1056
+      ],
+      [
+        361,
+        947,
+        574,
+        1066
+      ]
+    ],
+    "det_bboxes": [
+      [
+        550,
+        1199,
+        877,
+        1360
+      ],
+      [
+        726,
+        871,
+        1070,
+        1031
+      ]
+    ],
+    "det_scores": [
+      0.9437,
+      0.9293
+    ],
+    "best_iou": 0.8131,
+    "elapsed_ms": 42.1,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9437,
+        "bbox": [
+          550.1,
+          1199.4,
+          876.7,
+          1360.1
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.9293,
+        "bbox": [
+          725.6,
+          870.9,
+          1070.2,
+          1030.8
+        ],
+        "text": "重庆集A",
+        "text_score": 0.6199
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0060.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        609,
+        1171,
+        885,
+        1336
+      ],
+      [
+        682,
+        1163,
+        1004,
+        1485
+      ]
+    ],
+    "det_bboxes": [
+      [
+        607,
+        1176,
+        973,
+        1443
+      ]
+    ],
+    "det_scores": [
+      0.6728
+    ],
+    "best_iou": 0.6281,
+    "elapsed_ms": 151.0,
+    "all_detections": [
+      {
+        "label": "oval",
+        "score": 0.6728,
+        "bbox": [
+          607.4,
+          1176.4,
+          973.2,
+          1443.3
+        ],
+        "text": "市948",
+        "text_score": 0.922
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0061.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        432,
+        1139,
+        674,
+        1321
+      ],
+      [
+        363,
+        439,
+        766,
+        568
+      ]
+    ],
+    "det_bboxes": [
+      [
+        312,
+        440,
+        767,
+        560
+      ],
+      [
+        432,
+        1152,
+        665,
+        1317
+      ],
+      [
+        439,
+        1156,
+        656,
+        1315
+      ]
+    ],
+    "det_scores": [
+      0.8992,
+      0.2942,
+      0.2607
+    ],
+    "best_iou": 0.8729,
+    "elapsed_ms": 242.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8992,
+        "bbox": [
+          312.2,
+          439.8,
+          766.6,
+          559.6
+        ],
+        "text": "甘川RFLED",
+        "text_score": 0.8127
+      },
+      {
+        "label": "square_personal",
+        "score": 0.2942,
+        "bbox": [
+          432.3,
+          1151.9,
+          664.9,
+          1317.0
+        ],
+        "text": "24PATD4AVS025",
+        "text_score": -0.45
+      },
+      {
+        "label": "round_official",
+        "score": 0.2607,
+        "bbox": [
+          439.1,
+          1155.5,
+          656.2,
+          1314.7
+        ],
+        "text": "国",
+        "text_score": 0.9127
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0062.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        199,
+        1360,
+        370,
+        1466
+      ]
+    ],
+    "det_bboxes": [
+      [
+        854,
+        128,
+        1137,
+        208
+      ]
+    ],
+    "det_scores": [
+      0.6985
+    ],
+    "best_iou": 0.0,
+    "elapsed_ms": 28.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.6985,
+        "bbox": [
+          853.5,
+          128.2,
+          1136.9,
+          208.1
+        ],
+        "text": "CREDIT NOTE",
+        "text_score": 0.1121
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0063.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        217,
+        1232,
+        411,
+        1365
+      ]
+    ],
+    "det_bboxes": [
+      [
+        234,
+        1245,
+        408,
+        1354
+      ]
+    ],
+    "det_scores": [
+      0.9556
+    ],
+    "best_iou": 0.7351,
+    "elapsed_ms": 28.0,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9556,
+        "bbox": [
+          233.7,
+          1244.7,
+          407.7,
+          1354.0
+        ],
+        "text": "OCPP",
+        "text_score": 0.036
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0064.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        212,
+        449,
+        457,
+        551
+      ],
+      [
+        762,
+        802,
+        1076,
+        896
+      ]
+    ],
+    "det_bboxes": [
+      [
+        778,
+        806,
+        1065,
+        891
+      ]
+    ],
+    "det_scores": [
+      0.976
+    ],
+    "best_iou": 0.8265,
+    "elapsed_ms": 27.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.976,
+        "bbox": [
+          777.9,
+          806.1,
+          1065.0,
+          890.6
+        ],
+        "text": "秀VERDFDED有限责任公司",
+        "text_score": 0.9642
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0065.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        809,
+        1012,
+        1046,
+        1145
+      ],
+      [
+        735,
+        765,
+        1003,
+        930
+      ]
+    ],
+    "det_bboxes": [
+      [
+        819,
+        1016,
+        1042,
+        1138
+      ],
+      [
+        744,
+        776,
+        998,
+        913
+      ]
+    ],
+    "det_scores": [
+      0.9588,
+      0.5933
+    ],
+    "best_iou": 0.8631,
+    "elapsed_ms": 38.6,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9588,
+        "bbox": [
+          818.8,
+          1016.1,
+          1041.7,
+          1138.0
+        ],
+        "text": "PTP",
+        "text_score": 0.0295
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.5933,
+        "bbox": [
+          744.3,
+          776.3,
+          997.8,
+          913.0
+        ],
+        "text": "N",
+        "text_score": 0.0056
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0066.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        767,
+        335,
+        1062,
+        434
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.4,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0067.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        285,
+        1372,
+        440,
+        1484
+      ],
+      [
+        290,
+        804,
+        590,
+        957
+      ],
+      [
+        614,
+        700,
+        872,
+        803
+      ]
+    ],
+    "det_bboxes": [
+      [
+        303,
+        820,
+        595,
+        947
+      ]
+    ],
+    "det_scores": [
+      0.4846
+    ],
+    "best_iou": 0.7833,
+    "elapsed_ms": 28.6,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.4846,
+        "bbox": [
+          303.5,
+          819.7,
+          594.7,
+          947.3
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0068.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        452,
+        228,
+        827,
+        603
+      ],
+      [
+        230,
+        1140,
+        436,
+        1292
+      ]
+    ],
+    "det_bboxes": [
+      [
+        233,
+        1156,
+        416,
+        1272
+      ],
+      [
+        217,
+        1155,
+        443,
+        1312
+      ]
+    ],
+    "det_scores": [
+      0.816,
+      0.3182
+    ],
+    "best_iou": 0.7317,
+    "elapsed_ms": 123.0,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.816,
+        "bbox": [
+          233.4,
+          1156.2,
+          416.3,
+          1271.6
+        ],
+        "text": "CP",
+        "text_score": 0.0207
+      },
+      {
+        "label": "square_personal",
+        "score": 0.3182,
+        "bbox": [
+          217.1,
+          1154.8,
+          443.4,
+          1311.9
+        ],
+        "text": "COPVTT",
+        "text_score": -0.1
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0069.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        450,
+        671,
+        727,
+        838
+      ]
+    ],
+    "det_bboxes": [
+      [
+        461,
+        680,
+        720,
+        824
+      ]
+    ],
+    "det_scores": [
+      0.9671
+    ],
+    "best_iou": 0.8062,
+    "elapsed_ms": 31.3,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9671,
+        "bbox": [
+          461.3,
+          680.2,
+          720.4,
+          823.8
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0070.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        373,
+        1324,
+        550,
+        1435
+      ],
+      [
+        204,
+        767,
+        523,
+        951
+      ]
+    ],
+    "det_bboxes": [
+      [
+        214,
+        798,
+        517,
+        930
+      ],
+      [
+        376,
+        1323,
+        533,
+        1424
+      ]
+    ],
+    "det_scores": [
+      0.5687,
+      0.2646
+    ],
+    "best_iou": 0.7928,
+    "elapsed_ms": 42.1,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.5687,
+        "bbox": [
+          214.1,
+          798.0,
+          516.6,
+          929.6
+        ],
+        "text": "R部",
+        "text_score": 0.7274
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.2646,
+        "bbox": [
+          375.5,
+          1322.6,
+          532.9,
+          1424.1
+        ],
+        "text": "P",
+        "text_score": 0.0066
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0071.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        668,
+        702,
+        966,
+        832
+      ]
+    ],
+    "det_bboxes": [
+      [
+        681,
+        717,
+        953,
+        816
+      ]
+    ],
+    "det_scores": [
+      0.9476
+    ],
+    "best_iou": 0.6951,
+    "elapsed_ms": 29.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9476,
+        "bbox": [
+          681.4,
+          717.0,
+          952.7,
+          815.5
+        ],
+        "text": "XOqE",
+        "text_score": 0.0335
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0072.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        658,
+        439,
+        823,
+        565
+      ],
+      [
+        436,
+        683,
+        807,
+        829
+      ],
+      [
+        302,
+        761,
+        566,
+        1026
+      ]
+    ],
+    "det_bboxes": [
+      [
+        310,
+        756,
+        560,
+        1015
+      ],
+      [
+        674,
+        443,
+        810,
+        553
+      ],
+      [
+        371,
+        693,
+        816,
+        821
+      ]
+    ],
+    "det_scores": [
+      0.8819,
+      0.7483,
+      0.6303
+    ],
+    "best_iou": 0.8917,
+    "elapsed_ms": 174.4,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.8819,
+        "bbox": [
+          309.8,
+          756.3,
+          560.3,
+          1014.8
+        ],
+        "text": "8E岭",
+        "text_score": 0.813
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.7483,
+        "bbox": [
+          674.3,
+          442.9,
+          810.1,
+          553.4
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.6303,
+        "bbox": [
+          371.1,
+          693.4,
+          816.0,
+          821.4
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0073.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        307,
+        930,
+        564,
+        1110
+      ],
+      [
+        291,
+        611,
+        663,
+        708
+      ]
+    ],
+    "det_bboxes": [
+      [
+        293,
+        599,
+        660,
+        712
+      ],
+      [
+        314,
+        937,
+        547,
+        1103
+      ]
+    ],
+    "det_scores": [
+      0.9171,
+      0.8546
+    ],
+    "best_iou": 0.8485,
+    "elapsed_ms": 40.6,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9171,
+        "bbox": [
+          292.6,
+          599.1,
+          659.8,
+          712.4
+        ],
+        "text": "ATE",
+        "text_score": 0.0312
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8546,
+        "bbox": [
+          313.6,
+          937.0,
+          547.3,
+          1103.4
+        ],
+        "text": "C",
+        "text_score": 0.0102
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0074.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        327,
+        482,
+        513,
+        576
+      ],
+      [
+        278,
+        744,
+        578,
+        881
+      ],
+      [
+        580,
+        1307,
+        857,
+        1386
+      ]
+    ],
+    "det_bboxes": [
+      [
+        293,
+        757,
+        567,
+        861
+      ],
+      [
+        588,
+        1305,
+        852,
+        1382
+      ]
+    ],
+    "det_scores": [
+      0.9138,
+      0.9076
+    ],
+    "best_iou": 0.8835,
+    "elapsed_ms": 39.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9138,
+        "bbox": [
+          293.3,
+          756.6,
+          567.3,
+          861.5
+        ],
+        "text": "7X",
+        "text_score": 0.018
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.9076,
+        "bbox": [
+          587.7,
+          1305.4,
+          851.5,
+          1382.3
+        ],
+        "text": "FOR PAYMENT",
+        "text_score": 0.1125
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0075.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        488,
+        999,
+        793,
+        1219
+      ]
+    ],
+    "det_bboxes": [
+      [
+        494,
+        1021,
+        785,
+        1208
+      ],
+      [
+        499,
+        1016,
+        782,
+        1206
+      ]
+    ],
+    "det_scores": [
+      0.6719,
+      0.2866
+    ],
+    "best_iou": 0.811,
+    "elapsed_ms": 162.7,
+    "all_detections": [
+      {
+        "label": "oval",
+        "score": 0.6719,
+        "bbox": [
+          493.5,
+          1021.3,
+          784.7,
+          1207.5
+        ],
+        "text": "北川羌雨乌材经营",
+        "text_score": 0.9
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.2866,
+        "bbox": [
+          498.6,
+          1016.0,
+          781.9,
+          1205.9
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0076.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        502,
+        753,
+        811,
+        882
+      ]
+    ],
+    "det_bboxes": [
+      [
+        512,
+        763,
+        805,
+        865
+      ]
+    ],
+    "det_scores": [
+      0.9316
+    ],
+    "best_iou": 0.7498,
+    "elapsed_ms": 28.7,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9316,
+        "bbox": [
+          512.1,
+          762.7,
+          804.9,
+          865.0
+        ],
+        "text": "X PAYMEA",
+        "text_score": 0.0678
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0077.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        723,
+        223,
+        1102,
+        602
+      ]
+    ],
+    "det_bboxes": [
+      [
+        769,
+        268,
+        1063,
+        569
+      ]
+    ],
+    "det_scores": [
+      0.8932
+    ],
+    "best_iou": 0.6161,
+    "elapsed_ms": 143.8,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.8932,
+        "bbox": [
+          768.6,
+          268.1,
+          1062.9,
+          568.9
+        ],
+        "text": "河川羌族传有限公司",
+        "text_score": 0.933
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0078.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        506,
+        224,
+        852,
+        570
+      ],
+      [
+        713,
+        754,
+        1060,
+        1102
+      ]
+    ],
+    "det_bboxes": [
+      [
+        552,
+        269,
+        812,
+        525
+      ],
+      [
+        754,
+        797,
+        1024,
+        1062
+      ]
+    ],
+    "det_scores": [
+      0.9228,
+      0.8715
+    ],
+    "best_iou": 0.5925,
+    "elapsed_ms": 283.9,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.9228,
+        "bbox": [
+          552.4,
+          268.8,
+          812.0,
+          524.8
+        ],
+        "text": "9757一村民委员会",
+        "text_score": 0.8322
+      },
+      {
+        "label": "round_official",
+        "score": 0.8715,
+        "bbox": [
+          754.1,
+          796.9,
+          1023.9,
+          1062.1
+        ],
+        "text": "7民",
+        "text_score": 0.9025
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0079.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        347,
+        1345,
+        620,
+        1443
+      ],
+      [
+        247,
+        685,
+        636,
+        894
+      ]
+    ],
+    "det_bboxes": [
+      [
+        355,
+        1349,
+        617,
+        1434
+      ],
+      [
+        270,
+        717,
+        614,
+        862
+      ]
+    ],
+    "det_scores": [
+      0.9441,
+      0.5928
+    ],
+    "best_iou": 0.8324,
+    "elapsed_ms": 42.1,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9441,
+        "bbox": [
+          355.5,
+          1349.4,
+          617.3,
+          1434.3
+        ],
+        "text": "",
+        "text_score": 0.0
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.5928,
+        "bbox": [
+          269.7,
+          717.0,
+          614.4,
+          862.2
+        ],
+        "text": "审市同一发经销",
+        "text_score": 0.7043
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0080.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        727,
+        374,
+        1086,
+        579
+      ],
+      [
+        786,
+        400,
+        1048,
+        503
+      ]
+    ],
+    "det_bboxes": [
+      [
+        734,
+        392,
+        1069,
+        558
+      ]
+    ],
+    "det_scores": [
+      0.5701
+    ],
+    "best_iou": 0.7556,
+    "elapsed_ms": 153.5,
+    "all_detections": [
+      {
+        "label": "notary",
+        "score": 0.5701,
+        "bbox": [
+          734.0,
+          392.0,
+          1069.3,
+          558.4
+        ],
+        "text": "绵",
+        "text_score": 0.9918
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0081.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        262,
+        671,
+        517,
+        836
+      ],
+      [
+        575,
+        1229,
+        969,
+        1381
+      ]
+    ],
+    "det_bboxes": [
+      [
+        583,
+        1243,
+        964,
+        1375
+      ],
+      [
+        268,
+        682,
+        509,
+        822
+      ]
+    ],
+    "det_scores": [
+      0.9483,
+      0.4271
+    ],
+    "best_iou": 0.8398,
+    "elapsed_ms": 40.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9483,
+        "bbox": [
+          582.8,
+          1243.3,
+          963.9,
+          1374.7
+        ],
+        "text": " PAMEVT",
+        "text_score": 0.0683
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.4271,
+        "bbox": [
+          267.7,
+          682.2,
+          509.3,
+          821.9
+        ],
+        "text": "市",
+        "text_score": 0.9252
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0082.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        180,
+        1107,
+        400,
+        1227
+      ],
+      [
+        553,
+        992,
+        900,
+        1126
+      ],
+      [
+        230,
+        1066,
+        497,
+        1175
+      ]
+    ],
+    "det_bboxes": [
+      [
+        193,
+        1095,
+        432,
+        1222
+      ]
+    ],
+    "det_scores": [
+      0.9021
+    ],
+    "best_iou": 0.7225,
+    "elapsed_ms": 31.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9021,
+        "bbox": [
+          193.1,
+          1094.6,
+          431.9,
+          1222.4
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0083.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        445,
+        1096,
+        677,
+        1246
+      ],
+      [
+        350,
+        762,
+        623,
+        854
+      ]
+    ],
+    "det_bboxes": [
+      [
+        361,
+        769,
+        619,
+        846
+      ],
+      [
+        459,
+        1110,
+        666,
+        1238
+      ]
+    ],
+    "det_scores": [
+      0.9555,
+      0.829
+    ],
+    "best_iou": 0.791,
+    "elapsed_ms": 43.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9555,
+        "bbox": [
+          361.0,
+          769.0,
+          618.5,
+          845.5
+        ],
+        "text": "OANCELLED",
+        "text_score": 0.0908
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.829,
+        "bbox": [
+          459.0,
+          1109.8,
+          665.8,
+          1238.0
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0084.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        434,
+        505,
+        850,
+        670
+      ],
+      [
+        631,
+        1311,
+        955,
+        1426
+      ],
+      [
+        733,
+        693,
+        1000,
+        835
+      ]
+    ],
+    "det_bboxes": [
+      [
+        447,
+        517,
+        861,
+        659
+      ],
+      [
+        637,
+        1325,
+        944,
+        1420
+      ],
+      [
+        746,
+        708,
+        990,
+        815
+      ]
+    ],
+    "det_scores": [
+      0.9499,
+      0.8732,
+      0.8426
+    ],
+    "best_iou": 0.8152,
+    "elapsed_ms": 53.9,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9499,
+        "bbox": [
+          446.8,
+          517.1,
+          860.7,
+          659.0
+        ],
+        "text": "宁百AD",
+        "text_score": 0.7202
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8732,
+        "bbox": [
+          637.4,
+          1325.5,
+          944.2,
+          1419.7
+        ],
+        "text": "FOR PAXNE",
+        "text_score": 0.0927
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8426,
+        "bbox": [
+          745.6,
+          707.7,
+          989.7,
+          814.6
+        ],
+        "text": "MXC",
+        "text_score": 0.0299
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0085.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        299,
+        685,
+        609,
+        833
+      ]
+    ],
+    "det_bboxes": [
+      [
+        319,
+        710,
+        589,
+        807
+      ]
+    ],
+    "det_scores": [
+      0.8401
+    ],
+    "best_iou": 0.5708,
+    "elapsed_ms": 29.2,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8401,
+        "bbox": [
+          318.8,
+          710.3,
+          589.1,
+          807.5
+        ],
+        "text": "周国百商C F",
+        "text_score": 0.753
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0086.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        536,
+        1024,
+        744,
+        1149
+      ],
+      [
+        390,
+        900,
+        567,
+        1045
+      ],
+      [
+        310,
+        601,
+        533,
+        758
+      ]
+    ],
+    "det_bboxes": [
+      [
+        525,
+        1025,
+        732,
+        1141
+      ]
+    ],
+    "det_scores": [
+      0.9383
+    ],
+    "best_iou": 0.8336,
+    "elapsed_ms": 27.5,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9383,
+        "bbox": [
+          524.9,
+          1025.5,
+          731.6,
+          1141.0
+        ],
+        "text": "二",
+        "text_score": 0.5029
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0087.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        865,
+        311,
+        1065,
+        511
+      ]
+    ],
+    "det_bboxes": [
+      [
+        829,
+        328,
+        1102,
+        678
+      ]
+    ],
+    "det_scores": [
+      0.4741
+    ],
+    "best_iou": 0.3699,
+    "elapsed_ms": 148.5,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.4741,
+        "bbox": [
+          828.7,
+          328.3,
+          1102.0,
+          678.1
+        ],
+        "text": "子建设银营部",
+        "text_score": 0.847
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0088.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        721,
+        1037,
+        1011,
+        1220
+      ],
+      [
+        164,
+        446,
+        572,
+        671
+      ],
+      [
+        93,
+        897,
+        417,
+        1010
+      ]
+    ],
+    "det_bboxes": [
+      [
+        111,
+        909,
+        401,
+        994
+      ],
+      [
+        725,
+        1051,
+        1005,
+        1206
+      ]
+    ],
+    "det_scores": [
+      0.9622,
+      0.8217
+    ],
+    "best_iou": 0.8178,
+    "elapsed_ms": 37.8,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9622,
+        "bbox": [
+          111.0,
+          909.0,
+          400.5,
+          993.9
+        ],
+        "text": "OGC PASSED传训有限公司",
+        "text_score": 0.898
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8217,
+        "bbox": [
+          724.8,
+          1051.0,
+          1004.7,
+          1206.1
+        ],
+        "text": "AX",
+        "text_score": 0.0151
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0089.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        641,
+        120,
+        1087,
+        566
+      ],
+      [
+        532,
+        869,
+        804,
+        995
+      ]
+    ],
+    "det_bboxes": [
+      [
+        691,
+        167,
+        1041,
+        514
+      ]
+    ],
+    "det_scores": [
+      0.6908
+    ],
+    "best_iou": 0.6106,
+    "elapsed_ms": 147.0,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.6908,
+        "bbox": [
+          691.4,
+          167.5,
+          1041.0,
+          514.0
+        ],
+        "text": "北川发",
+        "text_score": 0.8586
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0090.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        563,
+        785,
+        805,
+        923
+      ],
+      [
+        238,
+        1295,
+        544,
+        1407
+      ]
+    ],
+    "det_bboxes": [
+      [
+        244,
+        1298,
+        539,
+        1389
+      ]
+    ],
+    "det_scores": [
+      0.5204
+    ],
+    "best_iou": 0.7833,
+    "elapsed_ms": 28.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.5204,
+        "bbox": [
+          244.3,
+          1298.4,
+          539.3,
+          1388.8
+        ],
+        "text": "COMFCENTC",
+        "text_score": 0.0879
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0091.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        602,
+        295,
+        896,
+        452
+      ],
+      [
+        513,
+        317,
+        774,
+        489
+      ]
+    ],
+    "det_bboxes": [
+      [
+        522,
+        319,
+        902,
+        468
+      ]
+    ],
+    "det_scores": [
+      0.8334
+    ],
+    "best_iou": 0.6141,
+    "elapsed_ms": 26.7,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.8334,
+        "bbox": [
+          522.1,
+          318.6,
+          901.6,
+          468.4
+        ],
+        "text": "发",
+        "text_score": 0.4466
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0092.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        183,
+        1179,
+        409,
+        1283
+      ],
+      [
+        736,
+        1321,
+        1052,
+        1458
+      ]
+    ],
+    "det_bboxes": [
+      [
+        743,
+        1328,
+        1046,
+        1452
+      ],
+      [
+        176,
+        1184,
+        413,
+        1282
+      ]
+    ],
+    "det_scores": [
+      0.9488,
+      0.8128
+    ],
+    "best_iou": 0.901,
+    "elapsed_ms": 38.3,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9488,
+        "bbox": [
+          743.0,
+          1328.1,
+          1046.0,
+          1452.3
+        ],
+        "text": "gF",
+        "text_score": 0.0134
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.8128,
+        "bbox": [
+          176.1,
+          1184.3,
+          413.3,
+          1282.4
+        ],
+        "text": "P",
+        "text_score": 0.0094
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0093.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        767,
+        1163,
+        975,
+        1273
+      ]
+    ],
+    "det_bboxes": [
+      [
+        775,
+        1168,
+        968,
+        1263
+      ],
+      [
+        621,
+        362,
+        1154,
+        651
+      ]
+    ],
+    "det_scores": [
+      0.938,
+      0.316
+    ],
+    "best_iou": 0.8014,
+    "elapsed_ms": 165.4,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.938,
+        "bbox": [
+          775.0,
+          1168.5,
+          967.7,
+          1263.2
+        ],
+        "text": "金CCPP",
+        "text_score": 0.7616
+      },
+      {
+        "label": "oval",
+        "score": 0.316,
+        "bbox": [
+          620.8,
+          361.6,
+          1153.7,
+          651.0
+        ],
+        "text": "亚",
+        "text_score": 0.9263
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0094.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        307,
+        1345,
+        509,
+        1449
+      ]
+    ],
+    "det_bboxes": [
+      [
+        318,
+        1348,
+        505,
+        1440
+      ]
+    ],
+    "det_scores": [
+      0.9415
+    ],
+    "best_iou": 0.8189,
+    "elapsed_ms": 29.7,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9415,
+        "bbox": [
+          318.4,
+          1347.6,
+          504.8,
+          1440.3
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0095.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        320,
+        553,
+        593,
+        697
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.0,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0096.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        547,
+        217,
+        755,
+        368
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 14.3,
+    "all_detections": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0097.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        609,
+        725,
+        823,
+        890
+      ],
+      [
+        731,
+        857,
+        1146,
+        994
+      ],
+      [
+        751,
+        352,
+        1038,
+        440
+      ]
+    ],
+    "det_bboxes": [
+      [
+        706,
+        864,
+        1146,
+        987
+      ],
+      [
+        620,
+        736,
+        817,
+        870
+      ],
+      [
+        742,
+        352,
+        1039,
+        451
+      ]
+    ],
+    "det_scores": [
+      0.9075,
+      0.6412,
+      0.2814
+    ],
+    "best_iou": 0.859,
+    "elapsed_ms": 50.3,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.9075,
+        "bbox": [
+          705.7,
+          863.8,
+          1146.1,
+          987.5
+        ],
+        "text": "CONFIDENTIAL",
+        "text_score": 0.1146
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.6412,
+        "bbox": [
+          620.3,
+          736.2,
+          816.9,
+          869.6
+        ],
+        "text": "有限",
+        "text_score": 0.744
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.2814,
+        "bbox": [
+          742.1,
+          351.9,
+          1038.7,
+          451.2
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0098.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        643,
+        1038,
+        1134,
+        1529
+      ],
+      [
+        354,
+        554,
+        769,
+        815
+      ]
+    ],
+    "det_bboxes": [
+      [
+        691,
+        1086,
+        1085,
+        1485
+      ],
+      [
+        384,
+        605,
+        741,
+        766
+      ],
+      [
+        382,
+        597,
+        750,
+        777
+      ]
+    ],
+    "det_scores": [
+      0.7887,
+      0.6128,
+      0.4736
+    ],
+    "best_iou": 0.6521,
+    "elapsed_ms": 291.3,
+    "all_detections": [
+      {
+        "label": "round_official",
+        "score": 0.7887,
+        "bbox": [
+          691.1,
+          1086.2,
+          1085.1,
+          1485.4
+        ],
+        "text": "4ofE4飞冯w27",
+        "text_score": 0.7586
+      },
+      {
+        "label": "rect_stamp",
+        "score": 0.6128,
+        "bbox": [
+          383.8,
+          605.3,
+          740.9,
+          765.7
+        ],
+        "text": "城",
+        "text_score": 0.3793
+      },
+      {
+        "label": "notary",
+        "score": 0.4736,
+        "bbox": [
+          381.8,
+          596.7,
+          749.5,
+          777.1
+        ],
+        "text": "川",
+        "text_score": 0.9917
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0099.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        572,
+        1363,
+        884,
+        1550
+      ],
+      [
+        321,
+        796,
+        524,
+        858
+      ],
+      [
+        305,
+        304,
+        535,
+        423
+      ]
+    ],
+    "det_bboxes": [
+      [
+        576,
+        1378,
+        872,
+        1533
+      ]
+    ],
+    "det_scores": [
+      0.917
+    ],
+    "best_iou": 0.7864,
+    "elapsed_ms": 26.8,
+    "all_detections": [
+      {
+        "label": "rect_stamp",
+        "score": 0.917,
+        "bbox": [
+          576.2,
+          1378.4,
+          872.4,
+          1532.8
+        ],
+        "text": "",
+        "text_score": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0100.jpg",
+    "model": "RapidStamp",
+    "threshold": 0.25,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        548,
+        400,
+        761,
+        522
+      ]
+    ],
+    "det_bboxes": [],
+    "det_scores": [],
+    "best_iou": 0.0,
+    "elapsed_ms": 13.3,
+    "all_detections": []
+  }
+]

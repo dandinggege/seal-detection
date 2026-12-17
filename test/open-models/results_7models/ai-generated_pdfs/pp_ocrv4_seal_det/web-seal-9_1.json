@@ -1,0 +1,153 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "web-seal-9_1",
+  "source_file": "web-seal-9_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      264,
+      1173,
+      574,
+      1389
+    ]
+  ],
+  "det_bboxes": [
+    [
+      78,
+      0,
+      396,
+      255
+    ],
+    [
+      317,
+      1584,
+      527,
+      1753
+    ],
+    [
+      580,
+      1274,
+      1004,
+      1753
+    ],
+    [
+      750,
+      248,
+      1085,
+      495
+    ],
+    [
+      309,
+      282,
+      613,
+      488
+    ],
+    [
+      1081,
+      4,
+      1240,
+      397
+    ],
+    [
+      484,
+      654,
+      819,
+      774
+    ],
+    [
+      260,
+      1673,
+      313,
+      1753
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.9729,
+      "bbox": [
+        78,
+        0,
+        396,
+        255
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9677,
+      "bbox": [
+        317,
+        1584,
+        527,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9482,
+      "bbox": [
+        580,
+        1274,
+        1004,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.948,
+      "bbox": [
+        750,
+        248,
+        1085,
+        495
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9457,
+      "bbox": [
+        309,
+        282,
+        613,
+        488
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9365,
+      "bbox": [
+        1081,
+        4,
+        1240,
+        397
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9364,
+      "bbox": [
+        484,
+        654,
+        819,
+        774
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9358,
+      "bbox": [
+        260,
+        1673,
+        313,
+        1753
+      ]
+    }
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 9633.03
+}

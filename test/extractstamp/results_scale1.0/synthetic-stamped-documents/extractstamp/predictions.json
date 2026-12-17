@@ -1,0 +1,2929 @@
+[
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0001.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        147,
+        1236,
+        426,
+        1366
+      ],
+      [
+        625,
+        1254,
+        875,
+        1389
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 64.2,
+    "server_ms": 30.11,
+    "red_pixels": 23999,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0002.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        319,
+        933,
+        728,
+        1165
+      ],
+      [
+        266,
+        555,
+        523,
+        812
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 53.3,
+    "server_ms": 26.24,
+    "red_pixels": 60285,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0003.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        537,
+        256,
+        734,
+        378
+      ],
+      [
+        580,
+        897,
+        839,
+        1058
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 49.3,
+    "server_ms": 21.88,
+    "red_pixels": 12278,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0004.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        788,
+        692,
+        1034,
+        850
+      ],
+      [
+        748,
+        1348,
+        937,
+        1411
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.8,
+    "server_ms": 20.92,
+    "red_pixels": 3109,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0005.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        650,
+        1387,
+        891,
+        1549
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.3,
+    "server_ms": 20.47,
+    "red_pixels": 6814,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0006.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        597,
+        767,
+        822,
+        959
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 43.6,
+    "server_ms": 20.21,
+    "red_pixels": 5800,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0007.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        586,
+        543,
+        731,
+        648
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.4,
+    "server_ms": 11.01,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0008.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        593,
+        269,
+        793,
+        418
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.2,
+    "server_ms": 11.06,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0009.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        513,
+        957,
+        845,
+        1117
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 34.6,
+    "server_ms": 10.76,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0010.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        562,
+        217,
+        763,
+        419
+      ]
+    ],
+    "det_bboxes": [
+      [
+        223,
+        115,
+        434,
+        326
+      ]
+    ],
+    "best_iou": 0.0,
+    "wall_ms": 58.1,
+    "server_ms": 24.47,
+    "red_pixels": 28815,
+    "circles": [
+      {
+        "x": 328.5,
+        "y": 220.5,
+        "radius": 105.5999984741211
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0011.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        612,
+        486,
+        819,
+        617
+      ],
+      [
+        613,
+        357,
+        828,
+        529
+      ]
+    ],
+    "det_bboxes": [
+      [
+        275,
+        0,
+        520,
+        245
+      ]
+    ],
+    "best_iou": 0.0,
+    "wall_ms": 50.7,
+    "server_ms": 22.59,
+    "red_pixels": 19249,
+    "circles": [
+      {
+        "x": 397.5,
+        "y": 99.5,
+        "radius": 122.5999984741211
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0012.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        332,
+        685,
+        528,
+        784
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.8,
+    "server_ms": 11.41,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0013.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        432,
+        1216,
+        820,
+        1329
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 46.2,
+    "server_ms": 21.91,
+    "red_pixels": 12699,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0014.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        497,
+        863,
+        735,
+        922
+      ],
+      [
+        257,
+        1063,
+        567,
+        1247
+      ],
+      [
+        372,
+        1016,
+        531,
+        1137
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 50.6,
+    "server_ms": 22.03,
+    "red_pixels": 10520,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0015.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        174,
+        1035,
+        378,
+        1193
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.9,
+    "server_ms": 10.7,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0016.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        254,
+        436,
+        412,
+        525
+      ],
+      [
+        433,
+        563,
+        756,
+        738
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.3,
+    "server_ms": 11.86,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0017.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        255,
+        559,
+        519,
+        682
+      ],
+      [
+        290,
+        1272,
+        567,
+        1460
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 48.5,
+    "server_ms": 20.58,
+    "red_pixels": 4238,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0018.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        314,
+        638,
+        571,
+        734
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.8,
+    "server_ms": 11.79,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0019.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        286,
+        727,
+        510,
+        866
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.8,
+    "server_ms": 11.14,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0020.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        224,
+        926,
+        443,
+        1009
+      ],
+      [
+        547,
+        219,
+        733,
+        323
+      ],
+      [
+        204,
+        737,
+        541,
+        877
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.7,
+    "server_ms": 10.76,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0021.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        476,
+        953,
+        766,
+        1243
+      ],
+      [
+        285,
+        515,
+        474,
+        664
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.7,
+    "server_ms": 11.59,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0022.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        716,
+        485,
+        923,
+        612
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 33.6,
+    "server_ms": 11.02,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0023.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        208,
+        720,
+        466,
+        863
+      ],
+      [
+        503,
+        410,
+        674,
+        514
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.0,
+    "server_ms": 10.55,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0024.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        287,
+        509,
+        400,
+        585
+      ],
+      [
+        151,
+        1120,
+        378,
+        1210
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 62.5,
+    "server_ms": 21.64,
+    "red_pixels": 4511,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0025.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        723,
+        722,
+        1170,
+        854
+      ],
+      [
+        621,
+        528,
+        783,
+        669
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 50.4,
+    "server_ms": 21.4,
+    "red_pixels": 3730,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0026.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        41,
+        1051,
+        488,
+        1177
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 48.2,
+    "server_ms": 21.17,
+    "red_pixels": 12096,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0027.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        741,
+        749,
+        1077,
+        934
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.9,
+    "server_ms": 11.35,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0028.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        612,
+        692,
+        870,
+        857
+      ],
+      [
+        482,
+        876,
+        649,
+        986
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.9,
+    "server_ms": 18.69,
+    "red_pixels": 3512,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0029.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        519,
+        318,
+        668,
+        410
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.3,
+    "server_ms": 10.39,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0030.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        502,
+        1194,
+        959,
+        1306
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.6,
+    "server_ms": 12.35,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0031.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        112,
+        865,
+        451,
+        1072
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.1,
+    "server_ms": 12.31,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0032.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        346,
+        917,
+        585,
+        1016
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.3,
+    "server_ms": 11.04,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0033.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        390,
+        319,
+        690,
+        538
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.7,
+    "server_ms": 11.47,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0034.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        258,
+        1296,
+        462,
+        1406
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 43.6,
+    "server_ms": 19.25,
+    "red_pixels": 5399,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0035.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        509,
+        565,
+        745,
+        715
+      ],
+      [
+        196,
+        395,
+        457,
+        545
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.1,
+    "server_ms": 15.23,
+    "red_pixels": 1,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0036.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        518,
+        884,
+        905,
+        1013
+      ],
+      [
+        770,
+        1190,
+        1022,
+        1337
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.9,
+    "server_ms": 23.05,
+    "red_pixels": 11513,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0037.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        775,
+        495,
+        1140,
+        696
+      ],
+      [
+        870,
+        998,
+        1063,
+        1124
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 48.6,
+    "server_ms": 21.0,
+    "red_pixels": 12387,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0038.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        800,
+        1281,
+        1010,
+        1343
+      ],
+      [
+        235,
+        1224,
+        505,
+        1374
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.4,
+    "server_ms": 12.33,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0039.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        189,
+        929,
+        534,
+        1017
+      ],
+      [
+        338,
+        1137,
+        778,
+        1577
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.7,
+    "server_ms": 12.76,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0040.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        471,
+        714,
+        692,
+        846
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 48.9,
+    "server_ms": 20.63,
+    "red_pixels": 4123,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0041.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        276,
+        764,
+        475,
+        888
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.0,
+    "server_ms": 11.33,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0042.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        527,
+        534,
+        777,
+        676
+      ],
+      [
+        518,
+        1088,
+        880,
+        1207
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 51.6,
+    "server_ms": 22.58,
+    "red_pixels": 14744,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0043.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        651,
+        515,
+        857,
+        647
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 34.6,
+    "server_ms": 11.87,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0044.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        796,
+        1124,
+        1032,
+        1223
+      ],
+      [
+        716,
+        547,
+        972,
+        702
+      ],
+      [
+        276,
+        804,
+        663,
+        1044
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 51.8,
+    "server_ms": 22.91,
+    "red_pixels": 13536,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0045.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        537,
+        576,
+        732,
+        712
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.7,
+    "server_ms": 20.55,
+    "red_pixels": 5688,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0046.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        273,
+        1328,
+        747,
+        1436
+      ],
+      [
+        399,
+        248,
+        617,
+        325
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.5,
+    "server_ms": 20.58,
+    "red_pixels": 18927,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0047.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        401,
+        1222,
+        576,
+        1349
+      ],
+      [
+        193,
+        1214,
+        393,
+        1300
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 51.8,
+    "server_ms": 22.5,
+    "red_pixels": 21171,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0048.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        695,
+        980,
+        965,
+        1153
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.4,
+    "server_ms": 20.37,
+    "red_pixels": 6249,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0049.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        218,
+        789,
+        489,
+        895
+      ],
+      [
+        248,
+        576,
+        548,
+        876
+      ],
+      [
+        150,
+        1223,
+        357,
+        1313
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.9,
+    "server_ms": 10.34,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0050.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        589,
+        1354,
+        849,
+        1522
+      ],
+      [
+        425,
+        845,
+        805,
+        1068
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.9,
+    "server_ms": 11.11,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0051.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        372,
+        1262,
+        550,
+        1396
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.1,
+    "server_ms": 19.11,
+    "red_pixels": 3043,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0052.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        600,
+        537,
+        982,
+        726
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 60.0,
+    "server_ms": 22.62,
+    "red_pixels": 7303,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0053.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        347,
+        907,
+        630,
+        1076
+      ],
+      [
+        397,
+        609,
+        757,
+        748
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.6,
+    "server_ms": 16.26,
+    "red_pixels": 1,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0054.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        691,
+        196,
+        1021,
+        526
+      ],
+      [
+        581,
+        1382,
+        821,
+        1560
+      ]
+    ],
+    "det_bboxes": [
+      [
+        713,
+        214,
+        999,
+        500
+      ]
+    ],
+    "best_iou": 0.7511,
+    "wall_ms": 51.5,
+    "server_ms": 25.11,
+    "red_pixels": 12619,
+    "circles": [
+      {
+        "x": 855.5,
+        "y": 356.5,
+        "radius": 142.89999389648438
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0055.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        468,
+        787,
+        709,
+        1028
+      ],
+      [
+        246,
+        889,
+        535,
+        1006
+      ]
+    ],
+    "det_bboxes": [
+      [
+        493,
+        813,
+        681,
+        1001
+      ]
+    ],
+    "best_iou": 0.6085,
+    "wall_ms": 50.5,
+    "server_ms": 24.04,
+    "red_pixels": 11227,
+    "circles": [
+      {
+        "x": 587.5,
+        "y": 907.5,
+        "radius": 94.0999984741211
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0056.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        676,
+        197,
+        955,
+        367
+      ],
+      [
+        410,
+        714,
+        773,
+        845
+      ],
+      [
+        448,
+        595,
+        743,
+        754
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 42.0,
+    "server_ms": 11.86,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0057.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        664,
+        1093,
+        994,
+        1290
+      ],
+      [
+        328,
+        996,
+        623,
+        1217
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.3,
+    "server_ms": 11.46,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0058.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        497,
+        870,
+        736,
+        1023
+      ],
+      [
+        287,
+        333,
+        553,
+        599
+      ]
+    ],
+    "det_bboxes": [
+      [
+        312,
+        356,
+        532,
+        576
+      ]
+    ],
+    "best_iou": 0.684,
+    "wall_ms": 46.7,
+    "server_ms": 21.18,
+    "red_pixels": 6780,
+    "circles": [
+      {
+        "x": 421.5,
+        "y": 465.5,
+        "radius": 109.80000305175781
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0059.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        542,
+        1190,
+        881,
+        1381
+      ],
+      [
+        720,
+        861,
+        1078,
+        1056
+      ],
+      [
+        361,
+        947,
+        574,
+        1066
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.7,
+    "server_ms": 11.28,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0060.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        609,
+        1171,
+        885,
+        1336
+      ],
+      [
+        682,
+        1163,
+        1004,
+        1485
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.1,
+    "server_ms": 20.58,
+    "red_pixels": 5559,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0061.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        432,
+        1139,
+        674,
+        1321
+      ],
+      [
+        363,
+        439,
+        766,
+        568
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.4,
+    "server_ms": 11.28,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0062.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        199,
+        1360,
+        370,
+        1466
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.1,
+    "server_ms": 11.2,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0063.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        217,
+        1232,
+        411,
+        1365
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.2,
+    "server_ms": 10.98,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0064.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        212,
+        449,
+        457,
+        551
+      ],
+      [
+        762,
+        802,
+        1076,
+        896
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.6,
+    "server_ms": 21.25,
+    "red_pixels": 6015,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0065.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        809,
+        1012,
+        1046,
+        1145
+      ],
+      [
+        735,
+        765,
+        1003,
+        930
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 50.4,
+    "server_ms": 21.83,
+    "red_pixels": 7189,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0066.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        767,
+        335,
+        1062,
+        434
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.8,
+    "server_ms": 12.49,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0067.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        285,
+        1372,
+        440,
+        1484
+      ],
+      [
+        290,
+        804,
+        590,
+        957
+      ],
+      [
+        614,
+        700,
+        872,
+        803
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 40.6,
+    "server_ms": 10.73,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0068.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        452,
+        228,
+        827,
+        603
+      ],
+      [
+        230,
+        1140,
+        436,
+        1292
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 53.3,
+    "server_ms": 23.7,
+    "red_pixels": 56396,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0069.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        450,
+        671,
+        727,
+        838
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.1,
+    "server_ms": 13.02,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0070.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        373,
+        1324,
+        550,
+        1435
+      ],
+      [
+        204,
+        767,
+        523,
+        951
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.9,
+    "server_ms": 19.61,
+    "red_pixels": 3965,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0071.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        668,
+        702,
+        966,
+        832
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.4,
+    "server_ms": 21.06,
+    "red_pixels": 12857,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0072.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        658,
+        439,
+        823,
+        565
+      ],
+      [
+        436,
+        683,
+        807,
+        829
+      ],
+      [
+        302,
+        761,
+        566,
+        1026
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.8,
+    "server_ms": 11.23,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0073.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        307,
+        930,
+        564,
+        1110
+      ],
+      [
+        291,
+        611,
+        663,
+        708
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 53.2,
+    "server_ms": 23.36,
+    "red_pixels": 21873,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0074.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        327,
+        482,
+        513,
+        576
+      ],
+      [
+        278,
+        744,
+        578,
+        881
+      ],
+      [
+        580,
+        1307,
+        857,
+        1386
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 50.0,
+    "server_ms": 21.68,
+    "red_pixels": 13088,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0075.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        488,
+        999,
+        793,
+        1219
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 41.4,
+    "server_ms": 11.78,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0076.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        502,
+        753,
+        811,
+        882
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.1,
+    "server_ms": 20.81,
+    "red_pixels": 6623,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0077.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        723,
+        223,
+        1102,
+        602
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.4,
+    "server_ms": 11.92,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0078.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        506,
+        224,
+        852,
+        570
+      ],
+      [
+        713,
+        754,
+        1060,
+        1102
+      ]
+    ],
+    "det_bboxes": [
+      [
+        760,
+        803,
+        1014,
+        1057
+      ],
+      [
+        556,
+        274,
+        800,
+        518
+      ]
+    ],
+    "best_iou": 0.5343,
+    "wall_ms": 49.3,
+    "server_ms": 24.41,
+    "red_pixels": 17731,
+    "circles": [
+      {
+        "x": 886.5,
+        "y": 929.5,
+        "radius": 126.80000305175781
+      },
+      {
+        "x": 678.5,
+        "y": 395.5,
+        "radius": 122.0
+      }
+    ]
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0079.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        347,
+        1345,
+        620,
+        1443
+      ],
+      [
+        247,
+        685,
+        636,
+        894
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.3,
+    "server_ms": 11.72,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0080.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        727,
+        374,
+        1086,
+        579
+      ],
+      [
+        786,
+        400,
+        1048,
+        503
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 53.9,
+    "server_ms": 21.99,
+    "red_pixels": 8824,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0081.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        262,
+        671,
+        517,
+        836
+      ],
+      [
+        575,
+        1229,
+        969,
+        1381
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 40.5,
+    "server_ms": 12.06,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0082.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        180,
+        1107,
+        400,
+        1227
+      ],
+      [
+        553,
+        992,
+        900,
+        1126
+      ],
+      [
+        230,
+        1066,
+        497,
+        1175
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 47.4,
+    "server_ms": 20.03,
+    "red_pixels": 8445,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0083.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        445,
+        1096,
+        677,
+        1246
+      ],
+      [
+        350,
+        762,
+        623,
+        854
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 40.1,
+    "server_ms": 12.31,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0084.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        434,
+        505,
+        850,
+        670
+      ],
+      [
+        631,
+        1311,
+        955,
+        1426
+      ],
+      [
+        733,
+        693,
+        1000,
+        835
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 49.4,
+    "server_ms": 23.03,
+    "red_pixels": 20079,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0085.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        299,
+        685,
+        609,
+        833
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 45.3,
+    "server_ms": 20.89,
+    "red_pixels": 4463,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0086.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        536,
+        1024,
+        744,
+        1149
+      ],
+      [
+        390,
+        900,
+        567,
+        1045
+      ],
+      [
+        310,
+        601,
+        533,
+        758
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 36.3,
+    "server_ms": 11.73,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0087.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        865,
+        311,
+        1065,
+        511
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.4,
+    "server_ms": 11.84,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0088.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        721,
+        1037,
+        1011,
+        1220
+      ],
+      [
+        164,
+        446,
+        572,
+        671
+      ],
+      [
+        93,
+        897,
+        417,
+        1010
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.1,
+    "server_ms": 12.04,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0089.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        641,
+        120,
+        1087,
+        566
+      ],
+      [
+        532,
+        869,
+        804,
+        995
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 49.9,
+    "server_ms": 21.77,
+    "red_pixels": 5469,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0090.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        563,
+        785,
+        805,
+        923
+      ],
+      [
+        238,
+        1295,
+        544,
+        1407
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 33.6,
+    "server_ms": 10.5,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0091.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        602,
+        295,
+        896,
+        452
+      ],
+      [
+        513,
+        317,
+        774,
+        489
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.0,
+    "server_ms": 10.99,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0092.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        183,
+        1179,
+        409,
+        1283
+      ],
+      [
+        736,
+        1321,
+        1052,
+        1458
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.7,
+    "server_ms": 11.42,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0093.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        767,
+        1163,
+        975,
+        1273
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.8,
+    "server_ms": 11.57,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0094.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        307,
+        1345,
+        509,
+        1449
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 44.6,
+    "server_ms": 11.21,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0095.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        320,
+        553,
+        593,
+        697
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 48.2,
+    "server_ms": 20.47,
+    "red_pixels": 18975,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0096.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        547,
+        217,
+        755,
+        368
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 35.5,
+    "server_ms": 11.67,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0097.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        609,
+        725,
+        823,
+        890
+      ],
+      [
+        731,
+        857,
+        1146,
+        994
+      ],
+      [
+        751,
+        352,
+        1038,
+        440
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 39.0,
+    "server_ms": 11.53,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0098.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        643,
+        1038,
+        1134,
+        1529
+      ],
+      [
+        354,
+        554,
+        769,
+        815
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 38.3,
+    "server_ms": 11.36,
+    "red_pixels": 0,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0099.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        572,
+        1363,
+        884,
+        1550
+      ],
+      [
+        321,
+        796,
+        524,
+        858
+      ],
+      [
+        305,
+        304,
+        535,
+        423
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 43.1,
+    "server_ms": 15.27,
+    "red_pixels": 2,
+    "circles": []
+  },
+  {
+    "dataset": "synthetic-stamped-documents",
+    "sample": "stamp-0100.jpg",
+    "model": "extractstamp",
+    "bbox_scale": 1.0,
+    "image_size": [
+      1240,
+      1754
+    ],
+    "gt_bboxes": [
+      [
+        548,
+        400,
+        761,
+        522
+      ]
+    ],
+    "det_bboxes": [],
+    "best_iou": 0.0,
+    "wall_ms": 37.9,
+    "server_ms": 11.86,
+    "red_pixels": 0,
+    "circles": []
+  }
+]

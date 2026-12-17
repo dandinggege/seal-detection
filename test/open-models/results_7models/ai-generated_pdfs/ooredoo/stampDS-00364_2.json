@@ -1,0 +1,41 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "ooredoo",
+  "model_title": "Ooredoo Stamp Detection",
+  "sample": "stampDS-00364_2",
+  "source_file": "stampDS-00364_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      709,
+      1147,
+      1042,
+      1482
+    ]
+  ],
+  "det_bboxes": [
+    [
+      710,
+      1184,
+      1037,
+      1466
+    ]
+  ],
+  "detections": [
+    {
+      "label": "stamp",
+      "score": 0.9886,
+      "bbox": [
+        710,
+        1184,
+        1037,
+        1466
+      ]
+    }
+  ],
+  "best_iou": 0.8266,
+  "elapsed_ms": 698.3
+}

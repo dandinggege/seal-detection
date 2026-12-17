@@ -1,0 +1,41 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_doclayout_m",
+  "model_title": "PP-DocLayout-M",
+  "sample": "stampDS-00398_2",
+  "source_file": "stampDS-00398_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      762,
+      1130,
+      1079,
+      1453
+    ]
+  ],
+  "det_bboxes": [
+    [
+      757,
+      1129,
+      1081,
+      1455
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal",
+      "score": 0.7148,
+      "bbox": [
+        757,
+        1129,
+        1081,
+        1455
+      ]
+    }
+  ],
+  "best_iou": 0.9694,
+  "elapsed_ms": 458.3
+}

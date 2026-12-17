@@ -1,0 +1,41 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "model": "bluecopa",
+  "model_title": "BlueCopa RF-DETR",
+  "sample": "stampDS-00108",
+  "source_file": "stampDS-00108.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      677,
+      1730,
+      933,
+      2076
+    ]
+  ],
+  "det_bboxes": [
+    [
+      745,
+      1783,
+      893,
+      1894
+    ]
+  ],
+  "detections": [
+    {
+      "label": "class_1",
+      "score": 0.3971,
+      "bbox": [
+        745,
+        1783,
+        893,
+        1894
+      ]
+    }
+  ],
+  "best_iou": 0.1855,
+  "elapsed_ms": 398.06
+}

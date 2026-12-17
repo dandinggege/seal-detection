@@ -1,0 +1,41 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_doclayout_v3",
+  "model_title": "PP-DocLayoutV3",
+  "sample": "web-seal-6_1",
+  "source_file": "web-seal-6_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      621,
+      1364,
+      885,
+      1454
+    ]
+  ],
+  "det_bboxes": [
+    [
+      617,
+      1336,
+      889,
+      1475
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal",
+      "score": 0.7944,
+      "bbox": [
+        617,
+        1336,
+        889,
+        1475
+      ]
+    }
+  ],
+  "best_iou": 0.6284,
+  "elapsed_ms": 1047.39
+}

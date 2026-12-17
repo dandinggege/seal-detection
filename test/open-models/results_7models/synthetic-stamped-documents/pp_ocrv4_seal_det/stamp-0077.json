@@ -1,0 +1,137 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "stamp-0077",
+  "source_file": "stamp-0077.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      723,
+      223,
+      1102,
+      602
+    ]
+  ],
+  "det_bboxes": [
+    [
+      837,
+      359,
+      999,
+      470
+    ],
+    [
+      461,
+      112,
+      857,
+      462
+    ],
+    [
+      64,
+      0,
+      886,
+      1753
+    ],
+    [
+      1047,
+      203,
+      1167,
+      395
+    ],
+    [
+      346,
+      75,
+      698,
+      182
+    ],
+    [
+      947,
+      128,
+      1103,
+      187
+    ],
+    [
+      1170,
+      103,
+      1201,
+      152
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.951,
+      "bbox": [
+        837,
+        359,
+        999,
+        470
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9374,
+      "bbox": [
+        461,
+        112,
+        857,
+        462
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9284,
+      "bbox": [
+        64,
+        0,
+        886,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.8948,
+      "bbox": [
+        1047,
+        203,
+        1167,
+        395
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.8638,
+      "bbox": [
+        346,
+        75,
+        698,
+        182
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.8593,
+      "bbox": [
+        947,
+        128,
+        1103,
+        187
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.7973,
+      "bbox": [
+        1170,
+        103,
+        1201,
+        152
+      ]
+    }
+  ],
+  "best_iou": 0.128,
+  "elapsed_ms": 10827.9
+}

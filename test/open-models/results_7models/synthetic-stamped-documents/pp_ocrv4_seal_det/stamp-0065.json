@@ -1,0 +1,63 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "stamp-0065",
+  "source_file": "stamp-0065.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      809,
+      1012,
+      1046,
+      1145
+    ],
+    [
+      735,
+      765,
+      1003,
+      930
+    ]
+  ],
+  "det_bboxes": [
+    [
+      165,
+      670,
+      951,
+      1753
+    ],
+    [
+      959,
+      1685,
+      998,
+      1705
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.9526,
+      "bbox": [
+        165,
+        670,
+        951,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.6249,
+      "bbox": [
+        959,
+        1685,
+        998,
+        1705
+      ]
+    }
+  ],
+  "best_iou": 0.0415,
+  "elapsed_ms": 10913.61
+}

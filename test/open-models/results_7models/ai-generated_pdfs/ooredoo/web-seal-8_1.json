@@ -1,0 +1,41 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "ooredoo",
+  "model_title": "Ooredoo Stamp Detection",
+  "sample": "web-seal-8_1",
+  "source_file": "web-seal-8_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      632,
+      1197,
+      1012,
+      1505
+    ]
+  ],
+  "det_bboxes": [
+    [
+      636,
+      1201,
+      1028,
+      1483
+    ]
+  ],
+  "detections": [
+    {
+      "label": "stamp",
+      "score": 0.9562,
+      "bbox": [
+        636,
+        1201,
+        1028,
+        1483
+      ]
+    }
+  ],
+  "best_iou": 0.8723,
+  "elapsed_ms": 632.68
+}

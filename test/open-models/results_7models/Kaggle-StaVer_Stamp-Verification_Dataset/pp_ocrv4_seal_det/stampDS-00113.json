@@ -1,0 +1,153 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "stampDS-00113",
+  "source_file": "stampDS-00113.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      492,
+      1612,
+      721,
+      1828
+    ]
+  ],
+  "det_bboxes": [
+    [
+      133,
+      1959,
+      381,
+      2301
+    ],
+    [
+      1021,
+      1093,
+      1484,
+      1660
+    ],
+    [
+      130,
+      508,
+      593,
+      1246
+    ],
+    [
+      145,
+      106,
+      705,
+      546
+    ],
+    [
+      1203,
+      244,
+      1288,
+      305
+    ],
+    [
+      1144,
+      2024,
+      1385,
+      2300
+    ],
+    [
+      614,
+      2037,
+      886,
+      2301
+    ],
+    [
+      185,
+      1421,
+      476,
+      1680
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.9783,
+      "bbox": [
+        133,
+        1959,
+        381,
+        2301
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9721,
+      "bbox": [
+        1021,
+        1093,
+        1484,
+        1660
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9687,
+      "bbox": [
+        130,
+        508,
+        593,
+        1246
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9558,
+      "bbox": [
+        145,
+        106,
+        705,
+        546
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9491,
+      "bbox": [
+        1203,
+        244,
+        1288,
+        305
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9464,
+      "bbox": [
+        1144,
+        2024,
+        1385,
+        2300
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9449,
+      "bbox": [
+        614,
+        2037,
+        886,
+        2301
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9402,
+      "bbox": [
+        185,
+        1421,
+        476,
+        1680
+      ]
+    }
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 17874.58
+}

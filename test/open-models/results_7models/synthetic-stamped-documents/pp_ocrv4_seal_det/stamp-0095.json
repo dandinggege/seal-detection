@@ -1,0 +1,153 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "model": "pp_ocrv4_seal_det",
+  "model_title": "PP-OCRv4_server_seal_det",
+  "sample": "stamp-0095",
+  "source_file": "stamp-0095.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      320,
+      553,
+      593,
+      697
+    ]
+  ],
+  "det_bboxes": [
+    [
+      382,
+      1554,
+      872,
+      1715
+    ],
+    [
+      1115,
+      373,
+      1239,
+      800
+    ],
+    [
+      167,
+      1043,
+      397,
+      1753
+    ],
+    [
+      146,
+      68,
+      220,
+      130
+    ],
+    [
+      996,
+      1599,
+      1107,
+      1752
+    ],
+    [
+      833,
+      802,
+      953,
+      1009
+    ],
+    [
+      73,
+      183,
+      263,
+      518
+    ],
+    [
+      472,
+      181,
+      623,
+      233
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal_text",
+      "score": 0.9748,
+      "bbox": [
+        382,
+        1554,
+        872,
+        1715
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9703,
+      "bbox": [
+        1115,
+        373,
+        1239,
+        800
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9695,
+      "bbox": [
+        167,
+        1043,
+        397,
+        1753
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9531,
+      "bbox": [
+        146,
+        68,
+        220,
+        130
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9464,
+      "bbox": [
+        996,
+        1599,
+        1107,
+        1752
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9338,
+      "bbox": [
+        833,
+        802,
+        953,
+        1009
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9293,
+      "bbox": [
+        73,
+        183,
+        263,
+        518
+      ]
+    },
+    {
+      "label": "seal_text",
+      "score": 0.9261,
+      "bbox": [
+        472,
+        181,
+        623,
+        233
+      ]
+    }
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 10900.9
+}

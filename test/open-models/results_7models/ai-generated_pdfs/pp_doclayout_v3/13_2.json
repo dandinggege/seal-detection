@@ -1,0 +1,41 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "model": "pp_doclayout_v3",
+  "model_title": "PP-DocLayoutV3",
+  "sample": "13_2",
+  "source_file": "13_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      607,
+      1038,
+      869,
+      1299
+    ]
+  ],
+  "det_bboxes": [
+    [
+      606,
+      1042,
+      869,
+      1297
+    ]
+  ],
+  "detections": [
+    {
+      "label": "seal",
+      "score": 0.9567,
+      "bbox": [
+        606,
+        1042,
+        869,
+        1297
+      ]
+    }
+  ],
+  "best_iou": 0.9734,
+  "elapsed_ms": 1062.03
+}
