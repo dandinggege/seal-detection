@@ -1,0 +1,40 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "polygon_approx",
+  "sample": "stamp-0090",
+  "source_file": "stamp-0090.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      563,
+      785,
+      805,
+      923
+    ],
+    [
+      238,
+      1295,
+      544,
+      1407
+    ]
+  ],
+  "det_bboxes": [
+    [
+      568,
+      790,
+      800,
+      917
+    ],
+    [
+      86,
+      86,
+      138,
+      138
+    ]
+  ],
+  "best_iou": 0.8823,
+  "elapsed_ms": 10.96
+}

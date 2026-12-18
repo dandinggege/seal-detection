@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "contour_detection",
+  "sample": "13_2",
+  "source_file": "13_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      607,
+      1038,
+      869,
+      1299
+    ]
+  ],
+  "det_bboxes": [
+    [
+      609,
+      1040,
+      867,
+      1298
+    ]
+  ],
+  "best_iou": 0.9734,
+  "elapsed_ms": 6.67
+}

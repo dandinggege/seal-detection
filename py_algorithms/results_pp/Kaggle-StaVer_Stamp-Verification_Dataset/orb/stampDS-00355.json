@@ -1,0 +1,34 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "orb",
+  "sample": "stampDS-00355",
+  "source_file": "stampDS-00355.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      653,
+      927,
+      1089,
+      1062
+    ],
+    [
+      709,
+      1722,
+      1342,
+      1893
+    ]
+  ],
+  "det_bboxes": [
+    [
+      622,
+      917,
+      1027,
+      963
+    ]
+  ],
+  "best_iou": 0.2103,
+  "elapsed_ms": 87.05
+}

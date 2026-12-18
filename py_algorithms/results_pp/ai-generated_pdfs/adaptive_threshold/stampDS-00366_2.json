@@ -1,0 +1,52 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "adaptive_threshold",
+  "sample": "stampDS-00366_2",
+  "source_file": "stampDS-00366_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      594,
+      1168,
+      960,
+      1531
+    ]
+  ],
+  "det_bboxes": [
+    [
+      597,
+      1168,
+      962,
+      1532
+    ],
+    [
+      149,
+      134,
+      198,
+      159
+    ],
+    [
+      201,
+      134,
+      243,
+      159
+    ],
+    [
+      287,
+      308,
+      321,
+      325
+    ],
+    [
+      520,
+      247,
+      554,
+      264
+    ]
+  ],
+  "best_iou": 0.9837,
+  "elapsed_ms": 22.48
+}

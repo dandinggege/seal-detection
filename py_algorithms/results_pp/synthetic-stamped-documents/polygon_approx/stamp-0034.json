@@ -1,0 +1,28 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "polygon_approx",
+  "sample": "stamp-0034",
+  "source_file": "stamp-0034.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      258,
+      1296,
+      462,
+      1406
+    ]
+  ],
+  "det_bboxes": [
+    [
+      99,
+      99,
+      154,
+      154
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 9.76
+}

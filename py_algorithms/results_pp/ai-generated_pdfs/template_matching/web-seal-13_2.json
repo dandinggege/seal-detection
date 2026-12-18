@@ -1,0 +1,21 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "template_matching",
+  "sample": "web-seal-13_2",
+  "source_file": "web-seal-13_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      611,
+      672,
+      965,
+      1325
+    ]
+  ],
+  "det_bboxes": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 0.0
+}

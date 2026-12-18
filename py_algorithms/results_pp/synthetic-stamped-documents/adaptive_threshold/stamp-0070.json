@@ -1,0 +1,58 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "adaptive_threshold",
+  "sample": "stamp-0070",
+  "source_file": "stamp-0070.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      373,
+      1324,
+      550,
+      1435
+    ],
+    [
+      204,
+      767,
+      523,
+      951
+    ]
+  ],
+  "det_bboxes": [
+    [
+      208,
+      771,
+      519,
+      946
+    ],
+    [
+      98,
+      392,
+      1142,
+      428
+    ],
+    [
+      377,
+      1328,
+      546,
+      1431
+    ],
+    [
+      99,
+      193,
+      1141,
+      197
+    ],
+    [
+      99,
+      99,
+      154,
+      154
+    ]
+  ],
+  "best_iou": 0.9272,
+  "elapsed_ms": 17.23
+}

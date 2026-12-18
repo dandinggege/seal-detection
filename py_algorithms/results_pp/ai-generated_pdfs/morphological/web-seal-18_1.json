@@ -1,0 +1,52 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "morphological",
+  "sample": "web-seal-18_1",
+  "source_file": "web-seal-18_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      397,
+      696,
+      767,
+      993
+    ]
+  ],
+  "det_bboxes": [
+    [
+      394,
+      693,
+      767,
+      952
+    ],
+    [
+      434,
+      892,
+      588,
+      974
+    ],
+    [
+      668,
+      877,
+      749,
+      936
+    ],
+    [
+      442,
+      778,
+      495,
+      861
+    ],
+    [
+      622,
+      441,
+      816,
+      461
+    ]
+  ],
+  "best_iou": 0.8474,
+  "elapsed_ms": 8.62
+}

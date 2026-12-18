@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hsv_multi",
+  "sample": "11_2",
+  "source_file": "11_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      610,
+      332,
+      992,
+      713
+    ]
+  ],
+  "det_bboxes": [
+    [
+      613,
+      335,
+      992,
+      714
+    ]
+  ],
+  "best_iou": 0.9818,
+  "elapsed_ms": 34.58
+}

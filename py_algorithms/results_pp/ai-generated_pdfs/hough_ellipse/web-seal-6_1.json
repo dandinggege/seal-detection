@@ -1,0 +1,52 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hough_ellipse",
+  "sample": "web-seal-6_1",
+  "source_file": "web-seal-6_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      621,
+      1364,
+      885,
+      1454
+    ]
+  ],
+  "det_bboxes": [
+    [
+      560,
+      170,
+      625,
+      193
+    ],
+    [
+      190,
+      291,
+      253,
+      311
+    ],
+    [
+      445,
+      134,
+      494,
+      159
+    ],
+    [
+      254,
+      335,
+      321,
+      353
+    ],
+    [
+      973,
+      134,
+      1035,
+      153
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 13.38
+}

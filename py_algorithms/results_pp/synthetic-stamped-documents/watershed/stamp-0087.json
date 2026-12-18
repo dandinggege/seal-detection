@@ -1,0 +1,52 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "watershed",
+  "sample": "stamp-0087",
+  "source_file": "stamp-0087.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      865,
+      311,
+      1065,
+      511
+    ]
+  ],
+  "det_bboxes": [
+    [
+      111,
+      140,
+      169,
+      169
+    ],
+    [
+      128,
+      112,
+      153,
+      148
+    ],
+    [
+      785,
+      153,
+      807,
+      186
+    ],
+    [
+      1084,
+      161,
+      1108,
+      187
+    ],
+    [
+      1037,
+      162,
+      1053,
+      187
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 34.19
+}

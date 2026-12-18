@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hough_circle",
+  "sample": "4_2",
+  "source_file": "4_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      460,
+      1009,
+      737,
+      1285
+    ]
+  ],
+  "det_bboxes": [
+    [
+      0,
+      0,
+      1241,
+      1754
+    ]
+  ],
+  "best_iou": 0.0351,
+  "elapsed_ms": 374.63
+}

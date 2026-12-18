@@ -1,0 +1,40 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "contour_detection",
+  "sample": "web-seal-9_1",
+  "source_file": "web-seal-9_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      264,
+      1173,
+      574,
+      1389
+    ]
+  ],
+  "det_bboxes": [
+    [
+      150,
+      690,
+      1090,
+      859
+    ],
+    [
+      150,
+      291,
+      1090,
+      460
+    ],
+    [
+      266,
+      1171,
+      577,
+      1394
+    ]
+  ],
+  "best_iou": 0.9533,
+  "elapsed_ms": 8.88
+}

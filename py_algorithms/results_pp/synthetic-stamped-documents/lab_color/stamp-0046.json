@@ -1,0 +1,46 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "lab_color",
+  "sample": "stamp-0046",
+  "source_file": "stamp-0046.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      273,
+      1328,
+      747,
+      1436
+    ],
+    [
+      399,
+      248,
+      617,
+      325
+    ]
+  ],
+  "det_bboxes": [
+    [
+      273,
+      1329,
+      748,
+      1436
+    ],
+    [
+      401,
+      251,
+      616,
+      324
+    ],
+    [
+      101,
+      101,
+      151,
+      150
+    ]
+  ],
+  "best_iou": 0.9887,
+  "elapsed_ms": 31.96
+}

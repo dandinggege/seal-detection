@@ -1,0 +1,52 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "morphological",
+  "sample": "stamp-0010",
+  "source_file": "stamp-0010.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      562,
+      217,
+      763,
+      419
+    ]
+  ],
+  "det_bboxes": [
+    [
+      107,
+      238,
+      1133,
+      402
+    ],
+    [
+      713,
+      203,
+      992,
+      233
+    ],
+    [
+      108,
+      203,
+      295,
+      233
+    ],
+    [
+      455,
+      203,
+      610,
+      233
+    ],
+    [
+      627,
+      1257,
+      794,
+      1283
+    ]
+  ],
+  "best_iou": 0.1874,
+  "elapsed_ms": 14.68
+}

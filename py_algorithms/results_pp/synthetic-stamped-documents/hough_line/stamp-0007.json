@@ -1,0 +1,40 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "hough_line",
+  "sample": "stamp-0007",
+  "source_file": "stamp-0007.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      586,
+      543,
+      731,
+      648
+    ]
+  ],
+  "det_bboxes": [
+    [
+      88,
+      336,
+      1152,
+      615
+    ],
+    [
+      89,
+      90,
+      1151,
+      316
+    ],
+    [
+      394,
+      1678,
+      847,
+      1693
+    ]
+  ],
+  "best_iou": 0.0346,
+  "elapsed_ms": 80.53
+}

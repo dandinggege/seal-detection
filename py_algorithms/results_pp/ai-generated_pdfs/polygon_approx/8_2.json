@@ -1,0 +1,21 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "polygon_approx",
+  "sample": "8_2",
+  "source_file": "8_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      620,
+      970,
+      1001,
+      1351
+    ]
+  ],
+  "det_bboxes": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 10.75
+}

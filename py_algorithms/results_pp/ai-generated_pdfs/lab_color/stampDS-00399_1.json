@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "lab_color",
+  "sample": "stampDS-00399_1",
+  "source_file": "stampDS-00399_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      611,
+      1229,
+      920,
+      1507
+    ]
+  ],
+  "det_bboxes": [
+    [
+      616,
+      1219,
+      919,
+      1521
+    ]
+  ],
+  "best_iou": 0.9041,
+  "elapsed_ms": 37.61
+}

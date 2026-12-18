@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "watershed",
+  "sample": "web-seal-20_2",
+  "source_file": "web-seal-20_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      605,
+      491,
+      899,
+      781
+    ]
+  ],
+  "det_bboxes": [
+    [
+      574,
+      460,
+      931,
+      814
+    ]
+  ],
+  "best_iou": 0.6746,
+  "elapsed_ms": 24.97
+}

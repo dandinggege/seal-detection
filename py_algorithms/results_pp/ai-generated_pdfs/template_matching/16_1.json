@@ -1,0 +1,21 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "template_matching",
+  "sample": "16_1",
+  "source_file": "16_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      733,
+      944,
+      1033,
+      1245
+    ]
+  ],
+  "det_bboxes": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 0.0
+}

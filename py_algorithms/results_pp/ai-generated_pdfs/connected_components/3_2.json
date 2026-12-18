@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "connected_components",
+  "sample": "3_2",
+  "source_file": "3_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      400,
+      712,
+      727,
+      1039
+    ]
+  ],
+  "det_bboxes": [
+    [
+      516,
+      823,
+      622,
+      929
+    ]
+  ],
+  "best_iou": 0.1051,
+  "elapsed_ms": 273.69
+}

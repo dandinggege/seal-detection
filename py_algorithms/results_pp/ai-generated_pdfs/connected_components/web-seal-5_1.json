@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "connected_components",
+  "sample": "web-seal-5_1",
+  "source_file": "web-seal-5_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      610,
+      1153,
+      988,
+      1530
+    ]
+  ],
+  "det_bboxes": [
+    [
+      573,
+      1116,
+      1025,
+      1569
+    ]
+  ],
+  "best_iou": 0.696,
+  "elapsed_ms": 89.86
+}

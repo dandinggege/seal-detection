@@ -1,0 +1,28 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "sift",
+  "sample": "stamp-0008",
+  "source_file": "stamp-0008.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      593,
+      269,
+      793,
+      418
+    ]
+  ],
+  "det_bboxes": [
+    [
+      592,
+      268,
+      794,
+      419
+    ]
+  ],
+  "best_iou": 0.977,
+  "elapsed_ms": 318.81
+}

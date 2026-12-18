@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hough_circle",
+  "sample": "web-seal-20_2",
+  "source_file": "web-seal-20_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      605,
+      491,
+      899,
+      781
+    ]
+  ],
+  "det_bboxes": [
+    [
+      0,
+      0,
+      1241,
+      1632
+    ]
+  ],
+  "best_iou": 0.0421,
+  "elapsed_ms": 96.57
+}

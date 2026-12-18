@@ -1,0 +1,28 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "watershed",
+  "sample": "stampDS-00044",
+  "source_file": "stampDS-00044.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      942,
+      651,
+      1417,
+      808
+    ]
+  ],
+  "det_bboxes": [
+    [
+      1195,
+      146,
+      1316,
+      198
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 31.87
+}

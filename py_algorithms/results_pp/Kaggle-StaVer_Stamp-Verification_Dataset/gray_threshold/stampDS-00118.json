@@ -1,0 +1,45 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "gray_threshold",
+  "sample": "stampDS-00118",
+  "source_file": "stampDS-00118.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [],
+  "det_bboxes": [
+    [
+      411,
+      1701,
+      617,
+      1835
+    ],
+    [
+      1201,
+      154,
+      1369,
+      283
+    ],
+    [
+      1256,
+      2101,
+      1446,
+      2189
+    ],
+    [
+      675,
+      2099,
+      854,
+      2188
+    ],
+    [
+      173,
+      417,
+      608,
+      447
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 240.74
+}

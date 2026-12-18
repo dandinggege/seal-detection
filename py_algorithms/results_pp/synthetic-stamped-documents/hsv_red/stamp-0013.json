@@ -1,0 +1,28 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "hsv_red",
+  "sample": "stamp-0013",
+  "source_file": "stamp-0013.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      432,
+      1216,
+      820,
+      1329
+    ]
+  ],
+  "det_bboxes": [
+    [
+      434,
+      1219,
+      818,
+      1327
+    ]
+  ],
+  "best_iou": 0.9459,
+  "elapsed_ms": 27.79
+}

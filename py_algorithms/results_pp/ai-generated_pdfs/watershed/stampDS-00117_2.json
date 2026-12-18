@@ -1,0 +1,34 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "watershed",
+  "sample": "stampDS-00117_2",
+  "source_file": "stampDS-00117_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      670,
+      1115,
+      932,
+      1365
+    ]
+  ],
+  "det_bboxes": [
+    [
+      710,
+      1179,
+      800,
+      1329
+    ],
+    [
+      777,
+      1216,
+      896,
+      1319
+    ]
+  ],
+  "best_iou": 0.2061,
+  "elapsed_ms": 23.78
+}

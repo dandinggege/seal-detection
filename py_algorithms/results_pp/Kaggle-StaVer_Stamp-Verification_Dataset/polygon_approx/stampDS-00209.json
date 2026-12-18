@@ -1,0 +1,40 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "polygon_approx",
+  "sample": "stampDS-00209",
+  "source_file": "stampDS-00209.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      636,
+      532,
+      944,
+      723
+    ],
+    [
+      636,
+      724,
+      944,
+      915
+    ]
+  ],
+  "det_bboxes": [
+    [
+      211,
+      230,
+      1447,
+      433
+    ],
+    [
+      212,
+      434,
+      1447,
+      559
+    ]
+  ],
+  "best_iou": 0.0406,
+  "elapsed_ms": 23.6
+}

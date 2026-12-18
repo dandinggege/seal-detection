@@ -1,0 +1,27 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "orb",
+  "sample": "stamp-0035",
+  "source_file": "stamp-0035.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      509,
+      565,
+      745,
+      715
+    ],
+    [
+      196,
+      395,
+      457,
+      545
+    ]
+  ],
+  "det_bboxes": [],
+  "best_iou": 0.0,
+  "elapsed_ms": 58.25
+}

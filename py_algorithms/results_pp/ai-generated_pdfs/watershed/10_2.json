@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "watershed",
+  "sample": "10_2",
+  "source_file": "10_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      621,
+      981,
+      878,
+      1237
+    ]
+  ],
+  "det_bboxes": [
+    [
+      710,
+      1067,
+      790,
+      1144
+    ]
+  ],
+  "best_iou": 0.0936,
+  "elapsed_ms": 22.73
+}

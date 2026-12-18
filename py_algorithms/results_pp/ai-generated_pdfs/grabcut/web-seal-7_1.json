@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "grabcut",
+  "sample": "web-seal-7_1",
+  "source_file": "web-seal-7_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      521,
+      813,
+      795,
+      1087
+    ]
+  ],
+  "det_bboxes": [
+    [
+      514,
+      779,
+      803,
+      1100
+    ]
+  ],
+  "best_iou": 0.8093,
+  "elapsed_ms": 267.47
+}

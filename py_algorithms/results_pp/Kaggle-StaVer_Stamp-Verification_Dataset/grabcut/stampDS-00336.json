@@ -1,0 +1,52 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "grabcut",
+  "sample": "stampDS-00336",
+  "source_file": "stampDS-00336.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      1102,
+      1698,
+      1395,
+      1817
+    ]
+  ],
+  "det_bboxes": [
+    [
+      180,
+      1216,
+      1468,
+      1641
+    ],
+    [
+      1112,
+      1718,
+      1389,
+      1806
+    ],
+    [
+      581,
+      1115,
+      882,
+      1143
+    ],
+    [
+      185,
+      1695,
+      458,
+      1723
+    ],
+    [
+      180,
+      917,
+      352,
+      950
+    ]
+  ],
+  "best_iou": 0.6991,
+  "elapsed_ms": 2697.19
+}

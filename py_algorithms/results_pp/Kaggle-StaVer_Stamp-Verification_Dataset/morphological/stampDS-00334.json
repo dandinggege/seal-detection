@@ -1,0 +1,45 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "morphological",
+  "sample": "stampDS-00334",
+  "source_file": "stampDS-00334.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [],
+  "det_bboxes": [
+    [
+      180,
+      1212,
+      1465,
+      1932
+    ],
+    [
+      180,
+      1281,
+      935,
+      1434
+    ],
+    [
+      180,
+      1213,
+      1173,
+      1271
+    ],
+    [
+      422,
+      1563,
+      906,
+      1595
+    ],
+    [
+      1064,
+      1683,
+      1465,
+      1715
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 19.04
+}

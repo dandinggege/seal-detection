@@ -1,0 +1,28 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "hough_circle",
+  "sample": "stamp-0071",
+  "source_file": "stamp-0071.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      668,
+      702,
+      966,
+      832
+    ]
+  ],
+  "det_bboxes": [
+    [
+      0,
+      0,
+      1240,
+      1754
+    ]
+  ],
+  "best_iou": 0.0178,
+  "elapsed_ms": 262.45
+}

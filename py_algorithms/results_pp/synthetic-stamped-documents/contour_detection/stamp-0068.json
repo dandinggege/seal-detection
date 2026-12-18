@@ -1,0 +1,40 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "contour_detection",
+  "sample": "stamp-0068",
+  "source_file": "stamp-0068.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      452,
+      228,
+      827,
+      603
+    ],
+    [
+      230,
+      1140,
+      436,
+      1292
+    ]
+  ],
+  "det_bboxes": [
+    [
+      91,
+      275,
+      1149,
+      557
+    ],
+    [
+      234,
+      1143,
+      432,
+      1287
+    ]
+  ],
+  "best_iou": 0.9106,
+  "elapsed_ms": 6.22
+}

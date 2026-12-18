@@ -1,0 +1,52 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "adaptive_threshold",
+  "sample": "web-seal-7_1",
+  "source_file": "web-seal-7_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      521,
+      813,
+      795,
+      1087
+    ]
+  ],
+  "det_bboxes": [
+    [
+      513,
+      807,
+      801,
+      1098
+    ],
+    [
+      585,
+      781,
+      646,
+      800
+    ],
+    [
+      565,
+      258,
+      626,
+      277
+    ],
+    [
+      422,
+      397,
+      473,
+      417
+    ],
+    [
+      519,
+      661,
+      571,
+      680
+    ]
+  ],
+  "best_iou": 0.8958,
+  "elapsed_ms": 24.87
+}

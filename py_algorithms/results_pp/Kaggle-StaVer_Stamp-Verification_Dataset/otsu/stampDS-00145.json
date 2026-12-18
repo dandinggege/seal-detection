@@ -1,0 +1,52 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "otsu",
+  "sample": "stampDS-00145",
+  "source_file": "stampDS-00145.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      648,
+      719,
+      988,
+      1051
+    ]
+  ],
+  "det_bboxes": [
+    [
+      351,
+      292,
+      411,
+      320
+    ],
+    [
+      454,
+      330,
+      510,
+      359
+    ],
+    [
+      264,
+      609,
+      315,
+      635
+    ],
+    [
+      1284,
+      499,
+      1354,
+      517
+    ],
+    [
+      1125,
+      499,
+      1190,
+      517
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 8.8
+}

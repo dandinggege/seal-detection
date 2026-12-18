@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "rgb_threshold",
+  "sample": "web-seal-6_1",
+  "source_file": "web-seal-6_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      621,
+      1364,
+      885,
+      1454
+    ]
+  ],
+  "det_bboxes": [
+    [
+      618,
+      1340,
+      888,
+      1474
+    ]
+  ],
+  "best_iou": 0.6567,
+  "elapsed_ms": 35.96
+}

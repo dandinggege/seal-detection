@@ -1,0 +1,34 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "template_matching",
+  "sample": "stamp-0021",
+  "source_file": "stamp-0021.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      476,
+      953,
+      766,
+      1243
+    ],
+    [
+      285,
+      515,
+      474,
+      664
+    ]
+  ],
+  "det_bboxes": [
+    [
+      476,
+      953,
+      767,
+      1244
+    ]
+  ],
+  "best_iou": 0.9931,
+  "elapsed_ms": 164.34
+}

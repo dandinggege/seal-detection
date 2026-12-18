@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hsv_blue",
+  "sample": "stampDS-00130_2",
+  "source_file": "stampDS-00130_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      359,
+      603,
+      741,
+      972
+    ]
+  ],
+  "det_bboxes": [
+    [
+      362,
+      601,
+      741,
+      979
+    ]
+  ],
+  "best_iou": 0.9687,
+  "elapsed_ms": 35.99
+}

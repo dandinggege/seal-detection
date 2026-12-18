@@ -1,0 +1,52 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "hsv_multi",
+  "sample": "stamp-0033",
+  "source_file": "stamp-0033.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      390,
+      319,
+      690,
+      538
+    ]
+  ],
+  "det_bboxes": [
+    [
+      394,
+      322,
+      686,
+      534
+    ],
+    [
+      629,
+      711,
+      894,
+      752
+    ],
+    [
+      129,
+      716,
+      370,
+      752
+    ],
+    [
+      167,
+      98,
+      439,
+      126
+    ],
+    [
+      96,
+      189,
+      1143,
+      194
+    ]
+  ],
+  "best_iou": 0.9422,
+  "elapsed_ms": 40.14
+}

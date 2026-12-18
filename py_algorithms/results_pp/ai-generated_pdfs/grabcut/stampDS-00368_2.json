@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "grabcut",
+  "sample": "stampDS-00368_2",
+  "source_file": "stampDS-00368_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      545,
+      616,
+      836,
+      912
+    ]
+  ],
+  "det_bboxes": [
+    [
+      545,
+      600,
+      845,
+      921
+    ]
+  ],
+  "best_iou": 0.8945,
+  "elapsed_ms": 440.26
+}

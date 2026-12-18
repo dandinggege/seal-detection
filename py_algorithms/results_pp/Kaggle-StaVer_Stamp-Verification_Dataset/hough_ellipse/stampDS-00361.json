@@ -1,0 +1,45 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "hough_ellipse",
+  "sample": "stampDS-00361",
+  "source_file": "stampDS-00361.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [],
+  "det_bboxes": [
+    [
+      174,
+      591,
+      205,
+      614
+    ],
+    [
+      200,
+      630,
+      221,
+      657
+    ],
+    [
+      270,
+      591,
+      293,
+      614
+    ],
+    [
+      283,
+      632,
+      308,
+      653
+    ],
+    [
+      227,
+      592,
+      246,
+      613
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 10.11
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "rgb_threshold",
+  "sample": "18_1",
+  "source_file": "18_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      428,
+      546,
+      774,
+      892
+    ]
+  ],
+  "det_bboxes": [
+    [
+      430,
+      548,
+      773,
+      892
+    ]
+  ],
+  "best_iou": 0.9856,
+  "elapsed_ms": 58.6
+}

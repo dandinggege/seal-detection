@@ -1,0 +1,46 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "polygon_approx",
+  "sample": "web-seal-13_2",
+  "source_file": "web-seal-13_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      611,
+      672,
+      965,
+      1325
+    ]
+  ],
+  "det_bboxes": [
+    [
+      879,
+      731,
+      1017,
+      1294
+    ],
+    [
+      545,
+      690,
+      705,
+      939
+    ],
+    [
+      624,
+      1039,
+      735,
+      1337
+    ],
+    [
+      711,
+      651,
+      880,
+      707
+    ]
+  ],
+  "best_iou": 0.1859,
+  "elapsed_ms": 21.52
+}

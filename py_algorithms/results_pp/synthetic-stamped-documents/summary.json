@@ -1,0 +1,165 @@
+{
+  "total_samples": 100,
+  "algorithms": {
+    "hsv_red": {
+      "mean_iou": 0.3385,
+      "detected": 46,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 21.52,
+      "median_ms": 23.84
+    },
+    "hsv_blue": {
+      "mean_iou": 0.3261,
+      "detected": 72,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 33.37,
+      "median_ms": 32.5
+    },
+    "hsv_multi": {
+      "mean_iou": 0.7626,
+      "detected": 96,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 41.5,
+      "median_ms": 37.61
+    },
+    "rgb_threshold": {
+      "mean_iou": 0.3371,
+      "detected": 46,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 22.16,
+      "median_ms": 16.05
+    },
+    "lab_color": {
+      "mean_iou": 0.7791,
+      "detected": 96,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 59.32,
+      "median_ms": 45.83
+    },
+    "gray_threshold": {
+      "mean_iou": 0.5072,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 161.21,
+      "median_ms": 147.78
+    },
+    "adaptive_threshold": {
+      "mean_iou": 0.8483,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 19.17,
+      "median_ms": 16.24
+    },
+    "otsu": {
+      "mean_iou": 0.8138,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 9.0,
+      "median_ms": 7.48
+    },
+    "connected_components": {
+      "mean_iou": 0.8063,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 167.7,
+      "median_ms": 148.6
+    },
+    "contour_detection": {
+      "mean_iou": 0.6909,
+      "detected": 94,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 8.15,
+      "median_ms": 6.95
+    },
+    "hough_circle": {
+      "mean_iou": 0.0305,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 514.3,
+      "median_ms": 374.75
+    },
+    "hough_ellipse": {
+      "mean_iou": 0.1019,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 11.21,
+      "median_ms": 9.23
+    },
+    "hough_line": {
+      "mean_iou": 0.6,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 105.06,
+      "median_ms": 93.69
+    },
+    "polygon_approx": {
+      "mean_iou": 0.4917,
+      "detected": 77,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 11.58,
+      "median_ms": 10.91
+    },
+    "morphological": {
+      "mean_iou": 0.8196,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 9.99,
+      "median_ms": 8.07
+    },
+    "watershed": {
+      "mean_iou": 0.0054,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 21.06,
+      "median_ms": 19.2
+    },
+    "grabcut": {
+      "mean_iou": 0.6413,
+      "detected": 83,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 694.0,
+      "median_ms": 358.45
+    },
+    "template_matching": {
+      "mean_iou": 0.9887,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 177.87,
+      "median_ms": 160.56
+    },
+    "orb": {
+      "mean_iou": 0.0932,
+      "detected": 50,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 83.72,
+      "median_ms": 69.52
+    },
+    "sift": {
+      "mean_iou": 0.9828,
+      "detected": 100,
+      "errors": 0,
+      "total": 100,
+      "mean_ms": 375.21,
+      "median_ms": 330.06
+    }
+  }
+}

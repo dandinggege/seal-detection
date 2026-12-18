@@ -1,0 +1,46 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "grabcut",
+  "sample": "stamp-0036",
+  "source_file": "stamp-0036.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      518,
+      884,
+      905,
+      1013
+    ],
+    [
+      770,
+      1190,
+      1022,
+      1337
+    ]
+  ],
+  "det_bboxes": [
+    [
+      520,
+      888,
+      904,
+      1012
+    ],
+    [
+      773,
+      1193,
+      1020,
+      1335
+    ],
+    [
+      123,
+      450,
+      1115,
+      454
+    ]
+  ],
+  "best_iou": 0.9538,
+  "elapsed_ms": 5629.33
+}

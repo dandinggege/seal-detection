@@ -1,0 +1,34 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "grabcut",
+  "sample": "3_2",
+  "source_file": "3_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      400,
+      712,
+      727,
+      1039
+    ]
+  ],
+  "det_bboxes": [
+    [
+      384,
+      681,
+      757,
+      1050
+    ],
+    [
+      225,
+      1428,
+      272,
+      1454
+    ]
+  ],
+  "best_iou": 0.7769,
+  "elapsed_ms": 369.3
+}

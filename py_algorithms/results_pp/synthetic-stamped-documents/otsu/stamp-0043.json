@@ -1,0 +1,52 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "otsu",
+  "sample": "stamp-0043",
+  "source_file": "stamp-0043.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      651,
+      515,
+      857,
+      647
+    ]
+  ],
+  "det_bboxes": [
+    [
+      656,
+      520,
+      892,
+      650
+    ],
+    [
+      87,
+      177,
+      1153,
+      180
+    ],
+    [
+      87,
+      88,
+      138,
+      139
+    ],
+    [
+      157,
+      89,
+      265,
+      109
+    ],
+    [
+      292,
+      89,
+      379,
+      109
+    ]
+  ],
+  "best_iou": 0.7892,
+  "elapsed_ms": 7.28
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "contour_detection",
+  "sample": "stampDS-00369_2",
+  "source_file": "stampDS-00369_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      689,
+      362,
+      984,
+      659
+    ]
+  ],
+  "det_bboxes": [
+    [
+      150,
+      1114,
+      1090,
+      1283
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 10.34
+}

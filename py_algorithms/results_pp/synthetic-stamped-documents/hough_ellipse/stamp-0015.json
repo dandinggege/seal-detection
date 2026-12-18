@@ -1,0 +1,52 @@
+{
+  "dataset": "synthetic-stamped-documents",
+  "algo": "hough_ellipse",
+  "sample": "stamp-0015",
+  "source_file": "stamp-0015.jpg",
+  "image_size": [
+    1240,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      174,
+      1035,
+      378,
+      1193
+    ]
+  ],
+  "det_bboxes": [
+    [
+      102,
+      102,
+      153,
+      153
+    ],
+    [
+      996,
+      141,
+      1049,
+      166
+    ],
+    [
+      169,
+      103,
+      209,
+      124
+    ],
+    [
+      629,
+      108,
+      670,
+      125
+    ],
+    [
+      553,
+      107,
+      588,
+      124
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 9.19
+}

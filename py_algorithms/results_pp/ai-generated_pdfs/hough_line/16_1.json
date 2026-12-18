@@ -1,0 +1,40 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hough_line",
+  "sample": "16_1",
+  "source_file": "16_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      733,
+      944,
+      1033,
+      1245
+    ]
+  ],
+  "det_bboxes": [
+    [
+      145,
+      130,
+      975,
+      364
+    ],
+    [
+      131,
+      76,
+      1110,
+      109
+    ],
+    [
+      131,
+      1655,
+      1110,
+      1663
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 75.37
+}

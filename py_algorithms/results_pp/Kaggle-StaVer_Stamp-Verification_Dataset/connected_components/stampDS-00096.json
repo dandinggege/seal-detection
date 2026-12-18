@@ -1,0 +1,40 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "connected_components",
+  "sample": "stampDS-00096",
+  "source_file": "stampDS-00096.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      645,
+      1691,
+      1278,
+      1750
+    ]
+  ],
+  "det_bboxes": [
+    [
+      211,
+      1203,
+      1449,
+      1550
+    ],
+    [
+      804,
+      1776,
+      1130,
+      1973
+    ],
+    [
+      1224,
+      144,
+      1366,
+      283
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 219.93
+}

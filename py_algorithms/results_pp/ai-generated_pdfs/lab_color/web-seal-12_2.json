@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "lab_color",
+  "sample": "web-seal-12_2",
+  "source_file": "web-seal-12_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      436,
+      1175,
+      711,
+      1448
+    ]
+  ],
+  "det_bboxes": [
+    [
+      435,
+      1175,
+      709,
+      1448
+    ]
+  ],
+  "best_iou": 0.9891,
+  "elapsed_ms": 43.54
+}

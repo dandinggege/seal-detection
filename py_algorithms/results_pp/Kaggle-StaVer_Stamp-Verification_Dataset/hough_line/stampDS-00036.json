@@ -1,0 +1,52 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "hough_line",
+  "sample": "stampDS-00036",
+  "source_file": "stampDS-00036.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      489,
+      1777,
+      941,
+      1949
+    ]
+  ],
+  "det_bboxes": [
+    [
+      529,
+      1808,
+      917,
+      1928
+    ],
+    [
+      167,
+      540,
+      421,
+      638
+    ],
+    [
+      692,
+      2092,
+      926,
+      2183
+    ],
+    [
+      166,
+      410,
+      684,
+      444
+    ],
+    [
+      173,
+      2089,
+      335,
+      2194
+    ]
+  ],
+  "best_iou": 0.5989,
+  "elapsed_ms": 398.12
+}

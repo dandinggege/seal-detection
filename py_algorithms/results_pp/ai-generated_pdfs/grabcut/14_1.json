@@ -1,0 +1,28 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "grabcut",
+  "sample": "14_1",
+  "source_file": "14_1.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      235,
+      1145,
+      598,
+      1508
+    ]
+  ],
+  "det_bboxes": [
+    [
+      215,
+      1127,
+      610,
+      1520
+    ]
+  ],
+  "best_iou": 0.8488,
+  "elapsed_ms": 462.03
+}

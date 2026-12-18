@@ -1,0 +1,40 @@
+{
+  "dataset": "Kaggle-StaVer_Stamp-Verification_Dataset",
+  "algo": "contour_detection",
+  "sample": "stampDS-00108",
+  "source_file": "stampDS-00108.png",
+  "image_size": [
+    1632,
+    2302
+  ],
+  "gt_bboxes": [
+    [
+      677,
+      1730,
+      933,
+      2076
+    ]
+  ],
+  "det_bboxes": [
+    [
+      213,
+      1212,
+      1453,
+      1588
+    ],
+    [
+      212,
+      1587,
+      1451,
+      1712
+    ],
+    [
+      994,
+      154,
+      1225,
+      415
+    ]
+  ],
+  "best_iou": 0.0,
+  "elapsed_ms": 16.2
+}

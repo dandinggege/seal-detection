@@ -1,0 +1,40 @@
+{
+  "dataset": "ai-generated_pdfs",
+  "algo": "hough_circle",
+  "sample": "stampDS-00364_2",
+  "source_file": "stampDS-00364_2.pdf",
+  "image_size": [
+    1241,
+    1754
+  ],
+  "gt_bboxes": [
+    [
+      709,
+      1147,
+      1042,
+      1482
+    ]
+  ],
+  "det_bboxes": [
+    [
+      176,
+      88,
+      498,
+      410
+    ],
+    [
+      722,
+      1160,
+      1031,
+      1469
+    ],
+    [
+      737,
+      229,
+      831,
+      323
+    ]
+  ],
+  "best_iou": 0.8559,
+  "elapsed_ms": 23.32
+}
